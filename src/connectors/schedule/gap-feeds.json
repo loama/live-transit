@@ -30,10 +30,121 @@
       "tram"
     ],
     "homepage": "https://www.granderecife.pe.gov.br",
-    "lat": -8.0363,
+    "lat": -8.0344,
     "lon": -34.926,
     "static": [
       "https://www.granderecife.pe.gov.br/gtfs/gtfs.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cd-kinshasa-digital-transport-for-africa-discovery",
+    "name": "Kinshasa",
+    "operator": "Digital Transport for Africa",
+    "country": "cd",
+    "city": "Kinshasa",
+    "region": "africa",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/kinshasa",
+    "lat": -4.3623,
+    "lon": 15.3106,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/kinshasa/-/raw/main/GTFS%20Datasets/Kinshasa_GTFS.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "ci-abidjan-digital-transport-for-africa-discovery",
+    "name": "Grand Abidjan",
+    "operator": "Digital Transport for Africa",
+    "country": "ci",
+    "city": "Abidjan",
+    "region": "africa",
+    "modes": [
+      "bus",
+      "ferry"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/abidjan",
+    "lat": 5.3524,
+    "lon": -4.007,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/abidjan/raw/master/Donn%C3%A9es/abidjan.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cm-douala-systra-digital-transport-for-africa-discovery",
+    "name": "Douala",
+    "operator": "SYSTRA / Digital Transport for Africa",
+    "country": "cm",
+    "city": "Douala",
+    "region": "africa",
+    "modes": [
+      "bus",
+      "other"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/douala",
+    "lat": 4.0453,
+    "lon": 9.7209,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/douala/-/raw/master/GTFS-SYSTRA/GTFS-SYSTRA.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "et-addis-ababa-digital-transport-for-africa-discovery",
+    "name": "Addis Ababa",
+    "operator": "Digital Transport for Africa",
+    "country": "et",
+    "city": "Addis Ababa",
+    "region": "africa",
+    "modes": [
+      "bus",
+      "tram"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/addis-ababa",
+    "lat": 9.0119,
+    "lon": 38.7604,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/addis-ababa/-/raw/master/Addis%20Ababa%20GTFS_2023/et-addisababa.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "gh-accra-accra-department-of-transport-discovery",
+    "name": "Accra",
+    "operator": "Accra Department of Transport",
+    "country": "gh",
+    "city": "Accra",
+    "region": "africa",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/accra",
+    "lat": 5.5889,
+    "lon": -0.2315,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/accra/raw/master/GTFS/GTFS_Accra.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "ke-nairobi-digital-transport-for-africa-discovery",
+    "name": "Nairobi matatus",
+    "operator": "Digital Transport for Africa",
+    "country": "ke",
+    "city": "Nairobi",
+    "region": "africa",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/nairobi",
+    "lat": -1.277,
+    "lon": 36.8263,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/nairobi/-/raw/master/Data/GTFS.zip"
     ],
     "origin": "discovery"
   },
@@ -56,6 +167,43 @@
     "origin": "discovery"
   },
   {
+    "id": "ml-bamako-sotrama-discovery",
+    "name": "Bamako Sotrama",
+    "operator": "Sotrama",
+    "country": "ml",
+    "city": "Bamako",
+    "region": "africa",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/bamako",
+    "lat": 12.6281,
+    "lon": -7.9914,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/bamako/-/raw/main/gtfs_Public_Transport_Bamako_Sotrama_01_01_2020_06_42_48.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "rw-kigali-digital-transport-for-africa-discovery",
+    "name": "Kigali",
+    "operator": "Digital Transport for Africa",
+    "country": "rw",
+    "city": "Kigali",
+    "region": "africa",
+    "modes": [
+      "bus",
+      "other"
+    ],
+    "homepage": "https://gitlab.com/digitaltransport/data/africa/kigali",
+    "lat": -1.9548,
+    "lon": 30.089,
+    "static": [
+      "https://gitlab.com/digitaltransport/data/africa/kigali/-/raw/main/GTFS%20Datasets/Kigali_GTFS.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
     "id": "th-office-of-transport-and-traffic-policy-and-planning-otp-discovery",
     "name": "Namtang Thailand",
     "operator": "Office of Transport and Traffic Policy and Planning (OTP)",
@@ -69,8 +217,8 @@
       "ferry"
     ],
     "homepage": "https://namtang.otp.go.th",
-    "lat": 13.7618,
-    "lon": 100.5139,
+    "lat": 13.7672,
+    "lon": 100.5186,
     "static": [
       "https://namtang-api.otp.go.th/download/namtang-gtfs.zip"
     ],
@@ -91,154 +239,6 @@
     "lon": 10.0609,
     "static": [
       "https://gps.sncft.com.tn/gps/gtfs_ALL.ZIP"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "ci-abidjan-digital-transport-for-africa-discovery",
-    "name": "Grand Abidjan",
-    "operator": "Digital Transport for Africa",
-    "country": "ci",
-    "city": "Abidjan",
-    "region": "africa",
-    "modes": [
-      "bus",
-      "ferry"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/abidjan",
-    "lat": 5.3735181,
-    "lon": -4.0135168,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/abidjan/raw/master/Donn%C3%A9es/abidjan.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "ml-bamako-sotrama-discovery",
-    "name": "Bamako Sotrama",
-    "operator": "Sotrama",
-    "country": "ml",
-    "city": "Bamako",
-    "region": "africa",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/bamako",
-    "lat": 12.6770452,
-    "lon": -7.953344,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/bamako/-/raw/main/gtfs_Public_Transport_Bamako_Sotrama_01_01_2020_06_42_48.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "gh-accra-accra-department-of-transport-discovery",
-    "name": "Accra",
-    "operator": "Accra Department of Transport",
-    "country": "gh",
-    "city": "Accra",
-    "region": "africa",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/accra",
-    "lat": 5.5923915,
-    "lon": -0.2194433,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/accra/raw/master/GTFS/GTFS_Accra.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "rw-kigali-digital-transport-for-africa-discovery",
-    "name": "Kigali",
-    "operator": "Digital Transport for Africa",
-    "country": "rw",
-    "city": "Kigali",
-    "region": "africa",
-    "modes": [
-      "bus",
-      "other"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/kigali",
-    "lat": -1.962185,
-    "lon": 30.09541,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/kigali/-/raw/main/GTFS%20Datasets/Kigali_GTFS.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "cd-kinshasa-digital-transport-for-africa-discovery",
-    "name": "Kinshasa",
-    "operator": "Digital Transport for Africa",
-    "country": "cd",
-    "city": "Kinshasa",
-    "region": "africa",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/kinshasa",
-    "lat": -4.370345,
-    "lon": 15.318054,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/kinshasa/-/raw/main/GTFS%20Datasets/Kinshasa_GTFS.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "ke-nairobi-digital-transport-for-africa-discovery",
-    "name": "Nairobi matatus",
-    "operator": "Digital Transport for Africa",
-    "country": "ke",
-    "city": "Nairobi",
-    "region": "africa",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/nairobi",
-    "lat": -1.203090316,
-    "lon": 36.780871,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/nairobi/-/raw/master/Data/GTFS.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "et-addis-ababa-digital-transport-for-africa-discovery",
-    "name": "Addis Ababa",
-    "operator": "Digital Transport for Africa",
-    "country": "et",
-    "city": "Addis Ababa",
-    "region": "africa",
-    "modes": [
-      "bus",
-      "tram"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/addis-ababa",
-    "lat": 9.0187352,
-    "lon": 38.7912061,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/addis-ababa/-/raw/master/Addis%20Ababa%20GTFS_2023/et-addisababa.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "cm-douala-systra-digital-transport-for-africa-discovery",
-    "name": "Douala",
-    "operator": "SYSTRA / Digital Transport for Africa",
-    "country": "cm",
-    "city": "Douala",
-    "region": "africa",
-    "modes": [
-      "bus",
-      "other"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/africa/douala",
-    "lat": 4.0472506,
-    "lon": 9.716214,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/africa/douala/-/raw/master/GTFS-SYSTRA/GTFS-SYSTRA.zip"
     ],
     "origin": "discovery"
   }

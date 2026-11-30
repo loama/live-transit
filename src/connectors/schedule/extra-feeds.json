@@ -233,8 +233,8 @@
       "https://data.jr.ggu.cz/results/latest/CZPTT_GTFS.zip"
     ],
     "origin": "transitland:f-czptt~cz",
-    "lat": 49.9386,
-    "lon": 15.0161
+    "lat": 49.9179,
+    "lon": 14.9894
   },
   {
     "id": "sched-fr-ajaccio-u-vagabondu",
@@ -286,7 +286,7 @@
     ],
     "homepage": "https://www.oise-mobilite.fr/",
     "lat": 49.4268,
-    "lon": 2.0847,
+    "lon": 2.0846,
     "license": "https://transport.data.gouv.fr/datasets/donnees-theoriques-et-temps-reel-du-reseau-corolis-interurbain-communaute-dagglomeration-du-beauvaisis",
     "static": [
       "https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=COROLIS_INT&dataFormat=GTFS&dataProfil=OPENDATA"
@@ -380,8 +380,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr/",
-    "lat": 50.0997,
-    "lon": 3.4262,
+    "lat": 50.0998,
+    "lon": 3.424,
     "license": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-gtfs-du-reseau-routier-regional-de-transport-scolaire-et-interurbain-59-nord",
     "static": [
       "https://geocatalogue.hautsdefrance.fr/gtfs/RHDF_GTFS_COM_SCO_59_P3B.zip"
@@ -503,6 +503,25 @@
     "origin": "transitland:f-meribus~fr"
   },
   {
+    "id": "sched-fr-nantes-yole",
+    "name": "Yolé",
+    "operator": "Yolé",
+    "country": "fr",
+    "city": "Nantes",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://nombalais-mobilite.fr/",
+    "license": "https://transport.data.gouv.fr/datasets/reseau-transport-urbain-yole-bus-gtfs-1",
+    "static": [
+      "https://api.pysae.com/api/v4/groups/challans/gtfs/pub"
+    ],
+    "origin": "transitland:f-yole~bus~challans~fr",
+    "lat": 46.845,
+    "lon": -1.8789
+  },
+  {
     "id": "sched-fr-nevers-bus-papillon",
     "name": "Bus Papillon",
     "operator": "Bus Papillon",
@@ -550,9 +569,9 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.remi-centrevaldeloire.fr/infos-reseau-car-remi-45/",
-    "lat": 47.6461,
-    "lon": 1.5183,
+    "homepage": "https://www.remi-centrevaldeloire.fr/infos-reseau-car-remi-41/",
+    "lat": 47.667,
+    "lon": 1.5167,
     "license": "https://transport.data.gouv.fr/datasets/remi-offre-theorique-mobilite-reseau-interurbain-regional",
     "static": [
       "https://data.centrevaldeloire.fr/api/explore/v2.1/catalog/datasets/offre-theorique-mobilite-remi/files/eeb5dcb26f8ef4bc4aedcae5193a9e8d"
@@ -653,7 +672,7 @@
     ],
     "origin": "transitland:f-filbleu~tours~fr",
     "lat": 47.3894,
-    "lon": 0.6894
+    "lon": 0.6895
   },
   {
     "id": "sched-fr-transdev",
@@ -670,8 +689,8 @@
       "https://www.data.gouv.fr/api/1/datasets/r/f0d13bee-97f8-4d7d-b7ea-4d96d0f9fde6"
     ],
     "origin": "transitland:f-skibus~belleville~fr",
-    "lat": 45.3185,
-    "lon": 6.5402
+    "lat": 45.321,
+    "lon": 6.5376
   },
   {
     "id": "sched-fr-tum-transport-urbain-menehildien",
@@ -929,8 +948,8 @@
       "bus"
     ],
     "homepage": "https://www.city-yuzawa.jp/soshiki/31/385.html",
-    "lat": 26.5823,
-    "lon": 127.2285,
+    "lat": 39.2084,
+    "lon": 140.4713,
     "static": [
       "https://www.akita-bus.or.jp/~akita-gtfs/bus-city-yuzawa01.zip"
     ],
@@ -947,8 +966,8 @@
       "bus"
     ],
     "homepage": "http://www.aguni-archive.jp/access/",
-    "lat": 24.3943,
-    "lon": 123.8072,
+    "lat": 26.5823,
+    "lon": 127.2285,
     "static": [
       "https://api3.ottop.org/download/gtfs/ooXuXei4op7y/2000020473553"
     ],
@@ -964,8 +983,8 @@
       "bus"
     ],
     "homepage": "https://iriomote.com/top/routebus/",
-    "lat": 24.8059,
-    "lon": 125.2734,
+    "lat": 24.3943,
+    "lon": 123.8072,
     "static": [
       "https://api3.ottop.org/download/gtfs/ooXuXei4op7y/2360001013046"
     ],
@@ -1067,12 +1086,30 @@
       "bus"
     ],
     "homepage": "https://www.city.katagami.lg.jp/gyosei/lifescene/chiiki_kotsu/3192.html",
-    "lat": 39.9356,
-    "lon": 139.8481,
+    "lat": 39.8687,
+    "lon": 140.0447,
     "static": [
       "https://www.akita-bus.or.jp/~akita-gtfs/bus-katagamicity.zip"
     ],
     "origin": "transitland:f-bus~katagamicity~jp"
+  },
+  {
+    "id": "sched-jp-akita-2",
+    "name": "男鹿市",
+    "operator": "男鹿市",
+    "country": "jp",
+    "city": "Akita",
+    "region": "asia",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.city.oga.akita.jp/index.html",
+    "lat": 39.9389,
+    "lon": 139.8489,
+    "static": [
+      "https://www.city.oga.akita.jp/material/files/group/2/bus-ogacity-2.zip"
+    ],
+    "origin": "transitland:f-bus~ogacity~2~jp"
   },
   {
     "id": "sched-jp-asahikawa",
@@ -1193,7 +1230,7 @@
       "bus"
     ],
     "homepage": "http://www.hirobus.co.jp/route-bus/index.html",
-    "lat": 34.3903,
+    "lat": 34.3902,
     "lon": 132.4624,
     "static": [
       "https://ajt-mobusta-gtfs.mcapps.jp/static/9/current_data.zip"
@@ -1737,7 +1774,7 @@
     "homepage": "https://www.luxtram.lu/",
     "license": "https://data.public.lu/en/datasets/horaires-et-arrets-des-transport-publics-gtfs/",
     "static": [
-      "https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261112-064412/gtfs-20261111-20261212.zip"
+      "https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261126-054921/gtfs-20261125-20261231.zip"
     ],
     "origin": "transitland:f-u0-openov~lu",
     "lat": 49.6364,
@@ -3190,7 +3227,7 @@
     ],
     "homepage": "https://bc.transloc.com/",
     "lat": 42.3383,
-    "lon": -71.1671,
+    "lon": -71.1665,
     "static": [
       "https://bc.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
@@ -3226,7 +3263,7 @@
     ],
     "homepage": "https://www.theliftwp.com/",
     "lat": 39.9294,
-    "lon": -105.7945,
+    "lon": -105.7943,
     "static": [
       "https://theliftwp.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
@@ -3301,8 +3338,8 @@
       "https://ridestreamline.com/gtfs"
     ],
     "origin": "transitland:f-c815-streamlinetransit~mt~us",
-    "lat": 45.6858,
-    "lon": -111.0669
+    "lat": 45.6861,
+    "lon": -111.0667
   },
   {
     "id": "sched-us-brazos-transit-district",
@@ -3335,8 +3372,8 @@
       "https://mybreckfreeride.com/gtfs"
     ],
     "origin": "transitland:f-breckenridgefreeride~co~us",
-    "lat": 39.4832,
-    "lon": -106.0457
+    "lat": 39.4823,
+    "lon": -106.0461
   },
   {
     "id": "sched-us-bremerton-paratransit-services",
@@ -3635,7 +3672,7 @@
     ],
     "homepage": "https://www.cheyenneandarapaho-nsn.gov/transportation/tribal-transit",
     "lat": 35.5302,
-    "lon": -98.586,
+    "lon": -98.6016,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5269/CATT_GTFS.zip"
     ],
@@ -3953,7 +3990,7 @@
       "bus"
     ],
     "homepage": "https://www.coretransit.org/",
-    "lat": 39.6384,
+    "lat": 39.6377,
     "lon": -106.5303,
     "static": [
       "https://gtfs.coretransit.org/"
@@ -4957,7 +4994,7 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://www.pacs-ky.org/Public-Transportation",
+    "homepage": "https://www.pacs-ky.org/Public-Transportation",
     "lat": 36.8566,
     "lon": -87.4848,
     "static": [
@@ -5405,12 +5442,30 @@
       "bus"
     ],
     "homepage": "https://kwtransit.com/",
-    "static": [
-      "https://data.trilliumtransit.com/gtfs/keywest-fl-us/keywest-fl-us.zip"
-    ],
-    "origin": "transitland:f-dhm-keywest~fl~us",
     "lat": 24.5715,
-    "lon": -81.749
+    "lon": -81.749,
+    "static": [
+      "https://passio3.com/keywest/passioTransit/gtfs/google_transit.zip"
+    ],
+    "origin": "transitland:f-dhm-keywest~fl~us"
+  },
+  {
+    "id": "sched-us-killeen-hill-country-transit-district",
+    "name": "Hill Country Transit District",
+    "operator": "Hill Country Transit District",
+    "country": "us",
+    "city": "Killeen",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.takethehop.com/",
+    "lat": 31.0916,
+    "lon": -97.6068,
+    "static": [
+      "https://api.us.sparelabs.com/v1/fixedRoute/public/a376fec9-97da-4d25-aa03-f0fbc665e4fa/gtfs.zip"
+    ],
+    "origin": "transitland:f-hctd~tx~us"
   },
   {
     "id": "sched-us-kingsville-kleberg-county",
@@ -5592,6 +5647,24 @@
       "https://storage.googleapis.com/routable-ai-core_exported-gtfs-feeds/56/schedule/latest"
     ],
     "origin": "transitland:f-link~lines~loops~oh~us"
+  },
+  {
+    "id": "sched-us-lansing-eaton-county-transportation-authority",
+    "name": "Eaton County Transportation Authority",
+    "operator": "Eaton County Transportation Authority",
+    "country": "us",
+    "city": "Lansing",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.cata.org/",
+    "lat": 42.7273,
+    "lon": -84.5313,
+    "static": [
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13088/google_transit.zip"
+    ],
+    "origin": "transitland:f-eatoncountytransportationauthority~mi~us"
   },
   {
     "id": "sched-us-lansing-jackson-area-transportation-authority",
@@ -7558,7 +7631,7 @@
       "bus"
     ],
     "homepage": "https://mayo.transloc.com/",
-    "lat": 44.0217,
+    "lat": 44.0215,
     "lon": -92.4814,
     "static": [
       "https://mayo.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
