@@ -241,44 +241,5 @@
       "https://gps.sncft.com.tn/gps/gtfs_ALL.ZIP"
     ],
     "origin": "discovery"
-  },
-  {
-    "id": "ua-lviv-lvivavtodor-discovery",
-    "name": "Lviv public transport",
-    "operator": "Lvivavtodor",
-    "country": "ua",
-    "city": "Lviv",
-    "region": "europe",
-    "modes": [
-      "bus",
-      "tram"
-    ],
-    "homepage": "https://lvivavtodor.com.ua",
-    "lat": 49.837721,
-    "lon": 24.004907,
-    "static": [
-      "http://track.ua-gis.com/gtfs/lviv/static.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "ph-manila-sakay-ph-discovery",
-    "name": "Sakay.ph Manila",
-    "operator": "Sakay.ph",
-    "country": "ph",
-    "city": "Manila",
-    "region": "asia",
-    "modes": [
-      "rail",
-      "bus"
-    ],
-    "homepage": "https://github.com/sakayph/gtfs",
-    "lat": 14.6668,
-    "lon": 121.035,
-    "license": "CC-BY",
-    "static": [
-      "https://github.com/sakayph/gtfs/archive/master.zip"
-    ],
-    "origin": "discovery"
   }
 ]
