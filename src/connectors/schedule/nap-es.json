@@ -4,6 +4,7 @@
     "name": "AECFA slots",
     "operator": "AECFA",
     "country": "es",
+    "city": "Toledo",
     "region": "europe",
     "modes": [
       "bus"
@@ -69,8 +70,8 @@
       "bus"
     ],
     "homepage": "http://www.alsa.es",
-    "lat": 40.5549,
-    "lon": -3.6736,
+    "lat": 40.5606,
+    "lon": -3.6853,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -167,7 +168,7 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://",
+    "homepage": "http://www.lacantabrica.com",
     "lat": 43.3639,
     "lon": -3.8859,
     "license": "https://nap.transportes.gob.es/licencia-datos",
@@ -188,8 +189,8 @@
       "bus"
     ],
     "homepage": "https://transviago.com/autobuses-hispano-chelvana/",
-    "lat": 39.3076,
-    "lon": -0.4228,
+    "lat": 39.3053,
+    "lon": -0.4321,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -268,8 +269,8 @@
       "bus"
     ],
     "homepage": "http://www.ambmobilitat.cat",
-    "lat": 41.4027,
-    "lon": 2.1131,
+    "lat": 41.4035,
+    "lon": 2.1116,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -288,8 +289,8 @@
       "bus"
     ],
     "homepage": "https://www.ctaconecta.com",
-    "lat": 43.3719,
-    "lon": -5.7941,
+    "lat": 43.3697,
+    "lon": -5.7972,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -544,7 +545,7 @@
       "bus"
     ],
     "homepage": "http://www.emtmadrid.es",
-    "lat": 40.4249,
+    "lat": 40.4253,
     "lon": -3.6858,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
@@ -584,8 +585,8 @@
       "bus"
     ],
     "homepage": "http://www.emtmalaga.es",
-    "lat": 36.7225,
-    "lon": -4.4414,
+    "lat": 36.723,
+    "lon": -4.4417,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -723,8 +724,8 @@
       "bus"
     ],
     "homepage": "https://www.emtvalencia.es",
-    "lat": 39.468,
-    "lon": -0.3713,
+    "lat": 39.4685,
+    "lon": -0.3708,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -862,8 +863,8 @@
       "bus"
     ],
     "homepage": "https://www.avanzabus.com/",
-    "lat": 41.6668,
-    "lon": -0.7667,
+    "lat": 42.0036,
+    "lon": -0.6575,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1121,8 +1122,8 @@
       "bus"
     ],
     "homepage": "https://www.bus.gal/",
-    "lat": 42.7395,
-    "lon": -8.2425,
+    "lat": 42.7375,
+    "lon": -8.269,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1135,7 +1136,7 @@
     "name": "Autobuses y trenes en Cataluña (versión completa)",
     "operator": "Generalitat de Catalunya",
     "country": "es",
-    "city": "Barcelona",
+    "city": "Mataró",
     "region": "europe",
     "modes": [
       "bus",
@@ -1145,8 +1146,8 @@
       "tram"
     ],
     "homepage": "https://www.ajuntamentabrera.cat/files/doc4308/pals-15.pdf",
-    "lat": 41.563,
-    "lon": 2.1089,
+    "lat": 41.5668,
+    "lon": 2.113,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1169,8 +1170,8 @@
       "tram"
     ],
     "homepage": "https://www.ajuntamentabrera.cat/files/doc4308/pals-15.pdf",
-    "lat": 41.5441,
-    "lon": 2.0965,
+    "lat": 41.5478,
+    "lon": 2.1018,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1522,14 +1523,13 @@
     "name": "Cercanías Renfe",
     "operator": "RENFE",
     "country": "es",
-    "city": "Burgos",
     "region": "europe",
     "modes": [
       "rail",
       "bus"
     ],
     "homepage": "https://www.renfe.com/es/es/cercanias",
-    "lat": 41.8963,
+    "lat": 41.8419,
     "lon": -3.7026,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
@@ -1789,8 +1789,8 @@
       "tram"
     ],
     "homepage": "https://www.euskotren.eus/eu/funicular",
-    "lat": 43.2598,
-    "lon": -2.6803,
+    "lat": 43.26,
+    "lon": -2.6802,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -2152,7 +2152,7 @@
       "bus"
     ],
     "homepage": "https://lurraldebus.eus/",
-    "lat": 43.2723,
+    "lat": 43.2724,
     "lon": -1.9923,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
@@ -2830,8 +2830,8 @@
       "ferry"
     ],
     "homepage": "http://siu.ctas.ctan.es/es/index.php",
-    "lat": 37.134,
-    "lon": -4.5467,
+    "lat": 37.1335,
+    "lon": -4.5477,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
