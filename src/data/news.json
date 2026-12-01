@@ -1,15 +1,5 @@
 [
   {
-    "id": "bart-app-redesign-2026-12-01",
-    "date": "2026-12-01",
-    "title": "BART releases redesigned official BART app",
-    "summary": "The refreshed app adds a beta AI chatbot, simpler parking payments and faster access to train times.",
-    "url": "https://www.bart.gov/news/articles/2026/news20261201",
-    "sourceIds": ["us-sf-bart"],
-    "country": "us",
-    "kind": "other"
-  },
-  {
     "id": "mbta-green-line-modernization-2026-11-30",
     "date": "2026-11-30",
     "title": "MBTA schedules heavy Green Line modernization construction for December 4–7",
