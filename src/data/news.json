@@ -1,5 +1,35 @@
 [
   {
+    "id": "bart-app-redesign-2026-12-01",
+    "date": "2026-12-01",
+    "title": "BART releases redesigned official BART app",
+    "summary": "The refreshed app adds a beta AI chatbot, simpler parking payments and faster access to train times.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261201",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "other"
+  },
+  {
+    "id": "mbta-green-line-modernization-2026-11-30",
+    "date": "2026-11-30",
+    "title": "MBTA schedules heavy Green Line modernization construction for December 4–7",
+    "summary": "The MBTA reminded riders that major Green Line construction is planned from 4 to 7 December 2026 as part of its modernization programme.",
+    "url": "https://www.mbta.com/news/2026-11-30/reminder-mbta-prioritizing-investments-the-green-line-modernization-program",
+    "sourceIds": ["us-boston-mbta"],
+    "country": "us",
+    "kind": "closure"
+  },
+  {
+    "id": "bart-oak-reduced-service-2026-11-25",
+    "date": "2026-11-25",
+    "title": "BART Oakland Airport connector has reduced service on December 3",
+    "summary": "Maintenance from 5am to 6am on 3 December 2026 means average waits of 9 minutes for the OAK service.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261023-0",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "timetable_change"
+  },
+  {
     "id": "mbta-winter-2027-service-2026-11-23",
     "date": "2026-11-23",
     "title": "MBTA announces Winter 2027 service updates from December 13",
