@@ -5,7 +5,8 @@ declare global {
 }
 
 function connect(): postgres.Sql {
-  const url = process.env.DATABASE_URL ?? process.env.POSTGRES_URL;
+  // LIVE_TRANSIT_DATABASE_URL wins over the Marketplace-managed DATABASE_URL, which cannot be edited in place.
+  const url = process.env.LIVE_TRANSIT_DATABASE_URL ?? process.env.DATABASE_URL ?? process.env.POSTGRES_URL;
   if (!url) throw new Error("DATABASE_URL is not set");
   const local = /localhost|127\.0\.0\.1/.test(url);
   return postgres(url, {
