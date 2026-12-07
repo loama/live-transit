@@ -26,11 +26,12 @@
     "city": "Lovec",
     "region": "europe",
     "modes": [
-      "rail"
+      "rail",
+      "bus"
     ],
     "homepage": "https://www.bdz.bg/",
     "lat": 42.7317,
-    "lon": 24.7769,
+    "lon": 24.7785,
     "static": [
       "https://jbb.ghsq.de/gtfs/bg-bdz.gtfs.zip"
     ],
@@ -194,7 +195,7 @@
     ],
     "homepage": "https://kbus.transloc.com/",
     "lat": 45.031,
-    "lon": -64.7772,
+    "lon": -64.7764,
     "static": [
       "https://kbus.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
@@ -234,7 +235,7 @@
     ],
     "origin": "transitland:f-czptt~cz",
     "lat": 49.9179,
-    "lon": 14.9894
+    "lon": 15.0486
   },
   {
     "id": "sched-fr-ajaccio-u-vagabondu",
@@ -410,15 +411,15 @@
   },
   {
     "id": "sched-fr-grenoble-2-alpes",
-    "name": "2 alpes",
-    "operator": "2 alpes",
+    "name": "2 ALPES",
+    "operator": "2 ALPES",
     "country": "fr",
     "city": "Grenoble",
     "region": "europe",
     "modes": [
       "bus"
     ],
-    "homepage": "http://www.autocars-resalp.com/lignes-horaires/navettes-station-2-alpes",
+    "homepage": "http://www.resalp.fr/",
     "lat": 45.011,
     "lon": 6.1238,
     "license": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2025-2026",
@@ -519,7 +520,7 @@
     ],
     "origin": "transitland:f-yole~bus~challans~fr",
     "lat": 46.845,
-    "lon": -1.8789
+    "lon": -1.8782
   },
   {
     "id": "sched-fr-nevers-bus-papillon",
@@ -569,9 +570,9 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.remi-centrevaldeloire.fr/infos-reseau-car-remi-41/",
-    "lat": 47.667,
-    "lon": 1.5167,
+    "homepage": "https://berry_ldt.maxtrip.fr/",
+    "lat": 47.6782,
+    "lon": 1.5211,
     "license": "https://transport.data.gouv.fr/datasets/remi-offre-theorique-mobilite-reseau-interurbain-regional",
     "static": [
       "https://data.centrevaldeloire.fr/api/explore/v2.1/catalog/datasets/offre-theorique-mobilite-remi/files/eeb5dcb26f8ef4bc4aedcae5193a9e8d"
@@ -590,8 +591,8 @@
       "tram"
     ],
     "homepage": "https://www.tao-mobilites.fr/",
-    "lat": 47.9061,
-    "lon": 1.9111,
+    "lat": 47.9065,
+    "lon": 1.9102,
     "license": "https://transport.data.gouv.fr/datasets/gtfs-netex-et-gtfs-rt-reseau-tao-orleans-metropole",
     "static": [
       "https://chouette.enroute.mobi/api/v1/datas/keolis_orleans.gtfs.zip"
@@ -672,7 +673,7 @@
     ],
     "origin": "transitland:f-filbleu~tours~fr",
     "lat": 47.3894,
-    "lon": 0.6895
+    "lon": 0.6894
   },
   {
     "id": "sched-fr-transdev",
@@ -1104,8 +1105,8 @@
       "bus"
     ],
     "homepage": "https://www.city.oga.akita.jp/index.html",
-    "lat": 39.9389,
-    "lon": 139.8489,
+    "lat": 39.9356,
+    "lon": 139.8481,
     "static": [
       "https://www.city.oga.akita.jp/material/files/group/2/bus-ogacity-2.zip"
     ],
@@ -1230,7 +1231,7 @@
       "bus"
     ],
     "homepage": "http://www.hirobus.co.jp/route-bus/index.html",
-    "lat": 34.3902,
+    "lat": 34.3903,
     "lon": 132.4624,
     "static": [
       "https://ajt-mobusta-gtfs.mcapps.jp/static/9/current_data.zip"
@@ -1320,8 +1321,8 @@
       "bus"
     ],
     "homepage": "https://www.h-kitamibus.co.jp/",
-    "lat": 43.8091,
-    "lon": 143.8508,
+    "lat": 43.8097,
+    "lon": 143.8567,
     "static": [
       "https://drive.google.com/uc?export=view&id=13MQ00Oq6pJgHpB2jz5nG1iay0fEyXpAj"
     ],
@@ -1777,8 +1778,8 @@
       "https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261126-054921/gtfs-20261125-20261231.zip"
     ],
     "origin": "transitland:f-u0-openov~lu",
-    "lat": 49.6364,
-    "lon": 6.0894
+    "lat": 49.6342,
+    "lon": 6.0918
   },
   {
     "id": "sched-lv-riga-vivi",
@@ -3372,8 +3373,8 @@
       "https://mybreckfreeride.com/gtfs"
     ],
     "origin": "transitland:f-breckenridgefreeride~co~us",
-    "lat": 39.4823,
-    "lon": -106.0461
+    "lat": 39.4821,
+    "lon": -106.0459
   },
   {
     "id": "sched-us-bremerton-paratransit-services",
@@ -3458,8 +3459,8 @@
       "bus"
     ],
     "homepage": "https://essexcountyny.gov/transportation/",
-    "lat": 44.2817,
-    "lon": -73.5978,
+    "lat": 44.2843,
+    "lon": -73.9634,
     "static": [
       "https://essexcountytransit.etch.app/api/exports/gtfs"
     ],
@@ -4995,8 +4996,8 @@
       "bus"
     ],
     "homepage": "https://www.pacs-ky.org/Public-Transportation",
-    "lat": 36.8566,
-    "lon": -87.4848,
+    "lat": 36.8567,
+    "lon": -87.4849,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/12000/pacs_ky_gtfs.zip"
     ],
@@ -5288,6 +5289,24 @@
     "origin": "transitland:f-sanjuancapistrano~ca~us"
   },
   {
+    "id": "sched-us-jackson-jackson-transit-authority",
+    "name": "Jackson Transit Authority",
+    "operator": "Jackson Transit Authority",
+    "country": "us",
+    "city": "Jackson",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.ridejta.com/",
+    "lat": 35.6319,
+    "lon": -88.8189,
+    "static": [
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11658/jta_tn_gtfs.zip"
+    ],
+    "origin": "transitland:f-jackson~tn~us"
+  },
+  {
     "id": "sched-us-joplin-city-of-joplin",
     "name": "City of Joplin",
     "operator": "City of Joplin",
@@ -5442,8 +5461,8 @@
       "bus"
     ],
     "homepage": "https://kwtransit.com/",
-    "lat": 24.5715,
-    "lon": -81.749,
+    "lat": 24.5701,
+    "lon": -81.7519,
     "static": [
       "https://passio3.com/keywest/passioTransit/gtfs/google_transit.zip"
     ],
@@ -5659,8 +5678,8 @@
       "bus"
     ],
     "homepage": "https://www.cata.org/",
-    "lat": 42.7273,
-    "lon": -84.5313,
+    "lat": 42.7272,
+    "lon": -84.5329,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13088/google_transit.zip"
     ],
@@ -5985,7 +6004,7 @@
     ],
     "homepage": "https://developsanpedro.com/",
     "lat": 33.7353,
-    "lon": -118.2805,
+    "lon": -118.2797,
     "static": [
       "https://sanpedrotrolleys.tripshot.com/v1/gtfs.zip?regionId=CA558DDC-D7F2-4B48-9CAC-DEEA1134F820"
     ],
@@ -7042,7 +7061,7 @@
     ],
     "homepage": "https://www.murraytransit.com/",
     "lat": 36.6163,
-    "lon": -88.3134,
+    "lon": -88.3132,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11961/mcta_ky_gtfs.zip"
     ],
@@ -7203,8 +7222,8 @@
       "bus"
     ],
     "homepage": "https://www.townofwarwick.org/municipal-transit/",
-    "lat": 41.2612,
-    "lon": -74.3608,
+    "lat": 41.2606,
+    "lon": -74.36,
     "static": [
       "https://s3.amazonaws.com/datatools-511ny/public/Town_of_Warwick.zip"
     ],
@@ -7978,7 +7997,7 @@
     ],
     "origin": "transitland:f-9qb-sonomacounty~ca~us",
     "lat": 38.4126,
-    "lon": -122.7181
+    "lon": -122.718
   },
   {
     "id": "sched-us-santa-rosa-sonoma-marin-area-rail-transit",
@@ -8741,8 +8760,8 @@
       "bus"
     ],
     "homepage": "https://c-carts.com/",
-    "lat": 40.3107,
-    "lon": -88.1533,
+    "lat": 40.3097,
+    "lon": -88.154,
     "static": [
       "https://c-carts.com/api/gtfs"
     ],

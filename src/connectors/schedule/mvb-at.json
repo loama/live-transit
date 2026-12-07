@@ -10,8 +10,8 @@
       "bus"
     ],
     "homepage": "https://data.mobilitaetsverbuende.at",
-    "lat": 47.9427,
-    "lon": 14.3667,
+    "lat": 47.9241,
+    "lon": 14.3812,
     "license": "https://data.mobilitaetsverbuende.at/api/public/v1/licenses/1/versions/2/files/en",
     "attribution": "Data source: Mobilitätsverbünde Österreich OG - data.mobilitaetsverbuende.at",
     "static": [
@@ -31,7 +31,7 @@
       "bus"
     ],
     "homepage": "https://www.linzag.at",
-    "lat": 48.2851,
+    "lat": 48.283,
     "lon": 14.2921,
     "license": "https://data.mobilitaetsverbuende.at/api/public/v1/licenses/1/versions/2/files/en",
     "attribution": "Data source: Mobilitätsverbünde Österreich OG - data.mobilitaetsverbuende.at",
@@ -116,8 +116,8 @@
       "metro"
     ],
     "homepage": "https://www.vor.at",
-    "lat": 48.1875,
-    "lon": 16.2224,
+    "lat": 48.1918,
+    "lon": 16.1911,
     "license": "https://data.mobilitaetsverbuende.at/api/public/v1/licenses/1/versions/2/files/en",
     "attribution": "Data source: Mobilitätsverbünde Österreich OG - data.mobilitaetsverbuende.at",
     "static": [
@@ -140,8 +140,8 @@
       "rail"
     ],
     "homepage": "https://www.verbundlinie.at",
-    "lat": 47.1296,
-    "lon": 15.4276,
+    "lat": 47.1346,
+    "lon": 15.4331,
     "license": "https://data.mobilitaetsverbuende.at/api/public/v1/licenses/1/versions/2/files/en",
     "attribution": "Data source: Mobilitätsverbünde Österreich OG - data.mobilitaetsverbuende.at",
     "static": [
@@ -165,8 +165,8 @@
       "cable"
     ],
     "homepage": "https://www.vvt.at",
-    "lat": 47.2697,
-    "lon": 11.4512,
+    "lat": 47.2661,
+    "lon": 11.477,
     "license": "https://data.mobilitaetsverbuende.at/api/public/v1/licenses/1/versions/2/files/en",
     "attribution": "Data source: Mobilitätsverbünde Österreich OG - data.mobilitaetsverbuende.at",
     "static": [
@@ -185,8 +185,8 @@
       "bus"
     ],
     "homepage": "https://www.vmobil.at",
-    "lat": 47.2868,
-    "lon": 9.7342,
+    "lat": 47.2964,
+    "lon": 9.7364,
     "license": "https://data.mobilitaetsverbuende.at/api/public/v1/licenses/1/versions/2/files/en",
     "attribution": "Data source: Mobilitätsverbünde Österreich OG - data.mobilitaetsverbuende.at",
     "static": [

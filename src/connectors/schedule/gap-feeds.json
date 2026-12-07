@@ -30,8 +30,8 @@
       "tram"
     ],
     "homepage": "https://www.granderecife.pe.gov.br",
-    "lat": -8.0344,
-    "lon": -34.926,
+    "lat": -8.0346,
+    "lon": -34.9249,
     "static": [
       "https://www.granderecife.pe.gov.br/gtfs/gtfs.zip"
     ],
@@ -217,8 +217,8 @@
       "ferry"
     ],
     "homepage": "https://namtang.otp.go.th",
-    "lat": 13.7672,
-    "lon": 100.5186,
+    "lat": 13.762,
+    "lon": 100.5215,
     "static": [
       "https://namtang-api.otp.go.th/download/namtang-gtfs.zip"
     ],
@@ -239,6 +239,218 @@
     "lon": 10.0609,
     "static": [
       "https://gps.sncft.com.tn/gps/gtfs_ALL.ZIP"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cl-santiago-dtpm-discovery",
+    "name": "Red Movilidad Santiago",
+    "operator": "DTPM",
+    "country": "cl",
+    "city": "Santiago",
+    "region": "latam",
+    "modes": [
+      "bus",
+      "metro",
+      "tram"
+    ],
+    "homepage": "https://www.dtpm.cl",
+    "lat": -33.54168699995746,
+    "lon": -70.67757400456435,
+    "static": [
+      "https://www.dtpm.cl/descargas/gtfs/GTFS_20261003.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "ec-cuenca-proyecto-morlaco-community-discovery",
+    "name": "Cuenca urban buses",
+    "operator": "Proyecto Morlaco (community)",
+    "country": "ec",
+    "city": "Cuenca",
+    "region": "latam",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://nezusas.github.io/morlaco/",
+    "lat": -2.895254,
+    "lon": -78.999016,
+    "static": [
+      "https://nezusas.github.io/morlaco/datos/gtfs/cuenca-buses.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cy-cyprus-public-transport-motion-discovery-region-6",
+    "name": "Cyprus buses region 6",
+    "operator": "Cyprus Public Transport (Motion)",
+    "country": "cy",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.motionbuscard.org.cy",
+    "lat": 34.6819785912338,
+    "lon": 33.0126294874865,
+    "static": [
+      "https://www.motionbuscard.org.cy/opendata/downloadfile?file=GTFS%5C6_google_transit.zip&rel=True"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cy-cyprus-public-transport-motion-discovery-region-5",
+    "name": "Cyprus buses region 5",
+    "operator": "Cyprus Public Transport (Motion)",
+    "country": "cy",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.motionbuscard.org.cy",
+    "lat": 34.9334029393136,
+    "lon": 33.3740908195367,
+    "static": [
+      "https://www.motionbuscard.org.cy/opendata/downloadfile?file=GTFS%5C5_google_transit.zip&rel=True"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cy-cyprus-public-transport-motion-discovery-region-10",
+    "name": "Cyprus buses region 10",
+    "operator": "Cyprus Public Transport (Motion)",
+    "country": "cy",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.motionbuscard.org.cy",
+    "lat": 34.8678497137238,
+    "lon": 33.3990672746605,
+    "static": [
+      "https://www.motionbuscard.org.cy/opendata/downloadfile?file=GTFS%5C10_google_transit.zip&rel=True"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cy-cyprus-public-transport-motion-discovery-region-9",
+    "name": "Cyprus buses region 9",
+    "operator": "Cyprus Public Transport (Motion)",
+    "country": "cy",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.motionbuscard.org.cy",
+    "lat": 35.148448138675,
+    "lon": 33.3531792919703,
+    "static": [
+      "https://www.motionbuscard.org.cy/opendata/downloadfile?file=GTFS%5C9_google_transit.zip&rel=True"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cy-cyprus-public-transport-motion-discovery-region-4",
+    "name": "Cyprus buses region 4",
+    "operator": "Cyprus Public Transport (Motion)",
+    "country": "cy",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.motionbuscard.org.cy",
+    "lat": 35.0329272508308,
+    "lon": 33.9920359086308,
+    "static": [
+      "https://www.motionbuscard.org.cy/opendata/downloadfile?file=GTFS%5C4_google_transit.zip&rel=True"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "cy-cyprus-public-transport-motion-discovery-region-2",
+    "name": "Cyprus buses region 2",
+    "operator": "Cyprus Public Transport (Motion)",
+    "country": "cy",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.motionbuscard.org.cy",
+    "lat": 34.7850898122455,
+    "lon": 32.4275698885001,
+    "static": [
+      "https://www.motionbuscard.org.cy/opendata/downloadfile?file=GTFS%5C2_google_transit.zip&rel=True"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "in-kochi-kochi-metro-rail-limited-discovery",
+    "name": "Kochi Metro",
+    "operator": "Kochi Metro Rail Limited",
+    "country": "in",
+    "city": "Kochi",
+    "region": "asia",
+    "modes": [
+      "metro"
+    ],
+    "homepage": "https://kochimetro.org",
+    "lat": 9.9943,
+    "lon": 76.3182,
+    "static": [
+      "http://kochimetro.org/opendata/KMRLOpenData.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "in-kochi-jungle-bus-community-discovery",
+    "name": "Kochi bus network",
+    "operator": "Jungle Bus (community)",
+    "country": "in",
+    "city": "Kochi",
+    "region": "asia",
+    "modes": [
+      "ferry",
+      "bus"
+    ],
+    "homepage": "https://jungle-bus.github.io/KochiTransport/",
+    "lat": 10.02805,
+    "lon": 76.311397,
+    "static": [
+      "https://jungle-bus.github.io/KochiTransport/KochiTransport.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "es-granada-movilidad-granada-discovery",
+    "name": "Granada urban transport",
+    "operator": "Movilidad Granada",
+    "country": "es",
+    "city": "Granada",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://movilidadgranada.org",
+    "lat": 37.1718072,
+    "lon": -3.5998356,
+    "static": [
+      "http://movilidadgranada.org/gtfs/gtfs.zip"
+    ],
+    "origin": "discovery"
+  },
+  {
+    "id": "jp-busmaps-japan-open-data-discovery",
+    "name": "Yamanashi buses",
+    "operator": "BusMaps Japan open data",
+    "country": "jp",
+    "region": "asia",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://opendata.busmaps.jp",
+    "lat": 35.710267,
+    "lon": 138.462802,
+    "static": [
+      "http://opendata.busmaps.jp/yamanashi.zip"
     ],
     "origin": "discovery"
   }
