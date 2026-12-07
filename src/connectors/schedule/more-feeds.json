@@ -216,8 +216,8 @@
       "tram"
     ],
     "homepage": "http://www.letec.be",
-    "lat": 50.4751,
-    "lon": 5.0133,
+    "lat": 50.4656,
+    "lon": 5.0357,
     "static": [
       "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/tec/static"
     ],
@@ -345,8 +345,8 @@
       "metro"
     ],
     "homepage": "https://www.sofiatraffic.bg/",
-    "lat": 42.6906,
-    "lon": 23.3292,
+    "lat": 42.6938,
+    "lon": 23.3227,
     "static": [
       "https://gtfs.sofiatraffic.bg/api/v1/static"
     ],
@@ -531,8 +531,8 @@
       "ferry"
     ],
     "homepage": "https://sweg.de",
-    "lat": 47.1281,
-    "lon": 8.0215,
+    "lat": 47.0554,
+    "lon": 8.1817,
     "static": [
       "https://data.opentransportdata.swiss/de/dataset/timetable-2026-gtfs2020/permalink"
     ],
@@ -604,8 +604,8 @@
       "rail"
     ],
     "homepage": "https://www.idzk.cz",
-    "lat": 49.2569,
-    "lon": 17.7148,
+    "lat": 49.2528,
+    "lon": 17.7177,
     "static": [
       "https://hoermalmeister.github.io/gtfs-rehost/idzk/id-zk-all.zip"
     ],
@@ -644,8 +644,8 @@
       "metro"
     ],
     "homepage": "https://swwv.de/",
-    "lat": 52.8301,
-    "lon": 9.1599,
+    "lat": 52.8288,
+    "lon": 9.1262,
     "static": [
       "https://www.connect-info.net/opendata/gtfs/connect-nds-lowlevel/eyqasqtsse"
     ],
@@ -680,8 +680,8 @@
       "other"
     ],
     "homepage": "https://www.pendlerportal.de/",
-    "lat": 48.7131,
-    "lon": 9.0074,
+    "lat": 48.7212,
+    "lon": 9.0276,
     "static": [
       "http://vkrause.github.io/amarillo-bw-liberator/amarillo-bw.zip"
     ],
@@ -791,8 +791,8 @@
       "rail"
     ],
     "homepage": "http://www.hsl.fi/",
-    "lat": 61.829,
-    "lon": 25.0471,
+    "lat": 61.8817,
+    "lon": 24.954,
     "static": [
       "https://mobility.mobility-database.fintraffic.fi/static/finland_gtfs.zip"
     ],
@@ -850,8 +850,8 @@
       "ferry"
     ],
     "homepage": "https://www.tcl.fr/",
-    "lat": 45.7709,
-    "lon": 4.77,
+    "lat": 45.7697,
+    "lon": 4.7723,
     "static": [
       "https://gtfs.bus-tracker.fr/tcl.zip"
     ],
@@ -890,8 +890,8 @@
       "rail"
     ],
     "homepage": "https://www.iledefrance-mobilites.fr",
-    "lat": 48.835,
-    "lon": 2.3373,
+    "lat": 48.8317,
+    "lon": 2.3498,
     "static": [
       "http://gtfsidfm.clarifygdps.com/gtfs"
     ],
@@ -934,8 +934,8 @@
       "bus"
     ],
     "homepage": "https://ttc.com.ge",
-    "lat": 41.7119,
-    "lon": 44.8059,
+    "lat": 41.7141,
+    "lon": 44.8064,
     "static": [
       "https://jbb.ghsq.de/gtfs/ge-tbilisi.gtfs.zip"
     ],
@@ -953,7 +953,7 @@
     ],
     "homepage": "https://www.railway.ge/",
     "lat": 41.941,
-    "lon": 43.3851,
+    "lon": 43.3996,
     "static": [
       "https://georailway.com/gtfs/georgian-railway.zip"
     ],
@@ -1027,8 +1027,8 @@
       "ferry"
     ],
     "homepage": "https://www.anek.gr/",
-    "lat": 38.6584,
-    "lon": 23.0287,
+    "lat": 38.3852,
+    "lon": 23.3611,
     "static": [
       "https://jbb.ghsq.de/gtfs/gr-hellenic-train.gtfs.zip"
     ],
@@ -1064,7 +1064,7 @@
     ],
     "homepage": "https://www.atsk.hr",
     "lat": 45.4875,
-    "lon": 15.5635,
+    "lon": 15.5646,
     "static": [
       "https://gitlab.com/api/v4/projects/vekejsn%2Fgtfs-generators/packages/generic/karlovac-gtfs/latest/karlovac_gtfs.zip"
     ],
@@ -1245,8 +1245,8 @@
       "metro"
     ],
     "homepage": "http://www.mavcsoport.hu/",
-    "lat": 47.2344,
-    "lon": 19.3856,
+    "lat": 47.1375,
+    "lon": 19.3722,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt..gtfs.zip"
     ],
@@ -1317,8 +1317,8 @@
       "bus"
     ],
     "homepage": "https://www.mavcsoport.hu/",
-    "lat": 47.314,
-    "lon": 19.1208,
+    "lat": 47.1852,
+    "lon": 19.3078,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_helyk%C3%B6zi_busz.gtfs.zip"
     ],
@@ -1390,7 +1390,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/hajduszoboszlo",
-    "lat": 47.4414,
+    "lat": 47.4416,
     "lon": 21.3991,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_hajd%C3%BAszoboszl%C3%B3.gtfs.zip"
@@ -1445,7 +1445,7 @@
     ],
     "homepage": "https://www.mavcsoport.hu/",
     "lat": 47.8057,
-    "lon": 20.5693,
+    "lon": 20.5692,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_mez%C5%91k%C3%B6vesd.gtfs.zip"
     ],
@@ -1679,7 +1679,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/nyiregyhaza",
-    "lat": 47.9517,
+    "lat": 47.9516,
     "lon": 21.7161,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_ny%C3%ADregyh%C3%A1za.gtfs.zip"
@@ -1896,7 +1896,7 @@
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/szentes",
     "lat": 46.6626,
-    "lon": 20.2573,
+    "lon": 20.2577,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_szentes.gtfs.zip"
     ],
@@ -1931,7 +1931,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/szekesfehervar",
-    "lat": 47.1948,
+    "lat": 47.1949,
     "lon": 18.425,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_sz%C3%A9kesfeh%C3%A9rv%C3%A1r.gtfs.zip"
@@ -1985,7 +1985,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/bataszek",
-    "lat": 46.1976,
+    "lat": 46.1971,
     "lon": 18.716,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_b%C3%A1tasz%C3%A9k.gtfs.zip"
@@ -2021,7 +2021,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/szekszard",
-    "lat": 46.3467,
+    "lat": 46.3469,
     "lon": 18.6983,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_szeksz%C3%A1rd.gtfs.zip"
@@ -2075,7 +2075,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/karcag",
-    "lat": 47.3131,
+    "lat": 47.3133,
     "lon": 20.9199,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_karcag.gtfs.zip"
@@ -2129,7 +2129,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/ujszasz",
-    "lat": 47.2851,
+    "lat": 47.285,
     "lon": 20.0686,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_%C3%BAjsz%C3%A1sz.gtfs.zip"
@@ -2148,8 +2148,8 @@
       "bus"
     ],
     "homepage": "http://www2.gysev.hu/",
-    "lat": 47.2656,
-    "lon": 16.8233,
+    "lat": 47.3067,
+    "lon": 16.8508,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-gysev_zrt..gtfs.zip"
     ],
@@ -2274,7 +2274,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/balassagyarmat",
-    "lat": 48.0687,
+    "lat": 48.0686,
     "lon": 19.2961,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_balassagyarmat.gtfs.zip"
@@ -2293,7 +2293,7 @@
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/esztergom",
     "lat": 47.7817,
-    "lon": 18.7416,
+    "lon": 18.7413,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_esztergom.gtfs.zip"
     ],
@@ -2455,7 +2455,7 @@
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/siofok",
     "lat": 46.9003,
-    "lon": 18.0539,
+    "lon": 18.0545,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_si%C3%B3fok.gtfs.zip"
     ],
@@ -2509,7 +2509,7 @@
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/lenti",
     "lat": 46.6316,
-    "lon": 16.5428,
+    "lon": 16.5426,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_lenti.gtfs.zip"
     ],
@@ -2526,7 +2526,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/nagykanizsa",
-    "lat": 46.4526,
+    "lat": 46.4525,
     "lon": 16.9895,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_nagykanizsa.gtfs.zip"
@@ -2544,7 +2544,7 @@
       "bus"
     ],
     "homepage": "https://helyimenetrend.mavcsoport.hu/hu/menetrendek/helyi-jaratok/zalaegerszeg",
-    "lat": 46.8397,
+    "lat": 46.8396,
     "lon": 16.8339,
     "static": [
       "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_zalaegerszeg.gtfs.zip"
@@ -2580,8 +2580,8 @@
       "bus"
     ],
     "homepage": "https://www.flixbus.in",
-    "lat": 15.4088,
-    "lon": 77.7621,
+    "lat": 15.5124,
+    "lon": 78.0211,
     "static": [
       "http://gtfs.gis.flix.tech/gtfs_generic_india.zip"
     ],
@@ -2598,8 +2598,8 @@
       "bus"
     ],
     "homepage": "http://www.grandabus.it/",
-    "lat": 44.6508,
-    "lon": 7.8877,
+    "lat": 44.6558,
+    "lon": 7.8964,
     "static": [
       "https://proxy.busone.app/grandabus/gtfs.zip"
     ],
@@ -2616,8 +2616,8 @@
       "bus"
     ],
     "homepage": "https://pti.regione.sicilia.it",
-    "lat": 37.5588,
-    "lon": 14.761,
+    "lat": 37.5775,
+    "lon": 14.7487,
     "static": [
       "https://it.mangonese.dev/gtfs/sicily-coaches.gtfs.zip"
     ],
@@ -2635,7 +2635,7 @@
     ],
     "homepage": "http://www.amt.ct.it",
     "lat": 37.5154,
-    "lon": 15.0697,
+    "lon": 15.0698,
     "static": [
       "https://www.amts.ct.it/GTFS/AMTCT.zip"
     ],
@@ -2670,8 +2670,8 @@
       "bus"
     ],
     "homepage": "https://www.at-bus.it",
-    "lat": 43.6982,
-    "lon": 11.0535,
+    "lat": 43.6936,
+    "lon": 11.0321,
     "static": [
       "https://proxy.busone.app/toscana/gtfs.zip"
     ],
@@ -2688,8 +2688,8 @@
       "other"
     ],
     "homepage": "https://www.aeroitalia.com/",
-    "lat": 43.6839,
-    "lon": 10.2272,
+    "lat": 43.8025,
+    "lon": 10.3927,
     "static": [
       "https://www.sardegnamobilita.it/opendata/R_SARDEGTRASP_00030_10_cagliari_timetable.zip"
     ],
@@ -2784,8 +2784,8 @@
       "cable"
     ],
     "homepage": "https://www.gtt.to.it/cms/percorari/extraurbano",
-    "lat": 45.0747,
-    "lon": 7.6917,
+    "lat": 45.0761,
+    "lon": 7.6906,
     "static": [
       "https://proxy.busone.app/gtt/gtfs.zip"
     ],
@@ -2840,7 +2840,7 @@
       "tram"
     ],
     "homepage": "https://www.jr.cyberstation.ne.jp/",
-    "lat": 35.3118,
+    "lat": 35.3194,
     "lon": 136.9447,
     "static": [
       "https://jbb.ghsq.de/gtfs/jp-jr.gtfs.zip"
@@ -2916,8 +2916,8 @@
       "rail"
     ],
     "homepage": "https://www.autobusubilietai.lt",
-    "lat": 55.0096,
-    "lon": 23.961,
+    "lat": 55.0252,
+    "lon": 23.9178,
     "static": [
       "https://www.stops.lt/kautra/kautra/gtfs.zip"
     ],
@@ -2934,8 +2934,8 @@
       "bus"
     ],
     "homepage": "https://skopjebus.mk",
-    "lat": 41.9955,
-    "lon": 21.4546,
+    "lat": 41.9956,
+    "lon": 21.457,
     "static": [
       "https://www.modeshift.app/api/v1/9814b106-2afe-47c8-919b-bdec6a5e521e/transport/gtfs/gtfs.zip"
     ],
@@ -2989,7 +2989,7 @@
     ],
     "homepage": "https://www.europeansleeper.eu",
     "lat": 50.8814,
-    "lon": 5.9755,
+    "lon": 5.9,
     "static": [
       "https://jbb.ghsq.de/gtfs/eu-es.gtfs.zip"
     ],
@@ -3010,8 +3010,8 @@
       "rail"
     ],
     "homepage": "http://www.allgobus.nl",
-    "lat": 52.1181,
-    "lon": 5.4406,
+    "lat": 52.118,
+    "lon": 5.4321,
     "static": [
       "https://gtfs.openov.nl/gtfs-rt/gtfs-openov-nl.zip"
     ],
@@ -3173,8 +3173,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 50.8058,
-    "lon": 19.1195,
+    "lat": 50.8056,
+    "lon": 19.1187,
     "static": [
       "https://api.zbiorkom.live/api6-open/czestochowa/gtfs/default"
     ],
@@ -3318,8 +3318,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 54.5213,
-    "lon": 18.4845,
+    "lat": 54.5216,
+    "lon": 18.4849,
     "static": [
       "https://api.zbiorkom.live/api6-open/tricity/gtfs/GDYNIA"
     ],
@@ -3516,8 +3516,8 @@
       "tram"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 50.2976,
-    "lon": 18.9864,
+    "lat": 50.2973,
+    "lon": 18.9798,
     "static": [
       "https://api.zbiorkom.live/api6-open/gzm/gtfs/default"
     ],
@@ -3588,8 +3588,8 @@
       "bus"
     ],
     "homepage": "https://www.swietokrzyskie.pro",
-    "lat": 50.8042,
-    "lon": 20.8227,
+    "lat": 50.8039,
+    "lon": 20.821,
     "static": [
       "https://files.girlc.at/gtfs/swietokrzyskie.zip"
     ],
@@ -3606,7 +3606,7 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 50.8733,
+    "lat": 50.874,
     "lon": 20.6268,
     "static": [
       "https://api.zbiorkom.live/api6-open/kielce/gtfs/default"
@@ -3641,7 +3641,7 @@
     ],
     "homepage": "https://zbiorkom.live/",
     "lat": 52.554,
-    "lon": 19.715,
+    "lon": 19.7151,
     "static": [
       "https://api.zbiorkom.live/api6-open/plock/gtfs/default"
     ],
@@ -3802,8 +3802,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 51.2403,
-    "lon": 22.5607,
+    "lat": 51.2411,
+    "lon": 22.5629,
     "static": [
       "https://api.zbiorkom.live/api6-open/lublin/gtfs/default"
     ],
@@ -3972,8 +3972,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 51.398,
-    "lon": 21.1574,
+    "lat": 51.3982,
+    "lon": 21.1579,
     "static": [
       "https://api.zbiorkom.live/api6-open/radom/gtfs/default"
     ],
@@ -4075,8 +4075,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 50.5697,
-    "lon": 22.0586,
+    "lat": 50.5696,
+    "lon": 22.0588,
     "static": [
       "https://api.zbiorkom.live/api6-open/stalowaWola/gtfs/default"
     ],
@@ -4111,8 +4111,8 @@
       "bus"
     ],
     "homepage": "https://arriva.pl/",
-    "lat": 51.6343,
-    "lon": 18.9151,
+    "lat": 51.6475,
+    "lon": 18.9779,
     "static": [
       "https://gtfs.kasznia.net/static/polish-trains.zip"
     ],
@@ -4129,8 +4129,8 @@
       "bus"
     ],
     "homepage": "https://mzktomaszow.pl",
-    "lat": 51.5292,
-    "lon": 20.0109,
+    "lat": 51.5294,
+    "lon": 20.011,
     "static": [
       "https://files.girlc.at/gtfs/tomaszow_mazowiecki.zip"
     ],
@@ -4148,8 +4148,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 51.7593,
-    "lon": 19.4658,
+    "lat": 51.7596,
+    "lon": 19.4668,
     "static": [
       "https://api.zbiorkom.live/api6-open/lodz/gtfs/default"
     ],
@@ -4312,8 +4312,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 53.7799,
-    "lon": 20.4913,
+    "lat": 53.78,
+    "lon": 20.4914,
     "static": [
       "https://api.zbiorkom.live/api6-open/olsztyn/gtfs/default"
     ],
@@ -4402,8 +4402,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 50.0221,
-    "lon": 18.6308,
+    "lat": 50.0229,
+    "lon": 18.6254,
     "static": [
       "https://api.zbiorkom.live/api6-open/rybnik/gtfs/JASTRZEBIE"
     ],
@@ -4420,7 +4420,7 @@
       "bus"
     ],
     "homepage": "https://rozklady.powiatwodzislawski.pl/",
-    "lat": 49.9927,
+    "lat": 49.9933,
     "lon": 18.4444,
     "static": [
       "https://files.girlc.at/gtfs/powiat_wodzislawski.zip"
@@ -4577,8 +4577,8 @@
       "rail"
     ],
     "homepage": "https://www.umapa.pl/kolejki/",
-    "lat": 52.0702,
-    "lon": 20.8736,
+    "lat": 54.1872,
+    "lon": 16.2985,
     "static": [
       "https://gtfs.kasznia.net/static/narrow-gauge.zip"
     ],
@@ -4972,8 +4972,8 @@
       "metro"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 52.2339,
-    "lon": 21.0172,
+    "lat": 52.2341,
+    "lon": 21.018,
     "static": [
       "https://api.zbiorkom.live/api6-open/warsaw/gtfs/default"
     ],
@@ -5045,8 +5045,8 @@
       "bus"
     ],
     "homepage": "https://zbiorkom.live/",
-    "lat": 51.117,
-    "lon": 17.0232,
+    "lat": 51.1156,
+    "lon": 17.0266,
     "static": [
       "https://api.zbiorkom.live/api6-open/wroclaw/gtfs/default"
     ],
@@ -5312,8 +5312,8 @@
       "bus"
     ],
     "homepage": "https://www.jgspns.rs",
-    "lat": 45.2481,
-    "lon": 19.8225,
+    "lat": 45.248,
+    "lon": 19.8227,
     "static": [
       "https://gitlab.com/api/v4/projects/vekejsn%2Fgtfs-generators/packages/generic/novi_sad-gtfs/latest/novi_sad_gtfs.zip"
     ],
@@ -5402,8 +5402,8 @@
       "bus"
     ],
     "homepage": "https://www.nomago.si/",
-    "lat": 46.2441,
-    "lon": 15.2715,
+    "lat": 46.2466,
+    "lon": 15.2754,
     "static": [
       "https://gitlab.com/api/v4/projects/derp-si%2Fgtfs-generators/packages/generic/CELEBUS/latest/celje.zip"
     ],
@@ -5707,8 +5707,8 @@
       "bus"
     ],
     "homepage": "https://www.arrivanitra.sk/",
-    "lat": 47.9949,
-    "lon": 18.2274,
+    "lat": 47.9894,
+    "lon": 18.2246,
     "static": [
       "https://transiq.xhyrom.dev/gtfs/sk/arriva-nove-zamky-as.zip"
     ],
@@ -5725,8 +5725,8 @@
       "bus"
     ],
     "homepage": "https://www.arriva.sk",
-    "lat": 48.1768,
-    "lon": 18.071,
+    "lat": 48.1801,
+    "lon": 18.0656,
     "static": [
       "https://transiq.xhyrom.dev/gtfs/sk/arriva-nitra-as.zip"
     ],
@@ -5925,8 +5925,8 @@
       "bus"
     ],
     "homepage": "https://city.dozor.tech",
-    "lat": 49.7997,
-    "lon": 30.121,
+    "lat": 49.8,
+    "lon": 30.1214,
     "static": [
       "https://city.dozor.tech/bila-cerkva/gtfs/static.zip"
     ],
@@ -5943,8 +5943,8 @@
       "bus"
     ],
     "homepage": "https://city.dozor.tech",
-    "lat": 48.9197,
-    "lon": 24.7112,
+    "lat": 48.9186,
+    "lon": 24.7106,
     "static": [
       "https://city.dozor.tech/iv-frankivsk/gtfs/static.zip"
     ],
@@ -5961,8 +5961,8 @@
       "bus"
     ],
     "homepage": "https://city.dozor.tech",
-    "lat": 48.6832,
-    "lon": 26.5835,
+    "lat": 48.6829,
+    "lon": 26.5831,
     "static": [
       "https://city.dozor.tech/kamyanec/gtfs/static.zip"
     ],
@@ -5979,8 +5979,8 @@
       "bus"
     ],
     "homepage": "https://city.dozor.tech",
-    "lat": 49.4201,
-    "lon": 26.9915,
+    "lat": 49.4212,
+    "lon": 26.9875,
     "static": [
       "https://city.dozor.tech/ua/khmelnyckyi/gtfs/static.zip"
     ],
@@ -5997,8 +5997,8 @@
       "bus"
     ],
     "homepage": "https://city.dozor.tech",
-    "lat": 48.6668,
-    "lon": 33.0987,
+    "lat": 48.665,
+    "lon": 33.1048,
     "static": [
       "https://city.dozor.tech/oleksandriya/gtfs/static.zip"
     ],
@@ -6014,8 +6014,8 @@
       "rail"
     ],
     "homepage": "https://intercity.pl",
-    "lat": 48.8106,
-    "lon": 23.5122,
+    "lat": 48.722,
+    "lon": 23.5045,
     "static": [
       "https://jbb.ghsq.de/gtfs/ua-ukrzaliznytsya.gtfs.zip"
     ],
@@ -6032,8 +6032,8 @@
       "bus"
     ],
     "homepage": "https://city.dozor.tech",
-    "lat": 50.6202,
-    "lon": 26.2567,
+    "lat": 50.6201,
+    "lon": 26.2582,
     "static": [
       "https://city.dozor.tech/rivne/gtfs/static.zip"
     ],
