@@ -281,25 +281,7 @@
     "origin": "discovery"
   },
   {
-    "id": "gt-guatemala-city-municipalidad-de-guatemala-discovery",
-    "name": "TuBus and Transmetro Guatemala",
-    "operator": "Municipalidad de Guatemala",
-    "country": "gt",
-    "city": "Guatemala City",
-    "region": "latam",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://sites.gtfs.zone/countries/gt/",
-    "lat": 14.631334,
-    "lon": -90.511778,
-    "static": [
-      "https://ahiviene.vercel.app/gtfs.zip"
-    ],
-    "origin": "discovery"
-  },
-  {
-    "id": "cy-cyprus-public-transport-motion-discovery",
+    "id": "cy-cyprus-public-transport-motion-discovery-region-6",
     "name": "Cyprus buses region 6",
     "operator": "Cyprus Public Transport (Motion)",
     "country": "cy",
@@ -316,7 +298,7 @@
     "origin": "discovery"
   },
   {
-    "id": "cy-cyprus-public-transport-motion-discovery",
+    "id": "cy-cyprus-public-transport-motion-discovery-region-5",
     "name": "Cyprus buses region 5",
     "operator": "Cyprus Public Transport (Motion)",
     "country": "cy",
@@ -333,7 +315,7 @@
     "origin": "discovery"
   },
   {
-    "id": "cy-cyprus-public-transport-motion-discovery",
+    "id": "cy-cyprus-public-transport-motion-discovery-region-10",
     "name": "Cyprus buses region 10",
     "operator": "Cyprus Public Transport (Motion)",
     "country": "cy",
@@ -350,7 +332,7 @@
     "origin": "discovery"
   },
   {
-    "id": "cy-cyprus-public-transport-motion-discovery",
+    "id": "cy-cyprus-public-transport-motion-discovery-region-9",
     "name": "Cyprus buses region 9",
     "operator": "Cyprus Public Transport (Motion)",
     "country": "cy",
@@ -367,7 +349,7 @@
     "origin": "discovery"
   },
   {
-    "id": "cy-cyprus-public-transport-motion-discovery",
+    "id": "cy-cyprus-public-transport-motion-discovery-region-4",
     "name": "Cyprus buses region 4",
     "operator": "Cyprus Public Transport (Motion)",
     "country": "cy",
@@ -384,7 +366,7 @@
     "origin": "discovery"
   },
   {
-    "id": "cy-cyprus-public-transport-motion-discovery",
+    "id": "cy-cyprus-public-transport-motion-discovery-region-2",
     "name": "Cyprus buses region 2",
     "operator": "Cyprus Public Transport (Motion)",
     "country": "cy",
