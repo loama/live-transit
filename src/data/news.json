@@ -1,5 +1,75 @@
 [
   {
+    "id": "cta-racine-station-reopening-2026-12-08",
+    "date": "2026-12-08",
+    "title": "CTA and community partners begin planning to reopen Racine Green Line station",
+    "summary": "A community meeting kicks off planning to reopen the Racine/63rd Green Line station, with resident input sought.",
+    "url": "https://www.transitchicago.com/cta-and-englewood-community-advocates-join-16th-ward-ald-coleman-in-hosting-community-meeting-to-kick-off-planning-to-reopen-racine-green-line-station/",
+    "sourceIds": ["us-chicago-cta"],
+    "country": "us",
+    "kind": "network_change"
+  },
+  {
+    "id": "mbta-blue-line-track-revitalization-2026-12-07",
+    "date": "2026-12-07",
+    "title": "MBTA schedules heavy Blue Line track revitalization construction December 12–20",
+    "summary": "The MBTA reminded riders that major Blue Line construction runs from 12 to 20 December 2026 as part of track upgrades.",
+    "url": "https://www.mbta.com/news/2026-12-07/reminder-mbta-prioritizing-investments-the-blue-line-track-revitalization-december",
+    "sourceIds": ["us-boston-mbta"],
+    "country": "us",
+    "kind": "closure"
+  },
+  {
+    "id": "bart-yellow-line-single-tracking-2026-12-07",
+    "date": "2026-12-07",
+    "title": "BART late-night Yellow Line single tracking continues December 17–19",
+    "summary": "Late-night rail work on the Yellow Line in Contra Costa County reduces service to one track, with the next work dates 17 to 19 December.",
+    "url": "https://www.bart.gov/news/articles/2025/news20250326-1",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "timetable_change"
+  },
+  {
+    "id": "metro-transit-year-end-holiday-service-2026-12-02",
+    "date": "2026-12-02",
+    "title": "Metro Transit announces reduced service on December 24 and holiday schedules",
+    "summary": "Buses and trains run a limited schedule on 24 December, with holiday schedules on 25 December and 1 January.",
+    "url": "https://metrotransit.org/news/transit-service-for-year-end-holidays/",
+    "sourceIds": ["us-minneapolis-metro-transit"],
+    "country": "us",
+    "kind": "timetable_change"
+  },
+  {
+    "id": "bart-app-redesign-2026-12-01",
+    "date": "2026-12-01",
+    "title": "Official BART App updated with new design, beta AI chatbot and easier parking payments",
+    "summary": "The redesigned app adds a beta AI chatbot, simpler parking payment and quicker access to train times.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261201",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "other"
+  },
+  {
+    "id": "bart-carpool-retired-2026-12-01",
+    "date": "2026-12-01",
+    "title": "BART Carpool feature retired with new app redesign",
+    "summary": "The carpool option is discontinued as part of the Official BART App redesign.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261201-1",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "network_change"
+  },
+  {
+    "id": "bart-parking-daily-fee-2026-12-01",
+    "date": "2026-12-01",
+    "title": "Non-BART parking option in BART app transitions to daily fee parking",
+    "summary": "The app's non-BART parking option is converted to daily fee parking.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261201-0",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "fares"
+  },
+  {
     "id": "mbta-green-line-modernization-2026-11-30",
     "date": "2026-11-30",
     "title": "MBTA schedules heavy Green Line modernization construction for December 4–7",
@@ -48,6 +118,26 @@
     "sourceIds": ["us-boston-mbta"],
     "country": "us",
     "kind": "network_change"
+  },
+  {
+    "id": "bart-yellow-line-single-tracking-2026-11-19",
+    "date": "2026-11-19",
+    "title": "BART late-night Yellow Line single tracking continues December 8–11",
+    "summary": "Late-night work in Contra Costa County supporting the Digital Railway reduces service to one track, with work dates 8 to 11 December.",
+    "url": "https://www.bart.gov/news/articles/2026/news20260902",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "timetable_change"
+  },
+  {
+    "id": "bart-aira-pilot-extended-2026-11-19",
+    "date": "2026-11-19",
+    "title": "BART extends Aira video interpreter pilot for blind and low vision riders",
+    "summary": "The pilot offering live visual interpreters through the Aira Explorer app has been extended.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261006",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "other"
   },
   {
     "id": "metro-transit-new-fares-2026-11-19",
@@ -318,15 +408,5 @@
     "sourceIds": ["us-boston-mbta"],
     "country": "us",
     "kind": "network_change"
-  },
-  {
-    "id": "bart-aira-pilot-2026-10",
-    "date": "2026-10-06",
-    "title": "BART pilots Aira video interpreters for blind and low vision riders",
-    "summary": "From October 6 through January 3, blind and low vision riders can use the free Aira Explorer app to reach live visual interpreters who help them find entrances, fare gates and platforms and board the right train.",
-    "url": "https://www.bart.gov/news/articles/2026/news20261006",
-    "sourceIds": ["us-sf-bart"],
-    "country": "us",
-    "kind": "other"
   }
 ]
