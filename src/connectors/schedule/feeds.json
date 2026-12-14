@@ -43335,24 +43335,6 @@
     "origin": "mobilitydatabase:mdb-3701"
   },
   {
-    "id": "sched-us-roswell-roswell-transit-2",
-    "name": "Roswell Transit",
-    "operator": "Roswell Transit",
-    "country": "us",
-    "city": "Roswell",
-    "region": "north-america",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://mobilitydatabase.org/feeds/gtfs/ntd-60167",
-    "lat": 33.3658,
-    "lon": -104.5229,
-    "static": [
-      "https://files.mobilitydatabase.org/ntd-60167/latest.zip"
-    ],
-    "origin": "mobilitydatabase:ntd-60167"
-  },
-  {
     "id": "sched-us-routt-county-routt-county-council-on-aging-rccoca-transportation",
     "name": "Routt County Council on Aging (RCCOCA) Transportation Flex",
     "operator": "Routt County Council on Aging (RCCOCA) Transportation",
