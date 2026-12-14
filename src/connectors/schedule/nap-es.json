@@ -9,8 +9,8 @@
       "bus"
     ],
     "homepage": "https://www.americanairlines.com",
-    "lat": 39.4915,
-    "lon": -3.7775,
+    "lat": 38.8941,
+    "lon": -3.8243,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -50,7 +50,7 @@
     ],
     "homepage": "https://alavabus.eus/es",
     "lat": 42.8498,
-    "lon": -2.7121,
+    "lon": -2.7122,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -69,8 +69,8 @@
       "bus"
     ],
     "homepage": "http://www.alsa.es",
-    "lat": 40.544,
-    "lon": -3.6916,
+    "lat": 40.5549,
+    "lon": -3.6849,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -168,7 +168,7 @@
       "bus"
     ],
     "homepage": "http://www.lacantabrica.com",
-    "lat": 43.3631,
+    "lat": 43.3658,
     "lon": -3.8863,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
@@ -188,8 +188,8 @@
       "bus"
     ],
     "homepage": "https://transviago.com/autobuses-hispano-chelvana/",
-    "lat": 39.2848,
-    "lon": -0.4326,
+    "lat": 39.2807,
+    "lon": -0.4164,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -208,8 +208,8 @@
       "bus"
     ],
     "homepage": "https://web.gencat.cat/ca/inici/",
-    "lat": 41.5718,
-    "lon": 1.9838,
+    "lat": 41.5798,
+    "lon": 1.955,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -248,8 +248,8 @@
       "bus"
     ],
     "homepage": "http://www.titsa.com",
-    "lat": 28.3938,
-    "lon": -16.4333,
+    "lat": 28.3935,
+    "lon": -16.4354,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -268,8 +268,8 @@
       "bus"
     ],
     "homepage": "http://www.ambmobilitat.cat",
-    "lat": 41.404,
-    "lon": 2.1144,
+    "lat": 41.4036,
+    "lon": 2.1102,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -288,8 +288,8 @@
       "bus"
     ],
     "homepage": "https://www.ctaconecta.com",
-    "lat": 43.3688,
-    "lon": -5.7965,
+    "lat": 43.3708,
+    "lon": -5.8052,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -764,7 +764,7 @@
     ],
     "homepage": "https://www.sagales.com/es",
     "lat": 41.9279,
-    "lon": 2.2549,
+    "lon": 2.2547,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -862,8 +862,8 @@
       "bus"
     ],
     "homepage": "https://www.avanzabus.com/",
-    "lat": 41.8976,
-    "lon": -0.5862,
+    "lat": 41.8721,
+    "lon": -0.594,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -962,8 +962,8 @@
       "bus"
     ],
     "homepage": "https://samar.es",
-    "lat": 39.7607,
-    "lon": -3.7774,
+    "lat": 39.8646,
+    "lon": -3.4992,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -982,8 +982,8 @@
       "bus"
     ],
     "homepage": "HTTP://WWW.MOVENTIS.ES/MARCAS/SARBUS",
-    "lat": 41.4923,
-    "lon": 2.0798,
+    "lat": 41.492,
+    "lon": 2.0801,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1002,8 +1002,8 @@
       "bus"
     ],
     "homepage": "HTTP://WWW.MOVENTIS.ES/MARCAS/TCC-BARCELONA",
-    "lat": 41.2403,
-    "lon": 1.8036,
+    "lat": 41.2415,
+    "lon": 1.806,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1121,8 +1121,8 @@
       "bus"
     ],
     "homepage": "https://www.bus.gal/",
-    "lat": 42.7443,
-    "lon": -8.265,
+    "lat": 42.729,
+    "lon": -8.2559,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1145,8 +1145,8 @@
       "tram"
     ],
     "homepage": "https://www.ajuntamentabrera.cat/files/doc4308/pals-15.pdf",
-    "lat": 41.5896,
-    "lon": 2.1249,
+    "lat": 41.5859,
+    "lon": 2.114,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1169,8 +1169,8 @@
       "tram"
     ],
     "homepage": "https://www.ajuntamentabrera.cat/files/doc4308/pals-15.pdf",
-    "lat": 41.5626,
-    "lon": 2.1123,
+    "lat": 41.5511,
+    "lon": 2.1092,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1468,8 +1468,8 @@
       "bus"
     ],
     "homepage": "https://www.bizkaia.eus/es/web/bizkaibus",
-    "lat": 43.291,
-    "lon": -2.9133,
+    "lat": 43.2923,
+    "lon": -2.9119,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1528,8 +1528,8 @@
       "bus"
     ],
     "homepage": "https://www.renfe.com/es/es/cercanias",
-    "lat": 41.8076,
-    "lon": -3.684,
+    "lat": 41.8261,
+    "lon": -3.7029,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -1686,8 +1686,8 @@
       "bus"
     ],
     "homepage": "http://busgijon.es",
-    "lat": 43.5295,
-    "lon": -5.6684,
+    "lat": 43.5306,
+    "lon": -5.6686,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -2031,7 +2031,7 @@
       "bus"
     ],
     "homepage": "https://lurraldebus.eus/",
-    "lat": 43.3207,
+    "lat": 43.3208,
     "lon": -1.9082,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
@@ -2071,7 +2071,7 @@
       "bus"
     ],
     "homepage": "https://lurraldebus.eus/",
-    "lat": 43.0462,
+    "lat": 43.0461,
     "lon": -2.2107,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
@@ -2171,7 +2171,7 @@
       "bus"
     ],
     "homepage": "https://lurraldebus.eus/",
-    "lat": 43.2724,
+    "lat": 43.2723,
     "lon": -1.9923,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
@@ -2651,7 +2651,7 @@
     ],
     "homepage": "http://www.sagales.com",
     "lat": 41.5959,
-    "lon": 2.1724,
+    "lon": 2.1719,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
     "static": [
@@ -2849,7 +2849,7 @@
       "ferry"
     ],
     "homepage": "http://siu.ctas.ctan.es/es/index.php",
-    "lat": 37.134,
+    "lat": 37.1346,
     "lon": -4.5553,
     "license": "https://nap.transportes.gob.es/licencia-datos",
     "attribution": "Powered by MITRAMS (https://www.transportes.gob.es/), processed by Live Transit",
