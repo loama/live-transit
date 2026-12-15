@@ -1,5 +1,35 @@
 [
   {
+    "id": "cta-logan-square-canopy-2026-12-10",
+    "date": "2026-12-10",
+    "title": "CTA breaks ground on new Blue Line Logan Square station canopy",
+    "summary": "Demolition of the old canopy has begun. The main stairway and escalator will be closed for about two weeks, with more closures in 2027. Train and bus service continues during the work.",
+    "url": "https://www.transitchicago.com/mayor-brandon-johnson-alderman-quezada-cdot-cta-and-logan-square-chamber-celebrate-groundbreaking-of-new-blue-line-station-canopy/",
+    "sourceIds": ["us-chicago-cta"],
+    "country": "us",
+    "kind": "network_change"
+  },
+  {
+    "id": "mbta-kent-street-closure-2026-12-09",
+    "date": "2026-12-09",
+    "title": "MBTA Green Line C branch Kent Street stop closes permanently after December 13",
+    "summary": "The Kent Street stop closes permanently after service on 13 December, with the last train at 1 AM on 14 December. Riders can use Hawes Street or Saint Paul Street, about 700–800 feet away.",
+    "url": "https://www.mbta.com/news/2026-12-09/mbta-continues-successfully-advance-green-line-modernization-investments",
+    "sourceIds": ["us-boston-mbta"],
+    "country": "us",
+    "kind": "closure"
+  },
+  {
+    "id": "bart-macarthur-elevator-2026-12-09",
+    "date": "2026-12-09",
+    "title": "BART MacArthur platform 1/3 elevator out of service December 4 to January 15",
+    "summary": "The street-to-platform elevator serving Platforms 1 and 3 is closed while a failed hydraulic tank and piping are replaced. Riders can use the Platform 2/4 elevator or ask station staff for an accessible van.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261209-0",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "closure"
+  },
+  {
     "id": "cta-racine-station-reopening-2026-12-08",
     "date": "2026-12-08",
     "title": "CTA and community partners begin planning to reopen Racine Green Line station",
