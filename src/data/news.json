@@ -1,19 +1,9 @@
 [
   {
-    "id": "cta-tower-17-track-replacement-2026-12-11",
-    "date": "2026-12-11",
-    "title": "CTA replaces track at Tower 17 south of the Loop to improve Orange and Green Line service",
-    "summary": "Crews replace track and do related maintenance near 17th and Roosevelt starting Saturday 12 December to reduce unplanned disruptions on the Orange and Green lines.",
-    "url": "https://www.transitchicago.com/cta-to-improve-orange-and-green-line-service-by-replacing-track-south-of-the-loop/",
-    "sourceIds": ["us-chicago-cta"],
-    "country": "us",
-    "kind": "network_change"
-  },
-  {
     "id": "cta-logan-square-canopy-2026-12-10",
     "date": "2026-12-10",
     "title": "CTA breaks ground on new Blue Line Logan Square station canopy",
-    "summary": "Construction begins on a new canopy that will modernize the Logan Square station entrance and improve the rider experience.",
+    "summary": "Demolition of the old canopy has begun. The main stairway and escalator will be closed for about two weeks, with more closures in 2027. Train and bus service continues during the work.",
     "url": "https://www.transitchicago.com/mayor-brandon-johnson-alderman-quezada-cdot-cta-and-logan-square-chamber-celebrate-groundbreaking-of-new-blue-line-station-canopy/",
     "sourceIds": ["us-chicago-cta"],
     "country": "us",
