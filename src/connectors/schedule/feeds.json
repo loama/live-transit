@@ -82,8 +82,8 @@
       "rail"
     ],
     "homepage": "https://www.bahn.de",
-    "lat": 50.3819,
-    "lon": 11.627,
+    "lat": 50.2987,
+    "lon": 11.6046,
     "static": [
       "https://files.mobilitydatabase.org/mdb-768/latest.zip"
     ],
@@ -142,8 +142,8 @@
       "tram"
     ],
     "homepage": "http://transportnsw.info",
-    "lat": -33.7018,
-    "lon": 150.9369,
+    "lat": -33.7035,
+    "lon": 150.9259,
     "license": "https://opendata.transport.nsw.gov.au/dataset/timetables-complete-gtfs",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2449/latest.zip"
@@ -164,8 +164,8 @@
       "tram"
     ],
     "homepage": "http://www.mtgcoach.com.au/",
-    "lat": -27.5241,
-    "lon": 153.0493,
+    "lat": -27.5141,
+    "lon": 153.0506,
     "license": "https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-translink/resource/e43b6b9f-fc2b-4630-a7c9-86dd5483552b",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3048/latest.zip"
@@ -220,7 +220,7 @@
       "bus"
     ],
     "homepage": "https://www.wearekinetic.com/au/cairns",
-    "lat": -16.9132,
+    "lat": -16.9133,
     "lon": 145.7356,
     "license": "https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-qconnect/resource/9850f8e5-f572-4de7-97c5-84d45526f9bd",
     "static": [
@@ -332,8 +332,8 @@
       "rail"
     ],
     "homepage": "http://www.pta.wa.gov.au/OurServices/RegionalTownBusServices/tabid/62/Default.aspx",
-    "lat": -31.9717,
-    "lon": 115.8458,
+    "lat": -31.9771,
+    "lon": 115.8493,
     "license": "https://www.transperth.wa.gov.au/About/Spatial-Data-Access",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1086/latest.zip"
@@ -682,8 +682,8 @@
       "bus"
     ],
     "homepage": "https://livnobus.com/hr",
-    "lat": 44.227,
-    "lon": 17.2103,
+    "lat": 44.1819,
+    "lon": 17.2099,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3427/latest.zip"
     ],
@@ -703,8 +703,8 @@
       "bus"
     ],
     "homepage": "https://www.eurostar.com",
-    "lat": 50.7221,
-    "lon": 4.5138,
+    "lat": 50.7304,
+    "lon": 4.5582,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3685/latest.zip"
     ],
@@ -721,9 +721,9 @@
       "bus",
       "tram"
     ],
-    "homepage": "https://www.delijn.be?gtfsversion=20261212_20270220_003000",
-    "lat": 51.0207,
-    "lon": 4.381,
+    "homepage": "https://www.delijn.be?gtfsversion=20261219_20270227_003000",
+    "lat": 51.0087,
+    "lon": 4.4102,
     "license": "https://data.belgianmobility.io/en/terms.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3689/latest.zip"
@@ -742,8 +742,8 @@
       "bus"
     ],
     "homepage": "http://www.belgiantrain.be/",
-    "lat": 50.7257,
-    "lon": 4.4489,
+    "lat": 50.7237,
+    "lon": 4.4484,
     "license": "https://data.belgianmobility.io/en/terms.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3677/latest.zip"
@@ -763,8 +763,8 @@
       "tram"
     ],
     "homepage": "http://www.letec.be",
-    "lat": 50.4814,
-    "lon": 4.9619,
+    "lat": 50.482,
+    "lon": 4.9617,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1212/latest.zip"
     ],
@@ -783,8 +783,8 @@
       "tram"
     ],
     "homepage": "http://www.letec.be",
-    "lat": 50.4814,
-    "lon": 4.9619,
+    "lat": 50.482,
+    "lon": 4.9617,
     "license": "https://gtfs.be/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1868/latest.zip"
@@ -803,7 +803,7 @@
       "bus"
     ],
     "homepage": "http://www.belgiantrain.be/",
-    "lat": 50.7257,
+    "lat": 50.7244,
     "lon": 4.4489,
     "license": "https://gtfs.be/",
     "static": [
@@ -824,8 +824,8 @@
       "metro"
     ],
     "homepage": "http://www.ilevia.fr",
-    "lat": 50.6639,
-    "lon": 3.0865,
+    "lat": 50.6643,
+    "lon": 3.0866,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81995/latest.zip"
@@ -866,8 +866,8 @@
       "tram"
     ],
     "homepage": "https://www.aixenbus.fr/fr/",
-    "lat": 43.4142,
-    "lon": 5.3865,
+    "lat": 43.4155,
+    "lon": 5.3813,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81969/latest.zip"
@@ -1150,6 +1150,25 @@
     "origin": "mobilitydatabase:mdb-3643"
   },
   {
+    "id": "sched-br-metropolitan-region-of-porto-alegre-empresa-publica-de-transportes-e-11d0ef",
+    "name": "Empresa Publica de Transportes e Circulação (EPTC)",
+    "operator": "Empresa Publica de Transportes e Circulação (EPTC)",
+    "country": "br",
+    "city": "Metropolitan Region of Porto Alegre",
+    "region": "latam",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://linhas.eptc.com.br",
+    "lat": -30.056,
+    "lon": -51.176,
+    "license": "https://dadosabertos.poa.br/dataset/gtfs",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-7/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-7"
+  },
+  {
     "id": "sched-br-regiao-metropolitana-de-belo-horizonte-empresa-de-transportes-e-transito-1i3otd",
     "name": "Empresa de Transportes e Transito de Belo Horizonte (BHTRANS) Supplemental",
     "operator": "Empresa de Transportes e Transito de Belo Horizonte (BHTRANS)",
@@ -1179,8 +1198,8 @@
       "bus"
     ],
     "homepage": "https://www.urbs.curitiba.pr.gov.br/",
-    "lat": -25.4588,
-    "lon": -49.2786,
+    "lat": -25.4579,
+    "lon": -49.2768,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3225/latest.zip"
     ],
@@ -1198,9 +1217,9 @@
       "rail",
       "metro"
     ],
-    "homepage": "http://www.sptrans.com.br/?versao=131226",
-    "lat": -23.5583,
-    "lon": -46.6335,
+    "homepage": "http://www.sptrans.com.br/?versao=201226",
+    "lat": -23.5542,
+    "lon": -46.6357,
     "static": [
       "https://files.mobilitydatabase.org/mdb-8/latest.zip"
     ],
@@ -1278,8 +1297,8 @@
       "ferry"
     ],
     "homepage": "https://www.translink.ca",
-    "lat": 49.2256,
-    "lon": -122.9682,
+    "lat": 49.2209,
+    "lon": -122.9599,
     "license": "https://www.translink.ca/about-us/doing-business-with-translink/app-developer-resources/gtfs/gtfs-data",
     "static": [
       "https://files.mobilitydatabase.org/mdb-696/latest.zip"
@@ -1580,8 +1599,8 @@
       "bus"
     ],
     "homepage": "https://www.barrie.ca/services-payments/transportation-parking/barrie-transit",
-    "lat": 44.3765,
-    "lon": -79.693,
+    "lat": 44.3766,
+    "lon": -79.6929,
     "license": "https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/barrie-gtfs",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3/latest.zip"
@@ -1787,8 +1806,8 @@
       "bus"
     ],
     "homepage": "https://www.bctransit.com/",
-    "lat": 49.7356,
-    "lon": -123.1395,
+    "lat": 49.7364,
+    "lon": -123.1408,
     "license": "https://www.bctransit.com/open-data/terms-of-use",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2563/latest.zip"
@@ -1882,8 +1901,8 @@
       "bus"
     ],
     "homepage": "http://www.grt.ca",
-    "lat": 43.4278,
-    "lon": -80.4712,
+    "lat": 43.4291,
+    "lon": -80.4753,
     "license": "http://www.regionofwaterloo.ca/en/regionalGovernment/GRT_GTFSdata.asp",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3150/latest.zip"
@@ -2084,8 +2103,8 @@
       "bus"
     ],
     "homepage": "http://www.sto.ca",
-    "lat": 45.4639,
-    "lon": -75.7302,
+    "lat": 45.4626,
+    "lon": -75.73,
     "license": "https://www.sto.ca/affaires/espace-developpeurs-donnees-ouvertes/conditions-dutilisation-donnees-ouvertes-et-cle-api-de-la-sto/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-740/latest.zip"
@@ -2266,8 +2285,8 @@
       "bus"
     ],
     "homepage": "https://stlaval.ca",
-    "lat": 45.5796,
-    "lon": -73.7374,
+    "lat": 45.5785,
+    "lon": -73.7396,
     "license": "https://stlaval.ca/a-propos/diffusion/donnees-ouvertes",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3190/latest.zip"
@@ -2548,8 +2567,8 @@
       "tram"
     ],
     "homepage": "https://www.ttc.ca",
-    "lat": 43.7258,
-    "lon": -79.3993,
+    "lat": 43.7225,
+    "lon": -79.3984,
     "license": "https://open.toronto.ca/dataset/ttc-routes-and-schedules/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-732/latest.zip"
@@ -2587,8 +2606,8 @@
       "bus"
     ],
     "homepage": "https://www.octranspo.com",
-    "lat": 45.3733,
-    "lon": -75.6919,
+    "lat": 45.3694,
+    "lon": -75.6922,
     "license": "https://www.octranspo.com/en/plan-your-trip/travel-tools/developers/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2154/latest.zip"
@@ -2698,8 +2717,8 @@
       "bus"
     ],
     "homepage": "https://www.rtc.ca/",
-    "lat": 46.8392,
-    "lon": -71.2989,
+    "lat": 46.8389,
+    "lon": -71.2994,
     "license": "https://www.donneesquebec.ca/recherche/dataset/rtc-gtfs-arrets-et-les-parcours",
     "static": [
       "https://files.mobilitydatabase.org/mdb-757/latest.zip"
@@ -2940,8 +2959,8 @@
       "bus"
     ],
     "homepage": "http://www.sts.qc.ca/",
-    "lat": 45.3992,
-    "lon": -71.912,
+    "lat": 45.3991,
+    "lon": -71.9121,
     "license": "https://www.donneesquebec.ca/recherche/fr/dataset/transport-sts",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1996/latest.zip"
@@ -3213,8 +3232,8 @@
       "bus"
     ],
     "homepage": "https://www.citywindsor.ca/residents/transit-windsor",
-    "lat": 42.2969,
-    "lon": -83.0063,
+    "lat": 42.2974,
+    "lon": -83.0071,
     "static": [
       "https://files.mobilitydatabase.org/mdb-720/latest.zip"
     ],
@@ -3231,8 +3250,8 @@
       "bus"
     ],
     "homepage": "https://winnipegtransit.com",
-    "lat": 49.8859,
-    "lon": -97.149,
+    "lat": 49.8857,
+    "lon": -97.1487,
     "static": [
       "https://files.mobilitydatabase.org/mdb-717/latest.zip"
     ],
@@ -3334,7 +3353,7 @@
   },
   {
     "id": "sched-ch-systemaufgaben-kundeninformation-ski",
-    "name": "Systemaufgaben Kundeninformation SKI+ Switzerland Aggregate 2026",
+    "name": "Systemaufgaben Kundeninformation SKI+ Switzerland Aggregate 2027",
     "operator": "Systemaufgaben Kundeninformation SKI+",
     "country": "ch",
     "region": "europe",
@@ -3347,13 +3366,13 @@
       "ferry"
     ],
     "homepage": "https://sweg.de",
-    "lat": 47.0925,
-    "lon": 8.0869,
+    "lat": 47.0916,
+    "lon": 8.1002,
     "license": "https://opentransportdata.swiss/en/terms-of-use/#Definitions",
     "static": [
-      "https://files.mobilitydatabase.org/mdb-2898/latest.zip"
+      "https://files.mobilitydatabase.org/mdb-3619/latest.zip"
     ],
-    "origin": "mobilitydatabase:mdb-2898"
+    "origin": "mobilitydatabase:mdb-3619"
   },
   {
     "id": "sched-ch-systemaufgaben-kundeninformation-ski-2",
@@ -3370,8 +3389,8 @@
       "ferry"
     ],
     "homepage": "https://sweg.de",
-    "lat": 47.1219,
-    "lon": 8.1648,
+    "lat": 47.0892,
+    "lon": 8.0364,
     "license": "https://opentransportdata.swiss/en/terms-of-use/#Definitions",
     "static": [
       "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020/permalink"
@@ -3392,8 +3411,8 @@
       "ferry"
     ],
     "homepage": "https://www.citybus.com.hk",
-    "lat": 22.3324,
-    "lon": 114.1712,
+    "lat": 22.3321,
+    "lon": 114.1722,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2933/latest.zip"
@@ -3432,8 +3451,8 @@
       "tram"
     ],
     "homepage": "https://www.hkemobility.gov.hk/en/public-transport/bus/PI",
-    "lat": 22.3346,
-    "lon": 114.172,
+    "lat": 22.3337,
+    "lon": 114.1723,
     "license": "https://data.gov.hk/en/terms-and-conditions",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1924/latest.zip"
@@ -3487,8 +3506,8 @@
       "bus"
     ],
     "homepage": "https://osea.com.cy/en/",
-    "lat": 35.0114,
-    "lon": 33.9516,
+    "lat": 35.0113,
+    "lon": 33.9514,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1916/latest.zip"
     ],
@@ -3523,7 +3542,7 @@
       "bus"
     ],
     "homepage": "http://limassolbuses.com/",
-    "lat": 34.6978,
+    "lat": 34.6976,
     "lon": 33.0153,
     "static": [
       "https://files.mobilitydatabase.org/tld-5772/latest.zip"
@@ -3541,7 +3560,7 @@
       "bus"
     ],
     "homepage": "http://www.intercity-buses.com/",
-    "lat": 34.9362,
+    "lat": 34.9334,
     "lon": 33.3741,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1917/latest.zip"
@@ -3559,8 +3578,8 @@
       "bus"
     ],
     "homepage": "https://publictransport.com.cy",
-    "lat": 35.1259,
-    "lon": 33.3388,
+    "lat": 35.1248,
+    "lon": 33.3383,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1918/latest.zip"
     ],
@@ -3596,7 +3615,7 @@
     ],
     "homepage": "http://www.pafosbuses.com/",
     "lat": 34.8081,
-    "lon": 32.4496,
+    "lon": 32.4499,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1915/latest.zip"
     ],
@@ -3615,8 +3634,8 @@
       "rail"
     ],
     "homepage": "http://www.idsjmk.cz",
-    "lat": 49.1671,
-    "lon": 16.6239,
+    "lat": 49.166,
+    "lon": 16.6255,
     "license": "https://data.brno.cz/datasets/379d2e9a7907460c8ca7fda1f3e84328/about",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2155/latest.zip"
@@ -3694,8 +3713,8 @@
       "bus"
     ],
     "homepage": "http://www.vgn.de",
-    "lat": 49.6063,
-    "lon": 11.2228,
+    "lat": 49.6339,
+    "lon": 11.1974,
     "static": [
       "https://files.mobilitydatabase.org/mdb-858/latest.zip"
     ],
@@ -3731,8 +3750,8 @@
       "rail"
     ],
     "homepage": "https://www.europeansleeper.eu",
-    "lat": 50.8814,
-    "lon": 5.8551,
+    "lat": 50.8784,
+    "lon": 5.7053,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3107/latest.zip"
     ],
@@ -3753,8 +3772,8 @@
       "rail"
     ],
     "homepage": "https://www.s-bahn-berlin.de",
-    "lat": 52.4857,
-    "lon": 13.4363,
+    "lat": 52.486,
+    "lon": 13.4224,
     "license": "http://vbb.de/vbbgtfs",
     "static": [
       "https://files.mobilitydatabase.org/mdb-782/latest.zip"
@@ -3776,8 +3795,8 @@
       "rail"
     ],
     "homepage": "https://www.s-bahn-berlin.de",
-    "lat": 52.4672,
-    "lon": 13.4331,
+    "lat": 52.4796,
+    "lon": 13.4171,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.en",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3233/latest.zip"
@@ -3797,8 +3816,8 @@
       "rail"
     ],
     "homepage": "https://www.kvb.koeln",
-    "lat": 50.8702,
-    "lon": 7.0746,
+    "lat": 50.873,
+    "lon": 7.0758,
     "license": "https://www.vrs.de/fahren/fahrplanauskunft/opendata-/-openservice",
     "static": [
       "https://files.mobilitydatabase.org/mdb-778/latest.zip"
@@ -3815,13 +3834,13 @@
       "bus",
       "tram",
       "metro",
-      "rail",
       "cable",
+      "rail",
       "ferry"
     ],
     "homepage": "https://www.delfi.de",
-    "lat": 51.0008,
-    "lon": 9.4461,
+    "lat": 50.9962,
+    "lon": 9.6024,
     "license": "http://www.opendefinition.org/licenses/cc-by",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3215/latest.zip"
@@ -3840,8 +3859,8 @@
       "rail"
     ],
     "homepage": "https://www.vvs.de/fahrplan/",
-    "lat": 48.8968,
-    "lon": 8.7109,
+    "lat": 48.8957,
+    "lon": 8.7172,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1085/latest.zip"
@@ -3881,8 +3900,8 @@
       "rail"
     ],
     "homepage": "https://www.iov-ilmenau.de/",
-    "lat": 50.8521,
-    "lon": 11.0468,
+    "lat": 50.8563,
+    "lon": 11.0488,
     "license": "https://creativecommons.org/licenses/by-nd/2.0/de/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1172/latest.zip"
@@ -3926,8 +3945,8 @@
       "cable"
     ],
     "homepage": "https://vrn.de",
-    "lat": 49.5261,
-    "lon": 8.2778,
+    "lat": 49.5162,
+    "lon": 8.2749,
     "license": "https://www.vrn.de/opendata/datasets/soll-fahrplandaten-gtfs-aktuell",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1173/latest.zip"
@@ -3947,8 +3966,8 @@
       "metro"
     ],
     "homepage": "https://www.rurtalbahn.de",
-    "lat": 50.8223,
-    "lon": 6.2246,
+    "lat": 50.8276,
+    "lon": 6.2236,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1094/latest.zip"
     ],
@@ -3967,8 +3986,8 @@
       "metro"
     ],
     "homepage": "https://www.rurtalbahn.de",
-    "lat": 50.8189,
-    "lon": 6.2202,
+    "lat": 50.8195,
+    "lon": 6.2182,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1224/latest.zip"
     ],
@@ -3982,12 +4001,11 @@
     "city": "Kreis Soest",
     "region": "europe",
     "modes": [
-      "metro",
       "rail"
     ],
     "homepage": "https://www.bahn.de",
-    "lat": 50.3905,
-    "lon": 10.3624,
+    "lat": 50.4811,
+    "lon": 10.3829,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1089/latest.zip"
     ],
@@ -4006,8 +4024,8 @@
       "rail"
     ],
     "homepage": "http://www.nvbw.de",
-    "lat": 48.2877,
-    "lon": 9.9285,
+    "lat": 48.2846,
+    "lon": 9.9095,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-770/latest.zip"
@@ -4026,8 +4044,8 @@
       "rail"
     ],
     "homepage": "https://www.vvs.de/fahrplan/",
-    "lat": 48.706,
-    "lon": 8.6767,
+    "lat": 48.7019,
+    "lon": 8.6836,
     "static": [
       "https://files.mobilitydatabase.org/mdb-906/latest.zip"
     ],
@@ -4045,8 +4063,8 @@
       "rail"
     ],
     "homepage": "https://www.vvs.de/fahrplan/",
-    "lat": 48.4678,
-    "lon": 8.4851,
+    "lat": 48.4703,
+    "lon": 8.4963,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-774/latest.zip"
@@ -4066,8 +4084,8 @@
       "rail"
     ],
     "homepage": "https://www.vvs.de/fahrplan/",
-    "lat": 49.1889,
-    "lon": 9.2734,
+    "lat": 49.1837,
+    "lon": 9.2722,
     "static": [
       "https://files.mobilitydatabase.org/mdb-783/latest.zip"
     ],
@@ -4086,8 +4104,8 @@
       "rail"
     ],
     "homepage": "https://www.eberhardt-travel.de",
-    "lat": 48.9147,
-    "lon": 8.4774,
+    "lat": 48.9142,
+    "lon": 8.4833,
     "license": "https://www.kvv.de/fahrplan/fahrplaene/open-data.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2231/latest.zip"
@@ -4107,8 +4125,8 @@
       "ferry"
     ],
     "homepage": "http://www.nvbw.de",
-    "lat": 47.7549,
-    "lon": 9.6747,
+    "lat": 47.7614,
+    "lon": 9.666,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-769/latest.zip"
@@ -4127,8 +4145,8 @@
       "rail"
     ],
     "homepage": "http://www.nvbw.de",
-    "lat": 49.1176,
-    "lon": 9.8922,
+    "lat": 49.1108,
+    "lon": 9.8811,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1082/latest.zip"
@@ -4147,13 +4165,34 @@
       "bus"
     ],
     "homepage": "http://www.rnv-online.de",
-    "lat": 49.4729,
-    "lon": 8.519,
+    "lat": 49.4694,
+    "lon": 8.5161,
     "license": "https://opendata.rnv-online.de/dataset/gtfs-general-transit-feed-specification",
     "static": [
       "https://files.mobilitydatabase.org/mdb-777/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-777"
+  },
+  {
+    "id": "sched-de-munich-munchner-verkehrsgesellschaft-mvg",
+    "name": "Münchner Verkehrsgesellschaft (MVG) BusOne",
+    "operator": "Münchner Verkehrsgesellschaft (MVG)",
+    "country": "de",
+    "city": "Munich",
+    "region": "europe",
+    "modes": [
+      "metro",
+      "bus",
+      "tram"
+    ],
+    "homepage": "http://www.mvg.de/",
+    "lat": 48.14,
+    "lon": 11.563,
+    "license": "https://proxy.busone.app/mvg/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3788/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3788"
   },
   {
     "id": "sched-de-ortenaukreis-tbo-offenburg",
@@ -4168,8 +4207,8 @@
       "tram"
     ],
     "homepage": "https://www.kvv.de",
-    "lat": 48.4496,
-    "lon": 8.0173,
+    "lat": 48.4491,
+    "lon": 8.0257,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-900/latest.zip"
@@ -4192,8 +4231,8 @@
       "metro"
     ],
     "homepage": "https://www.dbregiobus-bayern.de",
-    "lat": 48.5802,
-    "lon": 9.0795,
+    "lat": 48.6063,
+    "lon": 9.0932,
     "license": "https://www.nvbw.de/open-data/lizenz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2393/latest.zip"
@@ -4212,8 +4251,8 @@
       "rail"
     ],
     "homepage": "http://www.nvbw.de",
-    "lat": 48.8465,
-    "lon": 10.0878,
+    "lat": 48.8502,
+    "lon": 10.0778,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-772/latest.zip"
@@ -4251,8 +4290,8 @@
       "bus"
     ],
     "homepage": "https://www.vvs.de/fahrplan/",
-    "lat": 48.3675,
-    "lon": 9.1627,
+    "lat": 48.3661,
+    "lon": 9.1558,
     "license": "https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-mit-liniennetz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-771/latest.zip"
@@ -4268,10 +4307,10 @@
     "region": "europe",
     "modes": [
       "bus",
-      "tram",
-      "ferry",
+      "metro",
       "rail",
-      "metro"
+      "ferry",
+      "tram"
     ],
     "homepage": "https://bat.dk",
     "lat": 55.7023,
@@ -4350,8 +4389,8 @@
       "bus"
     ],
     "homepage": "https://www.emov.gob.ec/",
-    "lat": -2.8952,
-    "lon": -78.9971,
+    "lat": -2.8946,
+    "lon": -78.9991,
     "license": "https://github.com/NezuSas/morlaco#licencia-de-los-datos",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3631/latest.zip"
@@ -4429,8 +4468,8 @@
       "rail"
     ],
     "homepage": "https://www.gobus.ee",
-    "lat": 58.6511,
-    "lon": 25.6941,
+    "lat": 58.7592,
+    "lon": 25.6624,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3235/latest.zip"
@@ -4449,7 +4488,7 @@
     ],
     "homepage": "https://www.balticshuttle.ee/ee",
     "lat": 58.7084,
-    "lon": 25.6106,
+    "lon": 25.599,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3383/latest.zip"
@@ -4467,8 +4506,8 @@
       "bus"
     ],
     "homepage": "https://mkautobuss.ee/",
-    "lat": 58.6998,
-    "lon": 25.5885,
+    "lat": 58.6754,
+    "lon": 25.7346,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3377/latest.zip"
@@ -4486,8 +4525,8 @@
       "bus"
     ],
     "homepage": "http://www.alukvik.ee",
-    "lat": 58.714,
-    "lon": 25.7205,
+    "lat": 58.7246,
+    "lon": 25.6293,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3368/latest.zip"
@@ -4505,8 +4544,8 @@
       "bus"
     ],
     "homepage": "https://atko.ee/",
-    "lat": 58.728,
-    "lon": 25.6195,
+    "lat": 58.7337,
+    "lon": 25.6729,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3379/latest.zip"
@@ -4543,8 +4582,8 @@
       "bus"
     ],
     "homepage": "https://atko.ee/",
-    "lat": 58.8169,
-    "lon": 25.6946,
+    "lat": 58.6601,
+    "lon": 25.6084,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3380/latest.zip"
@@ -4562,8 +4601,8 @@
       "bus"
     ],
     "homepage": "https://gobus.ee",
-    "lat": 58.6552,
-    "lon": 25.5535,
+    "lat": 58.7293,
+    "lon": 25.5833,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3373/latest.zip"
@@ -4581,8 +4620,8 @@
       "bus"
     ],
     "homepage": "https://www.gobus.ee",
-    "lat": 58.7893,
-    "lon": 25.6222,
+    "lat": 58.7683,
+    "lon": 25.52,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3375/latest.zip"
@@ -4600,8 +4639,8 @@
       "bus"
     ],
     "homepage": "https://www.gobus.ee",
-    "lat": 58.7858,
-    "lon": 25.6657,
+    "lat": 58.6999,
+    "lon": 25.7021,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3376/latest.zip"
@@ -4619,8 +4658,8 @@
       "bus"
     ],
     "homepage": "http://www.hansabuss.ee",
-    "lat": 58.6832,
-    "lon": 25.6479,
+    "lat": 58.7445,
+    "lon": 25.6366,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3371/latest.zip"
@@ -4638,8 +4677,8 @@
       "bus"
     ],
     "homepage": "http://www.gobus.ee",
-    "lat": 58.7041,
-    "lon": 25.5862,
+    "lat": 58.6239,
+    "lon": 25.9054,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3363/latest.zip"
@@ -4657,8 +4696,8 @@
       "bus"
     ],
     "homepage": "https://www.gobus.ee",
-    "lat": 58.6724,
-    "lon": 25.5731,
+    "lat": 58.7943,
+    "lon": 25.5786,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3372/latest.zip"
@@ -4676,8 +4715,8 @@
       "bus"
     ],
     "homepage": "http://www.gobus.ee",
-    "lat": 58.8096,
-    "lon": 25.5833,
+    "lat": 58.6541,
+    "lon": 25.5094,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3369/latest.zip"
@@ -4696,8 +4735,8 @@
       "ferry"
     ],
     "homepage": "http://saaremaavald.ee",
-    "lat": 58.6935,
-    "lon": 25.6247,
+    "lat": 58.7236,
+    "lon": 25.5778,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3382/latest.zip"
@@ -4715,8 +4754,8 @@
       "bus"
     ],
     "homepage": "http://www.hansabuss.ee",
-    "lat": 58.7262,
-    "lon": 25.75,
+    "lat": 58.7617,
+    "lon": 25.607,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3370/latest.zip"
@@ -4753,8 +4792,8 @@
       "bus"
     ],
     "homepage": "http://www.hansabuss.ee",
-    "lat": 58.7228,
-    "lon": 25.6379,
+    "lat": 58.7805,
+    "lon": 25.6329,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3378/latest.zip"
@@ -4773,8 +4812,8 @@
       "ferry"
     ],
     "homepage": "https://www.sebe.ee/",
-    "lat": 58.7814,
-    "lon": 25.5547,
+    "lat": 58.7328,
+    "lon": 25.5857,
     "license": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3364/latest.zip"
@@ -4813,8 +4852,8 @@
       "tram"
     ],
     "homepage": "http://www.galssbuss.lv",
-    "lat": 56.8463,
-    "lon": 24.445,
+    "lat": 56.8778,
+    "lon": 24.5924,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2337/latest.zip"
     ],
@@ -4886,8 +4925,8 @@
       "bus"
     ],
     "homepage": "https://transviago.com/autobuses-hispano-chelvana/",
-    "lat": 39.1969,
-    "lon": -0.4237,
+    "lat": 39.1618,
+    "lon": -0.4151,
     "license": "https://dadesobertes.gva.es/va/dataset/tra-hyr-atmv-horaris-i-rutes",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1870/latest.zip"
@@ -4942,8 +4981,8 @@
       "bus"
     ],
     "homepage": "http://www.ambmobilitat.cat",
-    "lat": 41.4031,
-    "lon": 2.1108,
+    "lat": 41.4018,
+    "lon": 2.1119,
     "static": [
       "https://files.mobilitydatabase.org/mdb-892/latest.zip"
     ],
@@ -5203,8 +5242,8 @@
       "bus"
     ],
     "homepage": "https://www.crtm.es",
-    "lat": 40.422,
-    "lon": -3.7429,
+    "lat": 40.4216,
+    "lon": -3.7383,
     "license": "http://www.crtm.es/licencia-de-uso",
     "static": [
       "https://files.mobilitydatabase.org/mdb-791/latest.zip"
@@ -5241,8 +5280,8 @@
       "bus"
     ],
     "homepage": "https://www.crtm.es",
-    "lat": 40.422,
-    "lon": -3.7429,
+    "lat": 40.4216,
+    "lon": -3.7383,
     "license": "https://www.crtm.es/licencia-de-uso",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2820/latest.zip"
@@ -5260,8 +5299,8 @@
       "bus"
     ],
     "homepage": "http://www.emtmadrid.es",
-    "lat": 40.4265,
-    "lon": -3.6858,
+    "lat": 40.4267,
+    "lon": -3.6861,
     "static": [
       "https://files.mobilitydatabase.org/mdb-793/latest.zip"
     ],
@@ -5334,8 +5373,8 @@
       "rail"
     ],
     "homepage": "https://www.transdev.com",
-    "lat": 43.8882,
-    "lon": 6.085,
+    "lat": 43.9035,
+    "lon": 6.1247,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-82285/latest.zip"
@@ -5354,8 +5393,8 @@
       "bus"
     ],
     "homepage": "https://www.transdev.com",
-    "lat": 43.7606,
-    "lon": 5.4922,
+    "lat": 43.8134,
+    "lon": 5.7018,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83990/latest.zip"
@@ -5409,12 +5448,30 @@
       "bus"
     ],
     "homepage": "http://www.titsa.com",
-    "lat": 28.3938,
-    "lon": -16.4333,
+    "lat": 28.3903,
+    "lon": -16.4431,
     "static": [
       "https://files.mobilitydatabase.org/mdb-787/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-787"
+  },
+  {
+    "id": "sched-es-ultzama-gobierno-de-navarra-navarra-intercity-bus",
+    "name": "Gobierno de Navarra (Navarra intercity bus)",
+    "operator": "Gobierno de Navarra (Navarra intercity bus)",
+    "country": "es",
+    "city": "Ultzama",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.conda.es",
+    "lat": 42.8071,
+    "lon": -1.6734,
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-2150/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-2150"
   },
   {
     "id": "sched-es-valencia-empresa-municipal-de-transportes-de-valencia-emt-valencia",
@@ -5427,8 +5484,8 @@
       "bus"
     ],
     "homepage": "https://www.emtvalencia.es",
-    "lat": 39.4682,
-    "lon": -0.3713,
+    "lat": 39.4683,
+    "lon": -0.3716,
     "license": "https://www.valencia.es/val/ajuntament/govern-obert",
     "static": [
       "https://files.mobilitydatabase.org/mdb-795/latest.zip"
@@ -5445,7 +5502,7 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://www.avsa.es",
+    "homepage": "https://metgovalencia.com/",
     "lat": 39.4744,
     "lon": -0.4483,
     "static": [
@@ -5465,7 +5522,7 @@
       "tram"
     ],
     "homepage": "http://www.metrovalencia.es",
-    "lat": 39.488,
+    "lat": 39.4865,
     "lon": -0.4029,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1054/latest.zip"
@@ -5502,7 +5559,7 @@
     ],
     "homepage": "http://www.vitrasa.es/",
     "lat": 42.2183,
-    "lon": -8.711,
+    "lon": -8.7114,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3641/latest.zip"
     ],
@@ -5610,8 +5667,8 @@
       "bus"
     ],
     "homepage": "http://www.koivistonauto.fi/",
-    "lat": 60.9868,
-    "lon": 25.6587,
+    "lat": 60.9858,
+    "lon": 25.6566,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1129/latest.zip"
     ],
@@ -5628,8 +5685,8 @@
       "bus"
     ],
     "homepage": "https://www.hameenlinnanjoukkoliikenne.fi/",
-    "lat": 61.0053,
-    "lon": 24.501,
+    "lat": 61.0071,
+    "lon": 24.4972,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1098/latest.zip"
@@ -5647,8 +5704,8 @@
       "bus"
     ],
     "homepage": "https://linkki.jyvaskyla.fi",
-    "lat": 62.2707,
-    "lon": 25.7535,
+    "lat": 62.271,
+    "lon": 25.7538,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-867/latest.zip"
@@ -5703,8 +5760,8 @@
       "bus"
     ],
     "homepage": "https://jonnejaminne.fi/",
-    "lat": 60.5343,
-    "lon": 26.9352,
+    "lat": 60.5339,
+    "lon": 26.9361,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1127/latest.zip"
@@ -5759,8 +5816,8 @@
       "bus"
     ],
     "homepage": "http://www.pohjolanliikenne.fi",
-    "lat": 62.9197,
-    "lon": 27.6719,
+    "lat": 62.9187,
+    "lon": 27.6706,
     "static": [
       "https://files.mobilitydatabase.org/tld-832/latest.zip"
     ],
@@ -5796,7 +5853,7 @@
       "bus"
     ],
     "homepage": "https://www.mikkeli.fi/sisalto/palvelut/joukkoliikenne-2",
-    "lat": 61.6934,
+    "lat": 61.6922,
     "lon": 27.2653,
     "license": "https://opendata.waltti.fi/docs#gtfs-packages",
     "static": [
@@ -5815,7 +5872,7 @@
       "bus"
     ],
     "homepage": "http://www.osl.fi",
-    "lat": 65.0155,
+    "lat": 65.0161,
     "lon": 25.5134,
     "static": [
       "https://files.mobilitydatabase.org/mdb-869/latest.zip"
@@ -5833,8 +5890,8 @@
       "bus"
     ],
     "homepage": "https://www.topliikenne.fi/top/",
-    "lat": 61.499,
-    "lon": 21.7842,
+    "lat": 61.4988,
+    "lon": 21.7855,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2839/latest.zip"
@@ -5850,9 +5907,9 @@
     "modes": [
       "rail"
     ],
-    "homepage": "https://google.com",
-    "lat": 61.6408,
-    "lon": 24.9737,
+    "homepage": "https://vr.fi",
+    "lat": 61.6739,
+    "lon": 24.9936,
     "static": [
       "https://rata.digitraffic.fi/api/v1/trains/gtfs-passenger.zip"
     ],
@@ -5872,8 +5929,8 @@
       "ferry"
     ],
     "homepage": "https://www.bahn.de",
-    "lat": 50.9071,
-    "lon": 9.6896,
+    "lat": 50.8929,
+    "lon": 9.6178,
     "license": "https://www.nvbw.de/open-data/lizenz",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1090/latest.zip"
@@ -5928,8 +5985,8 @@
       "ferry"
     ],
     "homepage": "https://www.finferries.fi/",
-    "lat": 60.4523,
-    "lon": 22.2966,
+    "lat": 60.4513,
+    "lon": 22.2979,
     "static": [
       "https://files.mobilitydatabase.org/mdb-864/latest.zip"
     ],
@@ -6098,8 +6155,8 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr/",
-    "lat": 45.3936,
-    "lon": 5.402,
+    "lat": 45.3931,
+    "lon": 5.4037,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-40287/latest.zip"
@@ -6155,8 +6212,8 @@
       "bus"
     ],
     "homepage": "http://www.businfo-groupe.com",
-    "lat": 48.9585,
-    "lon": 4.35,
+    "lat": 48.9583,
+    "lon": 4.3504,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80457/latest.zip"
@@ -6216,8 +6273,8 @@
       "cable"
     ],
     "homepage": "http://www.tisseo.fr",
-    "lat": 43.5929,
-    "lon": 1.43,
+    "lat": 43.5927,
+    "lon": 1.4318,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81678/latest.zip"
@@ -6388,8 +6445,8 @@
       "bus"
     ],
     "homepage": "https://www.lessaisies.com",
-    "lat": 45.7496,
-    "lon": 6.5417,
+    "lat": 45.7528,
+    "lon": 6.5427,
     "license": "https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-de-la-station-de-ski-les-saisies-gtfs-gtfs-rt",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1899/latest.zip"
@@ -6502,8 +6559,8 @@
       "bus"
     ],
     "homepage": "http://www.sylvia-mobilite.fr",
-    "lat": 48.2848,
-    "lon": 6.9563,
+    "lat": 48.2846,
+    "lon": 6.9565,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80453/latest.zip"
@@ -6577,7 +6634,7 @@
     "modes": [
       "cable"
     ],
-    "homepage": "https://www.aeon-montagnes.com/qui-sommes-nous/",
+    "homepage": "https://allemond.fr/decouvrir-allemond/equipements-culturels-et-sportifs/eau-dolle-express/",
     "lat": 45.1273,
     "lon": 6.0725,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
@@ -6711,7 +6768,7 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr/",
-    "lat": 45.7119,
+    "lat": 45.7117,
     "lon": 3.1504,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
@@ -7242,7 +7299,7 @@
       "bus"
     ],
     "homepage": "https://www.breizhgo.bzh/",
-    "lat": 48.2762,
+    "lat": 48.2741,
     "lon": -4.2688,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
@@ -7299,8 +7356,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr/",
-    "lat": 50.4079,
-    "lon": 2.4853,
+    "lat": 50.4157,
+    "lon": 2.4687,
     "static": [
       "https://files.mobilitydatabase.org/tdg-82169/latest.zip"
     ],
@@ -7510,7 +7567,7 @@
     ],
     "homepage": "https://www.impulsyon.fr/",
     "lat": 46.6692,
-    "lon": -1.4292,
+    "lon": -1.4295,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-79520/latest.zip"
@@ -7643,8 +7700,8 @@
       "bus"
     ],
     "homepage": "http://MOBIGO2.cityway.fr",
-    "lat": 46.7315,
-    "lon": 4.6819,
+    "lat": 46.734,
+    "lon": 4.6812,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-84073/latest.zip"
@@ -7664,8 +7721,8 @@
       "cable"
     ],
     "homepage": "https://www.ondea-bus.fr",
-    "lat": 45.5685,
-    "lon": 4.8657,
+    "lat": 45.5667,
+    "lon": 4.8488,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-78904/latest.zip"
@@ -8008,8 +8065,8 @@
       "bus"
     ],
     "homepage": "http://www.vitalis-poitiers.fr",
-    "lat": 46.5709,
-    "lon": 0.3528,
+    "lat": 46.5717,
+    "lon": 0.3516,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83389/latest.zip"
@@ -8217,8 +8274,8 @@
       "tram"
     ],
     "homepage": "https://www.mobilites-m.fr/",
-    "lat": 45.1812,
-    "lon": 5.7331,
+    "lat": 45.1787,
+    "lon": 5.7318,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83459/latest.zip"
@@ -8275,7 +8332,7 @@
       "tram"
     ],
     "homepage": "https://www.ginko.voyage",
-    "lat": 47.2419,
+    "lat": 47.2418,
     "lon": 6.0103,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
@@ -8522,8 +8579,8 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr/",
-    "lat": 45.1764,
-    "lon": 3.9055,
+    "lat": 45.1756,
+    "lon": 3.9046,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-38881/latest.zip"
@@ -8561,8 +8618,8 @@
       "ferry"
     ],
     "homepage": "https://www.izilo.bzh/",
-    "lat": 47.8025,
-    "lon": -3.3449,
+    "lat": 47.8023,
+    "lon": -3.3434,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80611/latest.zip"
@@ -8642,8 +8699,8 @@
       "metro"
     ],
     "homepage": "http://www.star.fr",
-    "lat": 48.0866,
-    "lon": -3.0361,
+    "lat": 48.094,
+    "lon": -3.1353,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81559/latest.zip"
@@ -8680,8 +8737,8 @@
       "bus"
     ],
     "homepage": "http://www.monaltigo.fr/",
-    "lat": 44.915,
-    "lon": 6.6269,
+    "lat": 44.9147,
+    "lon": 6.628,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81455/latest.zip"
@@ -8755,8 +8812,8 @@
       "bus"
     ],
     "homepage": "https://zou.maregionsud.fr/services-en-ligne/",
-    "lat": 43.7207,
-    "lon": 6.2992,
+    "lat": 43.7341,
+    "lon": 6.2712,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-82137/latest.zip"
@@ -8942,8 +8999,7 @@
     "city": "Calais",
     "region": "europe",
     "modes": [
-      "bus",
-      "ferry"
+      "bus"
     ],
     "homepage": "http://zenbus.fr",
     "lat": 50.9468,
@@ -8984,8 +9040,8 @@
       "bus"
     ],
     "homepage": "https://www.ville-bagneresdebigorre.fr/",
-    "lat": 43.0177,
-    "lon": 0.1768,
+    "lat": 43.026,
+    "lon": 0.169,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-14652/latest.zip"
@@ -9003,8 +9059,8 @@
       "bus"
     ],
     "homepage": "https://zou.maregionsud.fr/reseau-regional-zou/",
-    "lat": 43.8829,
-    "lon": 6.0669,
+    "lat": 43.8913,
+    "lon": 5.9839,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-82136/latest.zip"
@@ -9239,6 +9295,25 @@
     "origin": "mobilitydatabase:tdg-83969"
   },
   {
+    "id": "sched-fr-ceillac-communaute-de-communes-du-guillestrois-et-du-queyras",
+    "name": "Communauté de communes du Guillestrois et du Queyras Navettes saisonnières de la CC du Guillestrois et du Queyras",
+    "operator": "Communauté de communes du Guillestrois et du Queyras",
+    "country": "fr",
+    "city": "Ceillac",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.ccguillestroisqueyras.fr/vivre/deplacements/",
+    "lat": 44.7234,
+    "lon": 6.7803,
+    "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
+    "static": [
+      "https://files.mobilitydatabase.org/tdg-82604/latest.zip"
+    ],
+    "origin": "mobilitydatabase:tdg-82604"
+  },
+  {
     "id": "sched-fr-cestas-nouvelle-aquitaine-mobilites",
     "name": "Nouvelle-Aquitaine Mobilités Réseau urbain de la CC Jalle Eau Bourde",
     "operator": "Nouvelle-Aquitaine Mobilités",
@@ -9344,8 +9419,8 @@
       "rail"
     ],
     "homepage": "https://www.trenitalia.com/",
-    "lat": 45.5247,
-    "lon": 5.6296,
+    "lat": 45.5331,
+    "lon": 5.4452,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81653/latest.zip"
@@ -9458,8 +9533,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr",
-    "lat": 49.5486,
-    "lon": 3.4795,
+    "lat": 49.5591,
+    "lon": 3.4737,
     "static": [
       "https://files.mobilitydatabase.org/tdg-82276/latest.zip"
     ],
@@ -9665,8 +9740,8 @@
       "bus"
     ],
     "homepage": "https://annecy.transdev.com/transdev-mont-blanc-bus/",
-    "lat": 46.0662,
-    "lon": 6.5709,
+    "lat": 46.0673,
+    "lon": 6.5698,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83578/latest.zip"
@@ -10005,8 +10080,8 @@
       "bus"
     ],
     "homepage": "http://MOBIGO2.cityway.fr",
-    "lat": 47.3469,
-    "lon": 4.9832,
+    "lat": 47.3474,
+    "lon": 4.9803,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-84078/latest.zip"
@@ -10081,8 +10156,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr/",
-    "lat": 50.5283,
-    "lon": 3.0858,
+    "lat": 50.5299,
+    "lon": 3.0822,
     "static": [
       "https://files.mobilitydatabase.org/tdg-81829/latest.zip"
     ],
@@ -10137,8 +10212,8 @@
       "bus"
     ],
     "homepage": "http://www.tedbus.com",
-    "lat": 43.5188,
-    "lon": 6.4641,
+    "lat": 43.5307,
+    "lon": 6.4698,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-84251/latest.zip"
@@ -10346,8 +10421,8 @@
       "rail"
     ],
     "homepage": "https://global.flixbus.com",
-    "lat": 48.8659,
-    "lon": 12.9774,
+    "lat": 48.2008,
+    "lon": 13.1598,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-11681/latest.zip"
@@ -10403,7 +10478,7 @@
     ],
     "homepage": "https://www.paysdesecrins.com/",
     "lat": 44.8242,
-    "lon": 6.4997,
+    "lon": 6.5007,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83467/latest.zip"
@@ -10440,8 +10515,8 @@
       "bus"
     ],
     "homepage": "http://lio.laregion.fr",
-    "lat": 43.9024,
-    "lon": 1.9004,
+    "lat": 43.9023,
+    "lon": 1.9003,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-82583/latest.zip"
@@ -10537,8 +10612,8 @@
       "rail"
     ],
     "homepage": "https://tgl-longwy.fr",
-    "lat": 48.6849,
-    "lon": 6.2999,
+    "lat": 48.7278,
+    "lon": 6.2117,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83634/latest.zip"
@@ -10556,8 +10631,8 @@
       "bus"
     ],
     "homepage": "https://www.fluo.grandest.fr",
-    "lat": 48.6951,
-    "lon": 6.4043,
+    "lat": 48.6563,
+    "lon": 6.4332,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83635/latest.zip"
@@ -10978,7 +11053,7 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr",
-    "lat": 45.3991,
+    "lat": 45.3973,
     "lon": 6.6315,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
@@ -11016,8 +11091,8 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr/",
-    "lat": 44.6896,
-    "lon": 4.4117,
+    "lat": 44.6908,
+    "lon": 4.4145,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80961/latest.zip"
@@ -11130,7 +11205,7 @@
     ],
     "homepage": "https://www.tul-laval.com",
     "lat": 48.0734,
-    "lon": -0.7734,
+    "lon": -0.7736,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81018/latest.zip"
@@ -11205,7 +11280,7 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr/",
-    "lat": 45.9394,
+    "lat": 45.94,
     "lon": 6.4375,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
@@ -11281,8 +11356,8 @@
       "bus"
     ],
     "homepage": "https://www.fluo.grandest.fr",
-    "lat": 48.1566,
-    "lon": 6.5155,
+    "lat": 48.1611,
+    "lon": 6.5128,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80429/latest.zip"
@@ -11529,8 +11604,8 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr/",
-    "lat": 44.724,
-    "lon": 4.9864,
+    "lat": 44.7252,
+    "lon": 4.9893,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80960/latest.zip"
@@ -11590,8 +11665,8 @@
       "tram"
     ],
     "homepage": "https://www.tcl.fr/",
-    "lat": 45.763,
-    "lon": 4.7953,
+    "lat": 45.7606,
+    "lon": 4.7942,
     "license": "https://wiki.lafabriquedesmobilites.fr/wiki/Licence_Mobilit%C3%A9s",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81943/latest.zip"
@@ -11802,8 +11877,8 @@
       "bus"
     ],
     "homepage": "https://www.fluo.grandest.fr",
-    "lat": 49.1087,
-    "lon": 6.606,
+    "lat": 49.1093,
+    "lon": 6.6107,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80427/latest.zip"
@@ -12031,8 +12106,8 @@
       "bus"
     ],
     "homepage": "https://www.fluo.grandest.fr",
-    "lat": 48.6557,
-    "lon": 6.18,
+    "lat": 48.6566,
+    "lon": 6.1769,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80423/latest.zip"
@@ -12047,14 +12122,14 @@
     "city": "Nantes",
     "region": "europe",
     "modes": [
-      "rail",
       "bus",
       "tram",
+      "rail",
       "ferry"
     ],
-    "homepage": "https://aleop.paysdelaloire.fr/sarthe",
-    "lat": 47.3308,
-    "lon": -1.0846,
+    "homepage": "https://www.illygo.fr",
+    "lat": 47.3077,
+    "lon": -1.3222,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-79818/latest.zip"
@@ -12245,8 +12320,8 @@
       "tram"
     ],
     "homepage": "https://www.nouvelle-aquitaine.fr/",
-    "lat": 45.1835,
-    "lon": -0.4165,
+    "lat": 45.19,
+    "lon": -0.4289,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-82321/latest.zip"
@@ -12283,8 +12358,8 @@
       "bus"
     ],
     "homepage": "https://aleop.paysdelaloire.fr/",
-    "lat": 47.5273,
-    "lon": -1.0456,
+    "lat": 47.5494,
+    "lon": -1.0296,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-81394/latest.zip"
@@ -12301,9 +12376,9 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.tcvo.fr/",
-    "lat": 44.1342,
-    "lon": 4.8141,
+    "homepage": "https://www.tcvo.fr",
+    "lat": 44.1351,
+    "lon": 4.8099,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-82715/latest.zip"
@@ -12340,8 +12415,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr/",
-    "lat": 50.5388,
-    "lon": 2.2022,
+    "lat": 50.5459,
+    "lon": 2.1888,
     "static": [
       "https://files.mobilitydatabase.org/tdg-81833/latest.zip"
     ],
@@ -12419,8 +12494,8 @@
       "rail"
     ],
     "homepage": "https://www.iledefrance-mobilites.fr",
-    "lat": 48.8304,
-    "lon": 2.3555,
+    "lat": 48.831,
+    "lon": 2.3595,
     "license": "https://wiki.lafabriquedesmobilites.fr/wiki/Licence_Mobilit%C3%A9s",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80921/latest.zip"
@@ -12442,8 +12517,8 @@
       "tram"
     ],
     "homepage": "https://www.transilien.com/fr",
-    "lat": 48.8425,
-    "lon": 2.3516,
+    "lat": 48.8423,
+    "lon": 2.3443,
     "license": "https://wiki.lafabriquedesmobilites.fr/wiki/Licence_Mobilit%C3%A9s",
     "static": [
       "https://files.mobilitydatabase.org/tdg-84306/latest.zip"
@@ -12462,13 +12537,31 @@
       "bus"
     ],
     "homepage": "https://www.iledefrance-mobilites.fr",
-    "lat": 48.8561,
-    "lon": 2.343,
+    "lat": 48.8564,
+    "lon": 2.3396,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-67595/latest.zip"
     ],
     "origin": "mobilitydatabase:tdg-67595"
+  },
+  {
+    "id": "sched-fr-paris-travelski-night-express",
+    "name": "Travelski Night Express",
+    "operator": "Travelski Night Express",
+    "country": "fr",
+    "city": "Paris",
+    "region": "europe",
+    "modes": [
+      "rail"
+    ],
+    "homepage": "https://www.travelski.com/travelski-night-express",
+    "lat": 45.6181,
+    "lon": 6.5314,
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3706/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3706"
   },
   {
     "id": "sched-fr-parthenay-alliance-atlantique",
@@ -12823,8 +12916,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr/",
-    "lat": 49.9905,
-    "lon": 2.3576,
+    "lat": 49.9938,
+    "lon": 2.3457,
     "static": [
       "https://files.mobilitydatabase.org/tdg-84110/latest.zip"
     ],
@@ -13146,9 +13239,9 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.laregionvoustransporte.fr",
-    "lat": 45.8504,
-    "lon": 4.729,
+    "homepage": "https://www.express.fr/",
+    "lat": 45.8794,
+    "lon": 4.7202,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83112/latest.zip"
@@ -13223,8 +13316,8 @@
       "bus"
     ],
     "homepage": "https://www.laregionvoustransporte.fr/",
-    "lat": 45.6401,
-    "lon": 4.2095,
+    "lat": 45.6423,
+    "lon": 4.2151,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83114/latest.zip"
@@ -13300,8 +13393,8 @@
       "rail"
     ],
     "homepage": "https://aleop.paysdelaloire.fr/loire-atlantique",
-    "lat": 47.3197,
-    "lon": -2.2106,
+    "lat": 47.3204,
+    "lon": -2.2209,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83881/latest.zip"
@@ -13339,7 +13432,7 @@
     ],
     "homepage": "http://www.buspastel.fr",
     "lat": 49.8455,
-    "lon": 3.2883,
+    "lon": 3.2881,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-82704/latest.zip"
@@ -13643,8 +13736,8 @@
       "tram"
     ],
     "homepage": "http://www.cts-strasbourg.eu/",
-    "lat": 48.5785,
-    "lon": 7.7321,
+    "lat": 48.5793,
+    "lon": 7.7313,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-79220/latest.zip"
@@ -13701,8 +13794,8 @@
       "cable"
     ],
     "homepage": "https://www.star-t.fr",
-    "lat": 46.3471,
-    "lon": 6.45,
+    "lat": 46.3528,
+    "lon": 6.453,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-84108/latest.zip"
@@ -13721,7 +13814,7 @@
       "cable"
     ],
     "homepage": "https://www.star-t.fr",
-    "lat": 46.3478,
+    "lat": 46.3528,
     "lon": 6.453,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
@@ -13816,9 +13909,9 @@
       "bus",
       "tram"
     ],
-    "homepage": "https://www.nosbus.fr/me-deplacer/horaires/",
-    "lat": 47.7693,
-    "lon": 1.5008,
+    "homepage": "https://www.filbleu.fr",
+    "lat": 47.7276,
+    "lon": 1.5038,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/tdg-83521/latest.zip"
@@ -13950,8 +14043,8 @@
       "bus"
     ],
     "homepage": "https://www.fluo.grandest.fr",
-    "lat": 48.9951,
-    "lon": 5.3924,
+    "lat": 49.0049,
+    "lon": 5.3996,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "static": [
       "https://files.mobilitydatabase.org/tdg-80425/latest.zip"
@@ -14140,7 +14233,7 @@
       "bus"
     ],
     "homepage": "https://www.mobilites-m.fr/",
-    "lat": 45.3646,
+    "lat": 45.3645,
     "lon": 5.588,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "static": [
@@ -14156,7 +14249,8 @@
     "city": "Blackpool",
     "region": "europe",
     "modes": [
-      "tram"
+      "tram",
+      "bus"
     ],
     "homepage": "https://www.BLAC.co.uk",
     "lat": 53.8261,
@@ -14182,8 +14276,8 @@
       "rail"
     ],
     "homepage": "https://www.traveline.info",
-    "lat": 52.6813,
-    "lon": -1.6735,
+    "lat": 52.6871,
+    "lon": -1.7711,
     "license": "https://data.bus-data.dft.gov.uk/guidance/requirements/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2014/latest.zip"
@@ -14220,8 +14314,8 @@
       "bus"
     ],
     "homepage": "https://www.CB.co.uk",
-    "lat": 51.4901,
-    "lon": -3.1894,
+    "lat": 51.4919,
+    "lon": -3.1922,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1931/latest.zip"
@@ -14352,8 +14446,8 @@
       "bus"
     ],
     "homepage": "https://www.EY.co.uk",
-    "lat": 53.8214,
-    "lon": -0.5711,
+    "lat": 53.8209,
+    "lon": -0.597,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1933/latest.zip"
@@ -14371,8 +14465,8 @@
       "bus"
     ],
     "homepage": "https://www.THTR.co.uk",
-    "lat": 51.6053,
-    "lon": -0.7222,
+    "lat": 51.604,
+    "lon": -0.7258,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1932/latest.zip"
@@ -14504,8 +14598,8 @@
       "bus"
     ],
     "homepage": "https://www.BLUS.co.uk",
-    "lat": 50.9243,
-    "lon": -1.3928,
+    "lat": 50.924,
+    "lon": -1.3918,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2907/latest.zip"
@@ -14523,8 +14617,8 @@
       "bus"
     ],
     "homepage": "https://www.CSLB.co.uk",
-    "lat": 51.7726,
-    "lon": -0.2605,
+    "lat": 51.7729,
+    "lon": -0.2618,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1939/latest.zip"
@@ -14582,8 +14676,8 @@
       "bus"
     ],
     "homepage": "https://www.BPT.co.uk",
-    "lat": 53.7909,
-    "lon": -1.8704,
+    "lat": 53.7917,
+    "lon": -1.8741,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1953/latest.zip"
@@ -14623,8 +14717,8 @@
       "ferry"
     ],
     "homepage": "https://tfw.wales/",
-    "lat": 52.3992,
-    "lon": -1.8447,
+    "lat": 52.3666,
+    "lon": -1.784,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3716/latest.zip"
     ],
@@ -14642,8 +14736,8 @@
       "tram"
     ],
     "homepage": "https://www.arrivabus.co.uk/north-west",
-    "lat": 53.513,
-    "lon": -2.2767,
+    "lat": 53.5102,
+    "lon": -2.2747,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1103/latest.zip"
     ],
@@ -14660,8 +14754,8 @@
       "bus"
     ],
     "homepage": "https://www.NT0.co.uk",
-    "lat": 51.6122,
-    "lon": -2.9494,
+    "lat": 51.6118,
+    "lon": -2.9482,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1945/latest.zip"
@@ -14831,8 +14925,8 @@
       "bus"
     ],
     "homepage": "https://www.CTNY.co.uk",
-    "lat": 51.467,
-    "lon": -0.7355,
+    "lat": 51.4676,
+    "lon": -0.7372,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2913/latest.zip"
@@ -14850,8 +14944,8 @@
       "bus"
     ],
     "homepage": "https://www.BLUS.co.uk",
-    "lat": 50.9243,
-    "lon": -1.3914,
+    "lat": 50.9241,
+    "lon": -1.3912,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1955/latest.zip"
@@ -14925,7 +15019,7 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.NADS.co.uk",
+    "homepage": "https://www.RBUS.co.uk",
     "lat": 51.406,
     "lon": -1.3093,
     "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
@@ -15037,8 +15131,8 @@
       "bus"
     ],
     "homepage": "http://www.zet.hr",
-    "lat": 45.8154,
-    "lon": 15.981,
+    "lat": 45.817,
+    "lon": 15.9793,
     "static": [
       "https://files.mobilitydatabase.org/tld-1071/latest.zip"
     ],
@@ -15114,8 +15208,8 @@
       "rail"
     ],
     "homepage": "http://www.bkk.hu",
-    "lat": 47.494,
-    "lon": 19.0884,
+    "lat": 47.4939,
+    "lon": 19.0893,
     "static": [
       "https://files.mobilitydatabase.org/mdb-990/latest.zip"
     ],
@@ -15169,8 +15263,8 @@
       "bus"
     ],
     "homepage": "https://www.mavcsoport.hu/",
-    "lat": 47.2375,
-    "lon": 19.2804,
+    "lat": 47.2175,
+    "lon": 19.1761,
     "static": [
       "https://files.mobilitydatabase.org/tld-5862/latest.zip"
     ],
@@ -15294,7 +15388,7 @@
     "modes": [
       "tram"
     ],
-    "homepage": "https://www.kai.id/",
+    "homepage": "https://lrtsumsel.com/",
     "lat": -2.9771,
     "lon": 104.745,
     "static": [
@@ -15350,8 +15444,8 @@
       "bus"
     ],
     "homepage": "https://www.transportforireland.ie",
-    "lat": 53.4172,
-    "lon": -7.6983,
+    "lat": 53.4164,
+    "lon": -7.7177,
     "static": [
       "https://files.mobilitydatabase.org/tld-5576/latest.zip"
     ],
@@ -15368,8 +15462,8 @@
       "bus"
     ],
     "homepage": "https://www.dublinbus.ie/",
-    "lat": 53.3427,
-    "lon": -6.2731,
+    "lat": 53.3412,
+    "lon": -6.2716,
     "license": "https://www.transportforireland.ie/transitData/PT_Data.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2635/latest.zip"
@@ -15387,8 +15481,8 @@
       "bus"
     ],
     "homepage": "https://www.goaheadireland.ie/",
-    "lat": 53.334,
-    "lon": -6.2572,
+    "lat": 53.3436,
+    "lon": -6.2394,
     "license": "https://www.transportforireland.ie/transitData/PT_Data.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2639/latest.zip"
@@ -15426,8 +15520,8 @@
       "rail"
     ],
     "homepage": "https://www.goaheadireland.ie/",
-    "lat": 53.3214,
-    "lon": -6.407,
+    "lat": 53.3191,
+    "lon": -6.4027,
     "static": [
       "https://files.mobilitydatabase.org/tld-5901/latest.zip"
     ],
@@ -15444,8 +15538,8 @@
       "bus"
     ],
     "homepage": "https://www.matthews.ie/",
-    "lat": 53.3701,
-    "lon": -6.256,
+    "lat": 53.3699,
+    "lon": -6.2558,
     "static": [
       "https://files.mobilitydatabase.org/tld-617/latest.zip"
     ],
@@ -15462,7 +15556,7 @@
       "bus"
     ],
     "homepage": "https://www.swordsexpress.com/",
-    "lat": 53.4527,
+    "lat": 53.4528,
     "lon": -6.2302,
     "static": [
       "https://files.mobilitydatabase.org/tld-611/latest.zip"
@@ -15480,8 +15574,8 @@
       "bus"
     ],
     "homepage": "https://locallinkcork.ie/",
-    "lat": 53.176,
-    "lon": -7.5029,
+    "lat": 53.1739,
+    "lon": -7.4692,
     "static": [
       "https://files.mobilitydatabase.org/tld-641/latest.zip"
     ],
@@ -15500,8 +15594,8 @@
       "rail"
     ],
     "homepage": "http://www.bernardkavanaghcoaches.com",
-    "lat": 53.3127,
-    "lon": -6.7049,
+    "lat": 53.308,
+    "lon": -6.7048,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2364/latest.zip"
     ],
@@ -15555,7 +15649,7 @@
     ],
     "homepage": "https://buseireann.ie",
     "lat": 52.8485,
-    "lon": -8.4193,
+    "lon": -8.4307,
     "license": "https://www.transportforireland.ie/transitData/PT_Data.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2636/latest.zip"
@@ -15666,8 +15760,8 @@
       "rail"
     ],
     "homepage": "http://www.rail.co.il",
-    "lat": 32.0958,
-    "lon": 34.9934,
+    "lat": 32.0953,
+    "lon": 34.9981,
     "license": "https://www.gov.il/he/pages/gtfs_general_transit_feed_specifications",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2519/latest.zip"
@@ -15815,7 +15909,7 @@
     "homepage": "https://tgsrtc.telangana.gov.in/",
     "lat": 17.3962,
     "lon": 78.5024,
-    "license": "https://hmrl.co.in/open-data.html",
+    "license": "https://www.tgsrtc.telangana.gov.in/open-data",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3361/latest.zip"
     ],
@@ -15980,13 +16074,32 @@
       "rail"
     ],
     "homepage": "https://www.trentinotrasporti.it/",
-    "lat": 46.067,
-    "lon": 11.1058,
+    "lat": 46.0661,
+    "lon": 11.1049,
     "license": "https://proxy.busone.app/trentino/readme",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3582/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-3582"
+  },
+  {
+    "id": "sched-it-aosta-sit-vallee-svap-arriva-italia-vita",
+    "name": "SIT Vallée (SVAP, Arriva Italia, VITA) BusOne",
+    "operator": "SIT Vallée (SVAP, Arriva Italia, VITA)",
+    "country": "it",
+    "city": "Aosta",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://aosta.arriva.it/",
+    "lat": 45.7346,
+    "lon": 7.3589,
+    "license": "https://proxy.busone.app/aosta/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3743/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3743"
   },
   {
     "id": "sched-it-apulia-miccolis-s-p-a",
@@ -16091,12 +16204,33 @@
       "rail"
     ],
     "homepage": "https://www.arst.sardegna.it",
-    "lat": 39.9057,
-    "lon": 8.8985,
+    "lat": 39.9024,
+    "lon": 8.8957,
     "static": [
       "https://files.mobilitydatabase.org/mdb-895/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-895"
+  },
+  {
+    "id": "sched-it-asti-regione-piemonte-tpl-bip",
+    "name": "Regione Piemonte - TPL BIP BusOne",
+    "operator": "Regione Piemonte - TPL BIP",
+    "country": "it",
+    "city": "Asti",
+    "region": "europe",
+    "modes": [
+      "bus",
+      "rail",
+      "ferry"
+    ],
+    "homepage": "https://www.gruppostat.com",
+    "lat": 44.9754,
+    "lon": 8.067,
+    "license": "https://proxy.busone.app/piemonte/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3782/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3782"
   },
   {
     "id": "sched-it-bari-amtab-s-p-a",
@@ -16109,8 +16243,8 @@
       "bus"
     ],
     "homepage": "http://www.amtab.it",
-    "lat": 41.1094,
-    "lon": 16.8635,
+    "lat": 41.11,
+    "lon": 16.863,
     "license": "https://proxy.busone.app/amtab/readme",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3579/latest.zip"
@@ -16137,6 +16271,25 @@
     "origin": "mobilitydatabase:mdb-3571"
   },
   {
+    "id": "sched-it-belluno-dolomiti-bus-s-p-a",
+    "name": "Dolomiti Bus S.p.A. BusOne",
+    "operator": "Dolomiti Bus S.p.A.",
+    "country": "it",
+    "city": "Belluno",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://dolomitibus.it",
+    "lat": 46.154,
+    "lon": 12.1406,
+    "license": "https://proxy.busone.app/dolomitibus/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3773/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3773"
+  },
+  {
     "id": "sched-it-biella-azienda-trasporti-automobilistici-pubblici-delle-province-di-12m5ih",
     "name": "Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP)",
     "operator": "Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP)",
@@ -16147,8 +16300,8 @@
       "bus"
     ],
     "homepage": "http://www.atapspa.it",
-    "lat": 45.5539,
-    "lon": 8.108,
+    "lat": 45.5556,
+    "lon": 8.1059,
     "static": [
       "https://files.mobilitydatabase.org/mdb-854/latest.zip"
     ],
@@ -16172,6 +16325,45 @@
       "https://files.mobilitydatabase.org/mdb-3041/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-3041"
+  },
+  {
+    "id": "sched-it-bologna-trasporto-passeggeri-emilia-romagna-tper",
+    "name": "Trasporto Passeggeri Emilia-Romagna (TPER) BusOne",
+    "operator": "Trasporto Passeggeri Emilia-Romagna (TPER)",
+    "country": "it",
+    "city": "Bologna",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.tper.it",
+    "lat": 44.5042,
+    "lon": 11.3768,
+    "license": "https://proxy.busone.app/tper/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3785/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3785"
+  },
+  {
+    "id": "sched-it-brescia-brescia-trasporti-s-p-a",
+    "name": "Brescia Trasporti S.p.A. BusOne",
+    "operator": "Brescia Trasporti S.p.A.",
+    "country": "it",
+    "city": "Brescia",
+    "region": "europe",
+    "modes": [
+      "bus",
+      "metro"
+    ],
+    "homepage": "https://www.bresciamobilita.it",
+    "lat": 45.5331,
+    "lon": 10.225,
+    "license": "https://proxy.busone.app/brescia/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3758/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3758"
   },
   {
     "id": "sched-it-brindisi-stp-brindisi",
@@ -16230,6 +16422,25 @@
       "https://files.mobilitydatabase.org/mdb-1047/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-1047"
+  },
+  {
+    "id": "sched-it-cagliari-casteddu-consorzio-trasporti-e-mobilita-ctm-cagliari",
+    "name": "Consorzio Trasporti e Mobilità (CTM Cagliari) BusOne",
+    "operator": "Consorzio Trasporti e Mobilità (CTM Cagliari)",
+    "country": "it",
+    "city": "Cagliari - Casteddu",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.ctmcagliari.it/",
+    "lat": 39.2352,
+    "lon": 9.1306,
+    "license": "https://proxy.busone.app/ctm/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3770/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3770"
   },
   {
     "id": "sched-it-cagliari-casteddu-ctm-spa-cagliari",
@@ -16338,6 +16549,44 @@
       "https://files.mobilitydatabase.org/tld-6995/latest.zip"
     ],
     "origin": "mobilitydatabase:tld-6995"
+  },
+  {
+    "id": "sched-it-catania-amts-catania-s-p-a",
+    "name": "AMTS Catania S.p.A. BusOne",
+    "operator": "AMTS Catania S.p.A.",
+    "country": "it",
+    "city": "Catania",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.amt.ct.it",
+    "lat": 37.5154,
+    "lon": 15.0706,
+    "license": "https://proxy.busone.app/amts/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3791/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3791"
+  },
+  {
+    "id": "sched-it-catania-co-s-mo-consorzio-stabile-siciliano-mobilita",
+    "name": "CO.S.MO. - Consorzio Stabile Siciliano Mobilità BusOne",
+    "operator": "CO.S.MO. - Consorzio Stabile Siciliano Mobilità",
+    "country": "it",
+    "city": "Catania",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://pti.regione.sicilia.it",
+    "lat": 37.6292,
+    "lon": 14.9602,
+    "license": "https://proxy.busone.app/cosmo/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3767/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3767"
   },
   {
     "id": "sched-it-cecina-autolinee-toscane-urbano-cecina",
@@ -16449,6 +16698,44 @@
     "origin": "mobilitydatabase:tld-6974"
   },
   {
+    "id": "sched-it-como-asf-autolinee-s-r-l",
+    "name": "ASF Autolinee S.r.l. BusOne",
+    "operator": "ASF Autolinee S.r.l.",
+    "country": "it",
+    "city": "Como",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.asfautolinee.it",
+    "lat": 45.8123,
+    "lon": 9.1383,
+    "license": "https://proxy.busone.app/asf/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3749/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3749"
+  },
+  {
+    "id": "sched-it-cremona-arriva-italia",
+    "name": "Arriva Italia BusOne",
+    "operator": "Arriva Italia",
+    "country": "it",
+    "city": "Cremona",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://arriva.it",
+    "lat": 45.5059,
+    "lon": 10.1887,
+    "license": "https://proxy.busone.app/arriva/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3746/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3746"
+  },
+  {
     "id": "sched-it-empoli-autolinee-toscane-urbano-empoli",
     "name": "Autolinee Toscane - Urbano Empoli",
     "operator": "Autolinee Toscane - Urbano Empoli",
@@ -16540,6 +16827,25 @@
     "origin": "mobilitydatabase:tld-6956"
   },
   {
+    "id": "sched-it-foggia-ataf-s-p-a-foggia",
+    "name": "ATAF S.p.A. (Foggia) BusOne",
+    "operator": "ATAF S.p.A. (Foggia)",
+    "country": "it",
+    "city": "Foggia",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.ataf.fg.it/",
+    "lat": 41.448,
+    "lon": 15.5453,
+    "license": "https://proxy.busone.app/foggia/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3776/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3776"
+  },
+  {
     "id": "sched-it-follonica-autolinee-toscane-urbano-follonica",
     "name": "Autolinee Toscane - Urbano Follonica",
     "operator": "Autolinee Toscane - Urbano Follonica",
@@ -16591,7 +16897,7 @@
     ],
     "homepage": "http://www.amt.genova.it",
     "lat": 44.4278,
-    "lon": 8.9274,
+    "lon": 8.927,
     "static": [
       "https://files.mobilitydatabase.org/tld-958/latest.zip"
     ],
@@ -16671,6 +16977,25 @@
     "origin": "mobilitydatabase:tld-6969"
   },
   {
+    "id": "sched-it-lombardy-autoguidovie-s-p-a",
+    "name": "Autoguidovie S.p.A. BusOne",
+    "operator": "Autoguidovie S.p.A.",
+    "country": "it",
+    "city": "Lombardy",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://autoguidovie.it",
+    "lat": 45.331,
+    "lon": 9.235,
+    "license": "https://proxy.busone.app/autoguidovie/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3755/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3755"
+  },
+  {
     "id": "sched-it-lucca-autolinee-toscane-extraurbano-lucca",
     "name": "Autolinee Toscane - ExtraUrbano Lucca",
     "operator": "Autolinee Toscane - ExtraUrbano Lucca",
@@ -16705,6 +17030,25 @@
       "https://files.mobilitydatabase.org/tld-6991/latest.zip"
     ],
     "origin": "mobilitydatabase:tld-6991"
+  },
+  {
+    "id": "sched-it-macerata-contram-mobilita-s-c-p-a",
+    "name": "Contram Mobilità s.c.p.a. BusOne",
+    "operator": "Contram Mobilità s.c.p.a.",
+    "country": "it",
+    "city": "Macerata",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.contrammobilita.it/",
+    "lat": 43.2771,
+    "lon": 13.3831,
+    "license": "https://proxy.busone.app/contram/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3764/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3764"
   },
   {
     "id": "sched-it-marsala-comune-di-marsala",
@@ -16759,6 +17103,25 @@
       "https://files.mobilitydatabase.org/tld-6996/latest.zip"
     ],
     "origin": "mobilitydatabase:tld-6996"
+  },
+  {
+    "id": "sched-it-messina-azienda-trasporti-messina-atm",
+    "name": "Azienda Trasporti Messina (ATM) BusOne",
+    "operator": "Azienda Trasporti Messina (ATM)",
+    "country": "it",
+    "city": "Messina",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.atmmessinaspa.it/",
+    "lat": 38.1975,
+    "lon": 15.5347,
+    "license": "https://proxy.busone.app/messina/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3779/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3779"
   },
   {
     "id": "sched-it-milan-azienda-trasporti-milanesi-atm",
@@ -17017,8 +17380,8 @@
       "tram"
     ],
     "homepage": "http://www.amat.pa.it",
-    "lat": 38.1234,
-    "lon": 13.3389,
+    "lat": 38.1236,
+    "lon": 13.3365,
     "license": "https://opendata.comune.palermo.it/opendata-dataset.php?dataset=1303",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2373/latest.zip"
@@ -17234,13 +17597,32 @@
       "bus"
     ],
     "homepage": "http://www.consorzioautolineetpl.it",
-    "lat": 39.1252,
-    "lon": 16.2375,
+    "lat": 39.111,
+    "lon": 16.2346,
     "license": "https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2668/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-2668"
+  },
+  {
+    "id": "sched-it-rende-regione-calabria-tpl-calabria",
+    "name": "Regione Calabria (TPL Calabria) BusOne",
+    "operator": "Regione Calabria (TPL Calabria)",
+    "country": "it",
+    "city": "Rende",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.consorzioautolineetpl.it",
+    "lat": 39.1233,
+    "lon": 16.2372,
+    "license": "https://proxy.busone.app/calabria/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3761/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3761"
   },
   {
     "id": "sched-it-rome-italo-nuovo-trasporto-viaggiatori",
@@ -17254,8 +17636,8 @@
       "bus"
     ],
     "homepage": "https://www.italotreno.it",
-    "lat": 45.061,
-    "lon": 12.5307,
+    "lat": 44.843,
+    "lon": 12.6541,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3719/latest.zip"
     ],
@@ -17273,8 +17655,8 @@
       "rail"
     ],
     "homepage": "http://www.trenitalia.com",
-    "lat": 43.4046,
-    "lon": 12.3161,
+    "lat": 43.5744,
+    "lon": 12.2314,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3718/latest.zip"
     ],
@@ -17435,8 +17817,8 @@
       "bus"
     ],
     "homepage": "http://www.trenitalia.com",
-    "lat": 43.4333,
-    "lon": 12.2517,
+    "lat": 43.448,
+    "lon": 12.3161,
     "license": "https://proxy.busone.app/trenitalia/readme",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3569/latest.zip"
@@ -17497,6 +17879,25 @@
       "https://files.mobilitydatabase.org/mdb-891/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-891"
+  },
+  {
+    "id": "sched-it-verona-azienda-trasporti-verona-atv",
+    "name": "Azienda Trasporti Verona (ATV) BusOne",
+    "operator": "Azienda Trasporti Verona (ATV)",
+    "country": "it",
+    "city": "Verona",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.atv.verona.it",
+    "lat": 45.4396,
+    "lon": 10.9975,
+    "license": "https://proxy.busone.app/atv/readme",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3752/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3752"
   },
   {
     "id": "sched-it-viareggio-autolinee-toscane-urbano-viareggio",
@@ -18174,8 +18575,8 @@
       "bus"
     ],
     "homepage": "https://www.sankobus.jp/",
-    "lat": 32.7504,
-    "lon": 130.6736,
+    "lat": 32.7564,
+    "lon": 130.678,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-sankobus-sankobus/latest.zip"
@@ -18440,8 +18841,8 @@
       "bus"
     ],
     "homepage": "https://bus.keifuku.co.jp/",
-    "lat": 36.0742,
-    "lon": 136.2235,
+    "lat": 36.073,
+    "lon": 136.2241,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/odpt-KeifukuBus-keifuku_rosen/latest.zip"
@@ -18745,7 +19146,7 @@
     ],
     "homepage": "https://www.city.hachinohe.aomori.jp/section/bus/",
     "lat": 40.5124,
-    "lon": 141.505,
+    "lon": 141.5048,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-hachinohe-hachinohe-citybus/latest.zip"
@@ -18789,6 +19190,25 @@
       "https://files.mobilitydatabase.org/jbda-towadakankodentetsu-toutetsu_airport_line/latest.zip"
     ],
     "origin": "mobilitydatabase:jbda-towadakankodentetsu-toutetsu_airport_line"
+  },
+  {
+    "id": "sched-jp-hakuba-hakubavalley",
+    "name": "HAKUBAVALLEY事務局 HAKUBAVALLEY Shuttlebus",
+    "operator": "HAKUBAVALLEY事務局",
+    "country": "jp",
+    "city": "Hakuba",
+    "region": "asia",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.hakubavalley.com/access/shuttlebus/",
+    "lat": 36.6956,
+    "lon": 137.8458,
+    "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "static": [
+      "https://files.mobilitydatabase.org/jbda-hakubavalley-bus-hakubavalley-nagano-jp/latest.zip"
+    ],
+    "origin": "mobilitydatabase:jbda-hakubavalley-bus-hakubavalley-nagano-jp"
   },
   {
     "id": "sched-jp-hakusan",
@@ -19112,6 +19532,25 @@
       "https://files.mobilitydatabase.org/jbda-higashinecity-HigashineCity/latest.zip"
     ],
     "origin": "mobilitydatabase:jbda-higashinecity-HigashineCity"
+  },
+  {
+    "id": "sched-jp-higashiomi",
+    "name": "東近江市 東近江市ちょこっとバス",
+    "operator": "東近江市",
+    "country": "jp",
+    "city": "Higashiomi",
+    "region": "asia",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.city.higashiomi.shiga.jp/kurashi_tetsuzuki/koutsuu/1002053/1002056.html",
+    "lat": 35.1071,
+    "lon": 136.2243,
+    "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "static": [
+      "https://files.mobilitydatabase.org/jbda-higashiomicity-higasiohmisicommunitybus/latest.zip"
+    ],
+    "origin": "mobilitydatabase:jbda-higashiomicity-higasiohmisicommunitybus"
   },
   {
     "id": "sched-jp-higashiura",
@@ -19505,7 +19944,7 @@
     ],
     "homepage": "https://www.city.ichinoseki.iwate.jp/index.cfm/8%2C0%2C100%2Chtml",
     "lat": 38.9283,
-    "lon": 141.2746,
+    "lon": 141.2734,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-ichinosekicity-Ichinosekibus/latest.zip"
@@ -19941,8 +20380,8 @@
       "bus"
     ],
     "homepage": "https://www.sanco.co.jp/",
-    "lat": 34.3282,
-    "lon": 136.7881,
+    "lat": 34.3281,
+    "lon": 136.7893,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancoshima/latest.zip"
@@ -21271,8 +21710,8 @@
       "bus"
     ],
     "homepage": "https://www.city.kitakyushu.lg.jp/contents/08000008.html",
-    "lat": 33.7798,
-    "lon": 130.7386,
+    "lat": 33.8589,
+    "lon": 130.8194,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-kitakyushucity-okura/latest.zip"
@@ -21290,8 +21729,8 @@
       "bus"
     ],
     "homepage": "https://www.city.kitakyushu.lg.jp/contents/924_00470.html",
-    "lat": 33.8589,
-    "lon": 130.8194,
+    "lat": 33.807,
+    "lon": 130.8479,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-kitakyushucity-oma-dobaru/latest.zip"
@@ -21309,8 +21748,8 @@
       "bus"
     ],
     "homepage": "https://www.city.kitakyushu.lg.jp/contents/08000009.html",
-    "lat": 33.807,
-    "lon": 130.8479,
+    "lat": 33.8348,
+    "lon": 130.8065,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-kitakyushucity-tashiro-kawachi/latest.zip"
@@ -21328,8 +21767,8 @@
       "bus"
     ],
     "homepage": "https://www.city.kitakyushu.lg.jp/contents/08000010.html",
-    "lat": 33.8348,
-    "lon": 130.8065,
+    "lat": 33.8589,
+    "lon": 130.9798,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-kitakyushucity-tsunemi-kitaku/latest.zip"
@@ -21442,8 +21881,8 @@
       "bus"
     ],
     "homepage": "https://kochi-tabi.jp/lp/my-bus/",
-    "lat": 33.5592,
-    "lon": 133.5542,
+    "lat": 33.5485,
+    "lon": 133.5739,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/odpt-KochiTabi-myyubus/latest.zip"
@@ -21461,8 +21900,8 @@
       "bus"
     ],
     "homepage": "https://www.tosaden.co.jp/",
-    "lat": 33.5579,
-    "lon": 133.5434,
+    "lat": 33.5592,
+    "lon": 133.5542,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/odpt-TosadenTraffic-Airportbus/latest.zip"
@@ -21595,7 +22034,7 @@
     ],
     "homepage": "https://www.tosaden.co.jp/train/",
     "lat": 33.5579,
-    "lon": 133.5437,
+    "lon": 133.5434,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-tosaden-kotsu-GTFS-Tosadentraffic_Streetcar/latest.zip"
@@ -21803,8 +22242,8 @@
       "bus"
     ],
     "homepage": "https://www.kotsu.metro.tokyo.jp/bus/",
-    "lat": 35.7,
-    "lon": 139.7653,
+    "lat": 35.6996,
+    "lon": 139.7642,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3175/latest.zip"
@@ -22164,7 +22603,7 @@
       "bus"
     ],
     "homepage": "https://www.city.machida.tokyo.jp/",
-    "lat": 35.5617,
+    "lat": 35.5615,
     "lon": 139.458,
     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
     "static": [
@@ -22829,8 +23268,8 @@
       "bus"
     ],
     "homepage": "https://www.miyoshi.i-tokushima.jp/kurashi/kotsu/shiei-bus/",
-    "lat": 33.9689,
-    "lon": 133.8056,
+    "lat": 33.9691,
+    "lon": 133.8057,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-tokushima-miyoshicity-miyoshicitybus/latest.zip"
@@ -24234,7 +24673,7 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.city.nisshin.lg.jp/department/seikatu/ido/1/",
+    "homepage": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/index.html",
     "lat": 35.1358,
     "lon": 137.0414,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
@@ -24578,7 +25017,7 @@
     ],
     "homepage": "https://www.city.omachi.nagano.jp/00003000/00042000/fureai_2.html",
     "lat": 36.5093,
-    "lon": 137.8581,
+    "lon": 137.8583,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-omachicity-omachisiminbus/latest.zip"
@@ -25537,6 +25976,25 @@
   },
   {
     "id": "sched-jp-shima",
+    "name": "三重交通 志摩営業所",
+    "operator": "三重交通",
+    "country": "jp",
+    "city": "Shima",
+    "region": "asia",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.sanco.co.jp/",
+    "lat": 34.2872,
+    "lon": 136.8119,
+    "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "static": [
+      "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancoshima/latest.zip"
+    ],
+    "origin": "mobilitydatabase:jbda-mie-kotsu-sancoshima"
+  },
+  {
+    "id": "sched-jp-shima-2",
     "name": "志摩市 あご湾定期船",
     "operator": "志摩市",
     "country": "jp",
@@ -25546,32 +26004,13 @@
       "ferry"
     ],
     "homepage": "https://shima-marineleisure.com/cruise/bayliner/",
-    "lat": 34.2872,
-    "lon": 136.8119,
+    "lat": 34.3423,
+    "lon": 136.8771,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-shimacity-agowanteikisen/latest.zip"
     ],
     "origin": "mobilitydatabase:jbda-shimacity-agowanteikisen"
-  },
-  {
-    "id": "sched-jp-shima-2",
-    "name": "志摩市 安乗線代替バス",
-    "operator": "志摩市",
-    "country": "jp",
-    "city": "Shima",
-    "region": "asia",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://www.city.shima.mie.jp/kurashi_tetsuzuki/kokyokotu/index.html",
-    "lat": 34.3423,
-    "lon": 136.8771,
-    "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-    "static": [
-      "https://files.mobilitydatabase.org/jbda-shimacity-anori/latest.zip"
-    ],
-    "origin": "mobilitydatabase:jbda-shimacity-anori"
   },
   {
     "id": "sched-jp-shimada",
@@ -25718,7 +26157,7 @@
     ],
     "homepage": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=1707",
     "lat": 33.2293,
-    "lon": 133.0801,
+    "lon": 133.0797,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-shimantotown-GTFS-Shimantotown_Bus/latest.zip"
@@ -26155,7 +26594,7 @@
     ],
     "homepage": "https://wantaku.jp/",
     "lat": 41.1854,
-    "lon": 140.4592,
+    "lon": 140.4639,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-jr-east-morioka-JReast_wandotaxi/latest.zip"
@@ -27522,7 +27961,7 @@
       "bus"
     ],
     "homepage": "https://www.city.toyama.lg.jp/shisei/machizukuri/1015396/1010291/1015788/1010292/1016993.html",
-    "lat": 36.5768,
+    "lat": 36.5772,
     "lon": 137.1332,
     "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
     "static": [
@@ -27731,13 +28170,32 @@
       "bus"
     ],
     "homepage": "https://www.sanco.co.jp/",
-    "lat": 34.6657,
-    "lon": 136.4095,
+    "lat": 34.7409,
+    "lon": 136.4967,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-mie-kotsu-sancochusei/latest.zip"
     ],
     "origin": "mobilitydatabase:jbda-mie-kotsu-sancochusei"
+  },
+  {
+    "id": "sched-jp-tsu-3",
+    "name": "津市 津市コミュニティバス",
+    "operator": "津市",
+    "country": "jp",
+    "city": "Tsu",
+    "region": "asia",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.info.city.tsu.mie.jp/kurashi/douro_koutsuu/1002291/1011566.html",
+    "lat": 34.6663,
+    "lon": 136.415,
+    "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "static": [
+      "https://files.mobilitydatabase.org/jbda-tsucity-communitybus/latest.zip"
+    ],
+    "origin": "mobilitydatabase:jbda-tsucity-communitybus"
   },
   {
     "id": "sched-jp-tsubame",
@@ -27788,8 +28246,8 @@
       "bus"
     ],
     "homepage": "https://www.city.tsugaru.aomori.jp/soshiki/somu/tiikisousei/kikakusinnkou/kokyokotu/index.html",
-    "lat": 40.85,
-    "lon": 140.3939,
+    "lat": 40.8431,
+    "lon": 140.3914,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-tsugarucity-tsugarucity_localtransportation/latest.zip"
@@ -28225,8 +28683,8 @@
       "bus"
     ],
     "homepage": "https://www.nagadenbus.co.jp/",
-    "lat": 36.7395,
-    "lon": 138.4328,
+    "lat": 36.7339,
+    "lon": 138.4911,
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "static": [
       "https://files.mobilitydatabase.org/jbda-nagadenbus-nagadenbus-exp/latest.zip"
@@ -28695,8 +29153,8 @@
       "bus"
     ],
     "homepage": "https://zaliasisregionas.lt",
-    "lat": 55.2644,
-    "lon": 22.3942,
+    "lat": 55.2571,
+    "lon": 22.3772,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3121/latest.zip"
     ],
@@ -28713,8 +29171,8 @@
       "bus"
     ],
     "homepage": "https://www.kaunas.lt/transportas/viesasis-transportas/",
-    "lat": 54.9103,
-    "lon": 23.9289,
+    "lat": 54.9102,
+    "lon": 23.9292,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1041/latest.zip"
     ],
@@ -28787,8 +29245,8 @@
       "rail"
     ],
     "homepage": "http://www.moletai.lt",
-    "lat": 55.2433,
-    "lon": 24.055,
+    "lat": 55.3433,
+    "lon": 23.9737,
     "static": [
       "https://files.mobilitydatabase.org/tld-4477/latest.zip"
     ],
@@ -29122,8 +29580,8 @@
       "rail"
     ],
     "homepage": "https://zpcg.me",
-    "lat": 42.7261,
-    "lon": 19.4755,
+    "lat": 42.7423,
+    "lon": 19.4845,
     "license": "https://jbb.ghsq.de/kde/2024/02/25/Call-for-feeds-Make-your-region-available-in-our-open-transit-router.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2377/latest.zip"
@@ -29196,7 +29654,7 @@
     ],
     "homepage": "https://transporteyucatan.org.mx/",
     "lat": 20.9676,
-    "lon": -89.6246,
+    "lon": -89.6243,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3650/latest.zip"
     ],
@@ -29214,8 +29672,8 @@
       "metro"
     ],
     "homepage": "https://treep.app/index/agency/35/BUS",
-    "lat": 20.6593,
-    "lon": -103.3557,
+    "lat": 20.658,
+    "lon": -103.3573,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3632/latest.zip"
     ],
@@ -29378,8 +29836,8 @@
       "bus"
     ],
     "homepage": "https://www.causewaylink.com.my/BAS.MY-JohorBahru/",
-    "lat": 1.5058,
-    "lon": 103.6869,
+    "lat": 1.5043,
+    "lon": 103.6919,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3165/latest.zip"
     ],
@@ -29491,8 +29949,8 @@
       "bus"
     ],
     "homepage": "https://www.myrapid.com.my/traveling-with-us/how-to-travel-with-us/rapid-kl/mrt/mrt-feeder-bus",
-    "lat": 3.1089,
-    "lon": 101.6759,
+    "lat": 3.1064,
+    "lon": 101.6772,
     "static": [
       "https://files.mobilitydatabase.org/tld-6769/latest.zip"
     ],
@@ -29564,8 +30022,8 @@
       "bus"
     ],
     "homepage": "https://www.myrapid.com.my/",
-    "lat": 5.3927,
-    "lon": 100.3339,
+    "lat": 5.3932,
+    "lon": 100.3385,
     "static": [
       "https://files.mobilitydatabase.org/tld-6770/latest.zip"
     ],
@@ -29600,8 +30058,8 @@
       "bus"
     ],
     "homepage": "https://www.vkt.no",
-    "lat": 59.2571,
-    "lon": 10.2353,
+    "lat": 59.2543,
+    "lon": 10.237,
     "static": [
       "https://files.mobilitydatabase.org/tld-1048/latest.zip"
     ],
@@ -29620,8 +30078,8 @@
       "rail"
     ],
     "homepage": "http://www.aucklandtransport.govt.nz",
-    "lat": -36.8803,
-    "lon": 174.7686,
+    "lat": -36.8834,
+    "lon": 174.7656,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1029/latest.zip"
     ],
@@ -29807,8 +30265,8 @@
       "bus"
     ],
     "homepage": "https://www.aeroexpreso.com.pe/?utm_source=GTFS",
-    "lat": -15.8248,
-    "lon": -71.543,
+    "lat": -15.6112,
+    "lon": -71.7687,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1985/latest.zip"
     ],
@@ -29882,8 +30340,8 @@
       "metro"
     ],
     "homepage": "https://www.cda.gov.pk/",
-    "lat": 31.4596,
-    "lon": 72.9684,
+    "lat": 31.4801,
+    "lon": 72.9989,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3638/latest.zip"
     ],
@@ -29901,8 +30359,8 @@
       "tram"
     ],
     "homepage": "https://www.metropoliaztm.pl/",
-    "lat": 50.295,
-    "lon": 18.9802,
+    "lat": 50.2919,
+    "lon": 18.9835,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2399/latest.zip"
     ],
@@ -29919,8 +30377,8 @@
       "bus"
     ],
     "homepage": "https://komunikacja.bialystok.pl",
-    "lat": 53.1343,
-    "lon": 23.1532,
+    "lat": 53.134,
+    "lon": 23.1529,
     "static": [
       "https://files.mobilitydatabase.org/mdb-1907/latest.zip"
     ],
@@ -29938,8 +30396,8 @@
       "bus"
     ],
     "homepage": "http://www.zdmikp.bydgoszcz.pl/pl/transport",
-    "lat": 53.1311,
-    "lon": 18.0386,
+    "lat": 53.1308,
+    "lon": 18.0382,
     "license": "https://mkuran.pl/gtfs/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1009/latest.zip"
@@ -29978,8 +30436,8 @@
       "bus"
     ],
     "homepage": "https://ztm.gda.pl",
-    "lat": 54.3563,
-    "lon": 18.6027,
+    "lat": 54.3569,
+    "lon": 18.602,
     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2093/latest.zip"
@@ -29997,8 +30455,8 @@
       "bus"
     ],
     "homepage": "https://zkmgdynia.pl",
-    "lat": 54.52,
-    "lon": 18.485,
+    "lat": 54.5206,
+    "lon": 18.4855,
     "license": "http://www.opendefinition.org/licenses/cc-by",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2094/latest.zip"
@@ -30034,8 +30492,8 @@
       "rail"
     ],
     "homepage": "https://wkd.com.pl/",
-    "lat": 52.1722,
-    "lon": 20.8412,
+    "lat": 52.1481,
+    "lon": 20.8114,
     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2091/latest.zip"
@@ -30075,8 +30533,8 @@
       "rail"
     ],
     "homepage": "https://wtp.waw.pl",
-    "lat": 52.2305,
-    "lon": 21.0212,
+    "lat": 52.2301,
+    "lon": 21.0176,
     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2092/latest.zip"
@@ -30166,8 +30624,8 @@
       "rail"
     ],
     "homepage": "http://kolejeslaskie.com",
-    "lat": 50.0999,
-    "lon": 18.9497,
+    "lat": 50.0964,
+    "lon": 18.9603,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3122/latest.zip"
     ],
@@ -30239,8 +30697,8 @@
       "bus"
     ],
     "homepage": "https://kasz-bus.info/",
-    "lat": 51.7695,
-    "lon": 19.4795,
+    "lat": 51.788,
+    "lon": 19.451,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3477/latest.zip"
     ],
@@ -30295,8 +30753,8 @@
       "bus"
     ],
     "homepage": "https://mzdik.pl/",
-    "lat": 51.3982,
-    "lon": 21.1579,
+    "lat": 51.398,
+    "lon": 21.1574,
     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2090/latest.zip"
@@ -30332,8 +30790,8 @@
       "bus"
     ],
     "homepage": "https://kolejemalopolskie.com.pl",
-    "lat": 49.9655,
-    "lon": 20.1891,
+    "lat": 49.9693,
+    "lon": 20.189,
     "static": [
       "https://files.mobilitydatabase.org/tld-6055/latest.zip"
     ],
@@ -30352,7 +30810,7 @@
     ],
     "homepage": "https://mzk-torun.pl/",
     "lat": 53.0233,
-    "lon": 18.6295,
+    "lon": 18.6292,
     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-2089/latest.zip"
@@ -30371,8 +30829,8 @@
       "bus"
     ],
     "homepage": "https://arriva.pl/",
-    "lat": 51.6288,
-    "lon": 18.9615,
+    "lat": 51.6919,
+    "lon": 18.8655,
     "license": "https://bip.plk-sa.pl/ponowne-wykorzystywanie",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3191/latest.zip"
@@ -31038,7 +31496,7 @@
     ],
     "homepage": "http://www.ctbus.ro/?utm_source=gmaps",
     "lat": 44.1847,
-    "lon": 28.6203,
+    "lon": 28.62,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2100/latest.zip"
     ],
@@ -31055,8 +31513,8 @@
       "bus"
     ],
     "homepage": "http://spmt.ro/",
-    "lat": 44.9244,
-    "lon": 25.4463,
+    "lat": 44.9243,
+    "lon": 25.4449,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2107/latest.zip"
     ],
@@ -31275,8 +31733,8 @@
       "bus"
     ],
     "homepage": "https://stpt.ro",
-    "lat": 45.7519,
-    "lon": 21.2279,
+    "lat": 45.7517,
+    "lon": 21.2284,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2868/latest.zip"
     ],
@@ -31515,8 +31973,8 @@
       "bus"
     ],
     "homepage": "http://www.dpb.sk",
-    "lat": 48.1583,
-    "lon": 17.1203,
+    "lat": 48.1584,
+    "lon": 17.1195,
     "static": [
       "https://files.mobilitydatabase.org/tld-3363/latest.zip"
     ],
@@ -31591,8 +32049,8 @@
       "ferry"
     ],
     "homepage": "https://12go.asia/",
-    "lat": 13.7637,
-    "lon": 100.5139,
+    "lat": 13.7636,
+    "lon": 100.5165,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1831/latest.zip"
@@ -31645,8 +32103,8 @@
       "rail"
     ],
     "homepage": "https://www.tcddtasimacilik.gov.tr/",
-    "lat": 39.3538,
-    "lon": 31.9244,
+    "lat": 39.3494,
+    "lon": 31.9156,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3646/latest.zip"
     ],
@@ -32013,8 +32471,8 @@
       "bus"
     ],
     "homepage": "https://www.flixbus.com.tr",
-    "lat": 39.5447,
-    "lon": 32.9992,
+    "lat": 39.546,
+    "lon": 32.9706,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2922/latest.zip"
     ],
@@ -32367,6 +32825,25 @@
       "https://files.mobilitydatabase.org/mdb-3709/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-3709"
+  },
+  {
+    "id": "sched-us-albany-county-capital-district-transportation-authority-cdta",
+    "name": "Capital District Transportation Authority (CDTA)",
+    "operator": "Capital District Transportation Authority (CDTA)",
+    "country": "us",
+    "city": "Albany County",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.cdta.org",
+    "lat": 42.7335,
+    "lon": -73.781,
+    "license": "https://www.cdta.org/developer-license-agreement/169",
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-538/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-538"
   },
   {
     "id": "sched-us-albany-linn-shuttle",
@@ -32891,8 +33368,8 @@
       "bus"
     ],
     "homepage": "http://www.mvta.com",
-    "lat": 44.7852,
-    "lon": -93.2198,
+    "lat": 44.7848,
+    "lon": -93.218,
     "static": [
       "https://files.mobilitydatabase.org/mdb-206/latest.zip"
     ],
@@ -33199,8 +33676,8 @@
       "bus"
     ],
     "homepage": "https://mta.maryland.gov/",
-    "lat": 39.3125,
-    "lon": -76.6221,
+    "lat": 39.3118,
+    "lon": -76.6236,
     "static": [
       "https://files.mobilitydatabase.org/mdb-466/latest.zip"
     ],
@@ -33313,6 +33790,24 @@
       "https://files.mobilitydatabase.org/mdb-435/latest.zip"
     ],
     "origin": "mobilitydatabase:mdb-435"
+  },
+  {
+    "id": "sched-us-barnstable-county-cape-cod-regional-transit-authority",
+    "name": "Cape Cod Regional Transit Authority Flex",
+    "operator": "Cape Cod Regional Transit Authority",
+    "country": "us",
+    "city": "Barnstable County",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://capecodrta.org/",
+    "lat": 41.6965,
+    "lon": -70.2891,
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-2446/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-2446"
   },
   {
     "id": "sched-us-barnstable-county-cape-cod-regional-transportation-authority-cape-cod-rta",
@@ -33545,8 +34040,8 @@
       "cable"
     ],
     "homepage": "https://portlandstreetcar.org/",
-    "lat": 45.5059,
-    "lon": -122.6543,
+    "lat": 45.506,
+    "lon": -122.6568,
     "static": [
       "https://files.mobilitydatabase.org/mdb-247/latest.zip"
     ],
@@ -33564,7 +34059,7 @@
     ],
     "homepage": "https://newrivertransitauthority.org/",
     "lat": 37.7893,
-    "lon": -81.1877,
+    "lon": -81.1886,
     "static": [
       "https://files.mobilitydatabase.org/tld-6713/latest.zip"
     ],
@@ -33836,8 +34331,8 @@
       "ferry"
     ],
     "homepage": "https://www.ou.edu/cart",
-    "lat": 35.4774,
-    "lon": -97.5213,
+    "lat": 35.4757,
+    "lon": -97.5189,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2062/latest.zip"
     ],
@@ -33899,22 +34394,23 @@
   },
   {
     "id": "sched-us-beverly-hills-los-angeles-county-metropolitan-transportation-authority-la-metro",
-    "name": "Los Angeles County Metropolitan Transportation Authority (LA Metro) Bus",
+    "name": "Los Angeles County Metropolitan Transportation Authority (LA Metro) Rail",
     "operator": "Los Angeles County Metropolitan Transportation Authority (LA Metro)",
     "country": "us",
     "city": "Beverly Hills",
     "region": "north-america",
     "modes": [
-      "bus"
+      "tram",
+      "metro"
     ],
     "homepage": "https://www.metro.net",
-    "lat": 34.0583,
-    "lon": -118.2916,
-    "license": "http://developer.metro.net/the-basics/policies/terms-and-conditions/",
+    "lat": 34.0576,
+    "lon": -118.2913,
+    "license": "https://developer.metro.net/terms-conditions/",
     "static": [
-      "https://files.mobilitydatabase.org/mdb-29/latest.zip"
+      "https://files.mobilitydatabase.org/mdb-30/latest.zip"
     ],
-    "origin": "mobilitydatabase:mdb-29"
+    "origin": "mobilitydatabase:mdb-30"
   },
   {
     "id": "sched-us-beverly-hills-los-angeles-county-metropolitan-transportation-authority-la-metro-2",
@@ -34236,13 +34732,13 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://www.streamlinebus.com/",
+    "homepage": "https://streamlinebus.com/",
     "lat": 45.6853,
     "lon": -111.0632,
     "static": [
-      "https://files.mobilitydatabase.org/mdb-295/latest.zip"
+      "https://files.mobilitydatabase.org/mdb-3735/latest.zip"
     ],
-    "origin": "mobilitydatabase:mdb-295"
+    "origin": "mobilitydatabase:mdb-3735"
   },
   {
     "id": "sched-us-bozeman-sunny-valley-transit-demo",
@@ -34291,8 +34787,8 @@
       "bus"
     ],
     "homepage": "https://sctbus.org/",
-    "lat": 40.8099,
-    "lon": -73.1727,
+    "lat": 40.8101,
+    "lon": -73.1689,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3115/latest.zip"
     ],
@@ -34474,8 +34970,8 @@
       "bus"
     ],
     "homepage": "https://www.piercetransit.org",
-    "lat": 47.2191,
-    "lon": -122.4526,
+    "lat": 47.2207,
+    "lon": -122.4525,
     "static": [
       "https://files.mobilitydatabase.org/mdb-265/latest.zip"
     ],
@@ -34964,8 +35460,8 @@
       "rail"
     ],
     "homepage": "http://www.wegotransit.com",
-    "lat": 36.1648,
-    "lon": -86.7768,
+    "lat": 36.1647,
+    "lon": -86.7761,
     "license": "https://www.wegotransit.com/contact-us/data-request-submission/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-360/latest.zip"
@@ -35148,8 +35644,8 @@
       "bus"
     ],
     "homepage": "https://www.canbyoregon.gov/area-transit",
-    "lat": 45.2624,
-    "lon": -122.6881,
+    "lat": 45.2614,
+    "lon": -122.6894,
     "static": [
       "https://files.mobilitydatabase.org/mdb-252/latest.zip"
     ],
@@ -36274,8 +36770,8 @@
       "rail"
     ],
     "homepage": "https://www.rtd-denver.com",
-    "lat": 39.7474,
-    "lon": -104.9963,
+    "lat": 39.7476,
+    "lon": -104.9914,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2054/latest.zip"
     ],
@@ -38068,8 +38564,8 @@
       "bus"
     ],
     "homepage": "http://www.partnc.org/",
-    "lat": 36.0466,
-    "lon": -79.958,
+    "lat": 36.0465,
+    "lon": -79.9553,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-373/latest.zip"
@@ -38288,8 +38784,8 @@
       "tram"
     ],
     "homepage": "http://www.gohart.org",
-    "lat": 27.9828,
-    "lon": -82.4502,
+    "lat": 27.9816,
+    "lon": -82.4501,
     "static": [
       "https://files.mobilitydatabase.org/mdb-325/latest.zip"
     ],
@@ -38559,8 +39055,8 @@
       "bus"
     ],
     "homepage": "http://www.placer.ca.gov/Departments/Works/Transit/TART.aspx",
-    "lat": 39.2373,
-    "lon": -120.1387,
+    "lat": 39.2374,
+    "lon": -120.14,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3727/latest.zip"
     ],
@@ -38775,8 +39271,8 @@
       "bus"
     ],
     "homepage": "https://bluegrassride.org/Home/Danville",
-    "lat": 37.8793,
-    "lon": -84.5722,
+    "lat": 38.2046,
+    "lon": -84.5541,
     "static": [
       "https://files.mobilitydatabase.org/mdb-362/latest.zip"
     ],
@@ -40150,8 +40646,8 @@
       "bus"
     ],
     "homepage": "https://www.ladottransit.com/",
-    "lat": 34.0535,
-    "lon": -118.2947,
+    "lat": 34.0508,
+    "lon": -118.2991,
     "license": "https://www.ladottransit.com/dla.html",
     "static": [
       "https://files.mobilitydatabase.org/mdb-1210/latest.zip"
@@ -40305,6 +40801,24 @@
     "origin": "mobilitydatabase:mdb-2411"
   },
   {
+    "id": "sched-us-lubbock-citibus",
+    "name": "Citibus",
+    "operator": "Citibus",
+    "country": "us",
+    "city": "Lubbock",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://citibus.com/citibus-pass/",
+    "lat": 33.5732,
+    "lon": -101.8746,
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3737/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3737"
+  },
+  {
     "id": "sched-us-lubbock-county-citibus",
     "name": "Citibus",
     "operator": "Citibus",
@@ -40333,8 +40847,8 @@
       "bus"
     ],
     "homepage": "https://tarta.com",
-    "lat": 41.6604,
-    "lon": -83.5768,
+    "lat": 41.6596,
+    "lon": -83.5748,
     "static": [
       "https://files.mobilitydatabase.org/tld-1716_1/latest.zip"
     ],
@@ -40516,7 +41030,7 @@
     ],
     "homepage": "http://www.goldengate.org",
     "lat": 37.9037,
-    "lon": -122.5137,
+    "lon": -122.5134,
     "static": [
       "https://files.mobilitydatabase.org/mdb-67/latest.zip"
     ],
@@ -40866,7 +41380,7 @@
   },
   {
     "id": "sched-us-mesa-county-grand-valley-transit",
-    "name": "Grand Valley Transit Flex",
+    "name": "Grand Valley Transit",
     "operator": "Grand Valley Transit",
     "country": "us",
     "city": "Mesa County",
@@ -40874,13 +41388,13 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://gvt.mesacounty.us/para-transit-ada/",
+    "homepage": "http://gvt.mesacounty.us",
     "lat": 39.029,
     "lon": -108.6499,
     "static": [
-      "https://files.mobilitydatabase.org/mdb-2288/latest.zip"
+      "https://files.mobilitydatabase.org/mdb-161/latest.zip"
     ],
-    "origin": "mobilitydatabase:mdb-2288"
+    "origin": "mobilitydatabase:mdb-161"
   },
   {
     "id": "sched-us-miami-dade-county-city-of-miami-beach",
@@ -40890,8 +41404,8 @@
     "city": "Miami-Dade County",
     "region": "north-america",
     "modes": [
-      "bus",
-      "ferry"
+      "ferry",
+      "bus"
     ],
     "homepage": "https://www.miamibeachfl.gov/city-hall/transportation/trolley/",
     "lat": 25.8157,
@@ -41020,8 +41534,8 @@
       "bus"
     ],
     "homepage": "https://www.metrotransit.org/micro",
-    "lat": 44.9992,
-    "lon": -93.2924,
+    "lat": 44.9983,
+    "lon": -93.2942,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3529/latest.zip"
     ],
@@ -41188,6 +41702,24 @@
       "https://files.mobilitydatabase.org/tld-6883/latest.zip"
     ],
     "origin": "mobilitydatabase:tld-6883"
+  },
+  {
+    "id": "sched-us-montgomery-county-blacksburg-transit",
+    "name": "Blacksburg Transit",
+    "operator": "Blacksburg Transit",
+    "country": "us",
+    "city": "Montgomery County",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://ridebt.org/",
+    "lat": 37.2224,
+    "lon": -80.4166,
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-1189/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-1189"
   },
   {
     "id": "sched-us-montgomery-county-greater-dayton-regional-transit-authority-greater-dayton-rta",
@@ -42057,8 +42589,8 @@
       "bus"
     ],
     "homepage": "https://www.ometro.com/customer-service/",
-    "lat": 41.2685,
-    "lon": -95.9827,
+    "lat": 41.2695,
+    "lon": -95.9824,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2261/latest.zip"
     ],
@@ -42147,8 +42679,8 @@
       "bus"
     ],
     "homepage": "http://www.lagunabeachcity.net/cityhall/transit_and_trolleys/",
-    "lat": 33.5316,
-    "lon": -117.7714,
+    "lat": 33.53,
+    "lon": -117.7729,
     "static": [
       "https://files.mobilitydatabase.org/mdb-16/latest.zip"
     ],
@@ -42616,8 +43148,8 @@
       "bus"
     ],
     "homepage": "http://www.ridebat.com/",
-    "lat": 42.0937,
-    "lon": -71.0335,
+    "lat": 42.094,
+    "lon": -71.0337,
     "static": [
       "https://files.mobilitydatabase.org/ntd-10004/latest.zip"
     ],
@@ -42688,8 +43220,8 @@
       "bus"
     ],
     "homepage": "https://www.partaonline.org/",
-    "lat": 41.1603,
-    "lon": -81.3486,
+    "lat": 41.1602,
+    "lon": -81.3485,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2256/latest.zip"
     ],
@@ -43055,7 +43587,7 @@
     ],
     "homepage": "https://catchthecometsc.gov/",
     "lat": 34.0204,
-    "lon": -81.0191,
+    "lon": -81.0195,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2209/latest.zip"
     ],
@@ -43335,6 +43867,24 @@
     "origin": "mobilitydatabase:mdb-3701"
   },
   {
+    "id": "sched-us-roswell-roswell-transit-2",
+    "name": "Roswell Transit",
+    "operator": "Roswell Transit",
+    "country": "us",
+    "city": "Roswell",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://mobilitydatabase.org/feeds/gtfs/ntd-60167",
+    "lat": 33.3658,
+    "lon": -104.5229,
+    "static": [
+      "https://files.mobilitydatabase.org/ntd-60167/latest.zip"
+    ],
+    "origin": "mobilitydatabase:ntd-60167"
+  },
+  {
     "id": "sched-us-routt-county-routt-county-council-on-aging-rccoca-transportation",
     "name": "Routt County Council on Aging (RCCOCA) Transportation Flex",
     "operator": "Routt County Council on Aging (RCCOCA) Transportation",
@@ -43437,8 +43987,8 @@
       "tram"
     ],
     "homepage": "http://www.sacrt.com",
-    "lat": 38.5771,
-    "lon": -121.4274,
+    "lat": 38.5778,
+    "lon": -121.4278,
     "license": "https://www.sacrt.com/transit-data-portal/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-3621/latest.zip"
@@ -43492,8 +44042,8 @@
       "bus"
     ],
     "homepage": "http://sbtranspo.com",
-    "lat": 41.6761,
-    "lon": -86.2346,
+    "lat": 41.6763,
+    "lon": -86.235,
     "static": [
       "https://files.mobilitydatabase.org/tld-7019/latest.zip"
     ],
@@ -43549,8 +44099,8 @@
       "rail"
     ],
     "homepage": "http://www.rideuta.com",
-    "lat": 40.7006,
-    "lon": -111.9111,
+    "lat": 40.6998,
+    "lon": -111.9127,
     "license": "http://developer.rideuta.com/TermsOfUse.aspx",
     "static": [
       "https://files.mobilitydatabase.org/mdb-170/latest.zip"
@@ -43623,7 +44173,7 @@
     ],
     "homepage": "https://omnitrans.org",
     "lat": 34.0963,
-    "lon": -117.3873,
+    "lon": -117.3907,
     "static": [
       "https://files.mobilitydatabase.org/mdb-97/latest.zip"
     ],
@@ -43955,7 +44505,7 @@
     ],
     "homepage": "https://transportation.stanford.edu/marguerite",
     "lat": 37.4288,
-    "lon": -122.1643,
+    "lon": -122.1646,
     "static": [
       "https://files.mobilitydatabase.org/mdb-59/latest.zip"
     ],
@@ -44852,6 +45402,24 @@
     "origin": "mobilitydatabase:mdb-2236"
   },
   {
+    "id": "sched-us-tallahassee-starmetro",
+    "name": "StarMetro",
+    "operator": "StarMetro",
+    "country": "us",
+    "city": "Tallahassee",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.talgov.com/starmetro",
+    "lat": 30.4446,
+    "lon": -84.2834,
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-3736/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-3736"
+  },
+  {
     "id": "sched-us-tampa-usf-bull-runner",
     "name": "USF Bull Runner",
     "operator": "USF Bull Runner",
@@ -44899,8 +45467,8 @@
       "tram"
     ],
     "homepage": "https://ridetrinitymetro.org",
-    "lat": 32.7314,
-    "lon": -97.3316,
+    "lat": 32.7306,
+    "lon": -97.3296,
     "license": "https://ridetrinitymetro.org/gtfs-data/",
     "static": [
       "https://files.mobilitydatabase.org/mdb-885/latest.zip"
@@ -45137,7 +45705,7 @@
       "bus"
     ],
     "homepage": "https://www.topekametro.org/",
-    "lat": 39.0439,
+    "lat": 39.0438,
     "lon": -95.693,
     "static": [
       "https://files.mobilitydatabase.org/tld-1660_1/latest.zip"
@@ -45245,8 +45813,8 @@
       "bus"
     ],
     "homepage": "https://www.tuscaloosatransit.com",
-    "lat": 33.1937,
-    "lon": -87.5476,
+    "lat": 33.1936,
+    "lon": -87.5478,
     "static": [
       "https://files.mobilitydatabase.org/tld-7046/latest.zip"
     ],
@@ -45425,7 +45993,7 @@
       "bus"
     ],
     "homepage": "http://www.gctd.org/",
-    "lat": 34.2615,
+    "lat": 34.2608,
     "lon": -119.1614,
     "static": [
       "https://files.mobilitydatabase.org/ntd-90163/latest.zip"
@@ -45605,8 +46173,8 @@
       "bus"
     ],
     "homepage": "https://www.ozark.org",
-    "lat": 36.1905,
-    "lon": -94.165,
+    "lat": 36.1914,
+    "lon": -94.1647,
     "static": [
       "https://files.mobilitydatabase.org/tld-4470/latest.zip"
     ],
@@ -45677,7 +46245,7 @@
       "bus"
     ],
     "homepage": "https://virginiabreeze.tds.ai",
-    "lat": 37.4066,
+    "lat": 37.4075,
     "lon": -78.5164,
     "license": "https://drpt.virginia.gov/data/gtfs-feed-clearinghouse/",
     "static": [
@@ -45824,8 +46392,8 @@
       "bus"
     ],
     "homepage": "http://passiotech.com/",
-    "lat": 43.9768,
-    "lon": -75.9142,
+    "lat": 43.9766,
+    "lon": -75.914,
     "static": [
       "https://files.mobilitydatabase.org/mdb-2881/latest.zip"
     ],
@@ -46174,6 +46742,24 @@
     "origin": "mobilitydatabase:mdb-827"
   },
   {
+    "id": "sched-us-woodland-park-tsc-transit",
+    "name": "TSC Transit Flex v2 included",
+    "operator": "TSC Transit",
+    "country": "us",
+    "city": "Woodland Park",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://tellerseniorcoalition.org/transportation",
+    "lat": 38.9867,
+    "lon": -105.0504,
+    "static": [
+      "https://files.mobilitydatabase.org/mdb-2052/latest.zip"
+    ],
+    "origin": "mobilitydatabase:mdb-2052"
+  },
+  {
     "id": "sched-us-worcester-county-montachusett-regional-transit-authority-mart",
     "name": "Montachusett Regional Transit Authority (MART)",
     "operator": "Montachusett Regional Transit Authority (MART)",
@@ -46347,7 +46933,7 @@
     ],
     "homepage": "https://showmebus.com/en",
     "lat": 43.7289,
-    "lon": 14.437,
+    "lon": 14.3282,
     "static": [
       "https://files.mobilitydatabase.org/mdb-3483/latest.zip"
     ],

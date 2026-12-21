@@ -60,7 +60,7 @@
     "vehicles": [
       "https://data.gtfs.be/rt/belgium/vehiclepositions.pb"
     ],
-    "vehicleCount": 3142
+    "vehicleCount": 2201
   },
   {
     "id": "gtfs-be-saint-gilles-sint-gillis-eurostar-international-ltd",
@@ -114,8 +114,8 @@
       "tram"
     ],
     "homepage": "https://www.sofiatraffic.bg",
-    "lat": 42.693,
-    "lon": 23.3259,
+    "lat": 42.6934,
+    "lon": 23.3248,
     "license": "https://www.sofiatraffic.bg/bg/info-center/gtfs-danni",
     "alerts": [
       "https://gtfs.sofiatraffic.bg/api/v1/alerts"
@@ -145,7 +145,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=34"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-abbotsford-bc-transit-fraser-valley",
@@ -159,7 +159,7 @@
     ],
     "homepage": "https://www.bctransit.com/central-fraser-valley",
     "lat": 49.0672,
-    "lon": -122.278,
+    "lon": -122.2787,
     "license": "https://www.bctransit.com/open-data/terms-of-use",
     "alerts": [
       "https://bct.tmix.se/gtfs-realtime/alerts.pb?operatorIds=13"
@@ -189,7 +189,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=11"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-a-bc-transit-creston-valley",
@@ -211,7 +211,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=16"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-a-hudson-bay-mountain-bc-transit-smithers",
@@ -255,7 +255,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=29"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-a-red-bluff-quesnel-south-bc-transit-quesnel",
@@ -277,7 +277,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=32"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-a-upper-flathead-elk-valley-bc-transit-columbia-valley-cranbrook-elk-valley-kimberley",
@@ -299,7 +299,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=21"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-a-wells-gray-country-bc-transit-clearwater",
@@ -321,7 +321,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=35"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-b-halfmoon-bay-bc-transit-sunshine-coast-transit-system",
@@ -343,7 +343,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=18"
     ],
-    "vehicleCount": 8
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-b-quatsino-sound-cape-scott-bc-transit-mount-waddington",
@@ -365,7 +365,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=17"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-b-suskwa-kitwanga-kispiox-bc-transit-hazelton-kitimat-terrace",
@@ -387,7 +387,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=26"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-c-long-beach-bc-transit-west-coast",
@@ -409,7 +409,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=51"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-c-pemberton-valley-mount-currie-d-arcy-bc-transit-pemberton-valley",
@@ -431,7 +431,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=50"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-area-m-beautiful-nicola-valley-north-bc-transit-merritt",
@@ -453,7 +453,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=37"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-ashcroft-bc-transit-ashcroft-cache-creek-clinton",
@@ -487,16 +487,16 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://www.myridebarrie.ca",
+    "homepage": "https://www.myridebarrie.ca",
     "lat": 44.371,
     "lon": -79.6737,
     "alerts": [
-      "http://www.myridebarrie.ca/gtfs/GTFS_ServiceAlerts.pb"
+      "https://www.myridebarrie.ca/gtfs/GTFS_ServiceAlerts.pb"
     ],
     "vehicles": [
       "http://www.myridebarrie.ca/gtfs/GTFS_VehiclePositions.pb"
     ],
-    "vehicleCount": 30
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-british-columbia-bc-transit-squamish",
@@ -540,7 +540,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=33"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-burlington-burlington-transit",
@@ -552,16 +552,16 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://opendata.burlington.ca",
+    "homepage": "https://opendata.burlington.ca",
     "lat": 43.3342,
     "lon": -79.8089,
     "alerts": [
-      "http://opendata.burlington.ca/gtfs-rt/GTFS_ServiceAlerts.pb"
+      "https://opendata.burlington.ca/gtfs-rt/GTFS_ServiceAlerts.pb"
     ],
     "vehicles": [
       "http://opendata.burlington.ca/gtfs-rt/GTFS_VehiclePositions.pb"
     ],
-    "vehicleCount": 42
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-campbell-river-bc-transit",
@@ -660,7 +660,7 @@
       "bus"
     ],
     "homepage": "https://www.rmwb.ca",
-    "lat": 56.7343,
+    "lat": 56.7344,
     "lon": -111.4359,
     "alerts": [],
     "vehicles": [
@@ -688,7 +688,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=28"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-guelph-guelph-transit",
@@ -710,7 +710,7 @@
     "vehicles": [
       "https://glphprdtmgtfs.glphtrpcloud.com/tmgtfsrealtimewebservice/vehicle/vehiclepositions.pb"
     ],
-    "vehicleCount": 45
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-ivry-sur-le-lac-l-inter-des-laurentides",
@@ -764,8 +764,8 @@
       "bus"
     ],
     "homepage": "https://www.bctransit.com/kelowna",
-    "lat": 49.8801,
-    "lon": -119.4764,
+    "lat": 49.8798,
+    "lon": -119.4745,
     "license": "https://www.bctransit.com/open-data/terms-of-use",
     "alerts": [
       "https://bct.tmix.se/gtfs-realtime/alerts.pb?operatorIds=47"
@@ -786,15 +786,15 @@
       "bus"
     ],
     "homepage": "https://www.cityofkingston.ca/transit",
-    "lat": 44.2451,
-    "lon": -76.5296,
+    "lat": 44.245,
+    "lon": -76.5298,
     "alerts": [
       "https://api.cityofkingston.ca/gtfs-realtime/alerts.pb"
     ],
     "vehicles": [
       "https://api.cityofkingston.ca/gtfs-realtime/vehicleupdates.pb"
     ],
-    "vehicleCount": 67
+    "vehicleCount": 15
   },
   {
     "id": "gtfs-ca-london-london-transit-commission",
@@ -815,7 +815,7 @@
     "vehicles": [
       "http://gtfs.ltconline.ca/Vehicle/VehiclePositions.pb"
     ],
-    "vehicleCount": 144
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-longueuil-societe-de-transport-collectif-de-pierre-de-saurel",
@@ -873,7 +873,7 @@
     "vehicles": [
       "https://www.miapp.ca/GTFS_RT/Vehicle/VehiclePositions.pb"
     ],
-    "vehicleCount": 1834
+    "vehicleCount": 1898
   },
   {
     "id": "gtfs-ca-mont-tremblant-bus-mont-tremblant",
@@ -965,14 +965,14 @@
       "bus"
     ],
     "homepage": "https://www.durhamregiontransit.com",
-    "lat": 43.8924,
-    "lon": -78.9375,
+    "lat": 43.8938,
+    "lon": -78.9397,
     "license": "https://opendata.durham.ca/search?q=service%20alert",
     "alerts": [],
     "vehicles": [
       "https://drtonline.durhamregiontransit.com/gtfsrealtime/VehiclePositions"
     ],
-    "vehicleCount": 114
+    "vehicleCount": 11
   },
   {
     "id": "gtfs-ca-penticton-bc-transit-south-okanagan",
@@ -1016,7 +1016,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=23"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-prince-george-bc-transit",
@@ -1060,7 +1060,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=36"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-saint-jean-sur-richelieu-transit",
@@ -1120,7 +1120,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=39"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-ca-sherbrooke-societe-de-transport-de-sherbrooke-service-opere-par-taxis-de-sherbrooke",
@@ -1161,6 +1161,25 @@
       "http://api.nextlift.ca/gtfs-realtime/vehicleupdates.pb"
     ],
     "vehicleCount": 80
+  },
+  {
+    "id": "gtfs-ca-vaughan-york-region-transit",
+    "name": "York Region Transit",
+    "operator": "York Region Transit",
+    "country": "ca",
+    "city": "Vaughan",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://rtu.york.ca",
+    "lat": 44.0252,
+    "lon": -79.4361,
+    "alerts": [],
+    "vehicles": [
+      "https://rtu.york.ca/gtfsrealtime/VehiclePositions"
+    ],
+    "vehicleCount": 19
   },
   {
     "id": "gtfs-ca-vernon-bc-transit",
@@ -1243,7 +1262,7 @@
     "vehicles": [
       "https://bct.tmix.se/gtfs-realtime/vehicleupdates.pb?operatorIds=44"
     ],
-    "vehicleCount": 63
+    "vehicleCount": 68
   },
   {
     "id": "gtfs-cz-prague-prazska-integrovana-doprava-pid",
@@ -1260,15 +1279,35 @@
       "ferry"
     ],
     "homepage": "https://pid.cz",
-    "lat": 50.0564,
-    "lon": 14.4972,
+    "lat": 50.0525,
+    "lon": 14.4953,
     "alerts": [
       "https://api.golemio.cz/v2/vehiclepositions/gtfsrt/alerts.pb"
     ],
     "vehicles": [
       "https://api.golemio.cz/v2/vehiclepositions/gtfsrt/vehicle_positions.pb"
     ],
-    "vehicleCount": 2356
+    "vehicleCount": 1810
+  },
+  {
+    "id": "gtfs-de-munich-mvg-busone",
+    "name": "MVG - BusOne",
+    "operator": "MVG - BusOne",
+    "country": "de",
+    "city": "Munich",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 48.1537,
+    "lon": 11.5267,
+    "license": "https://proxy.busone.app/mvg/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/mvg/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 516
   },
   {
     "id": "gtfs-ee-tallinn-elron",
@@ -1281,13 +1320,13 @@
       "rail"
     ],
     "homepage": "https://elron.ee",
-    "lat": 58.6961,
-    "lon": 25.6852,
+    "lat": 58.6464,
+    "lon": 25.6031,
     "alerts": [],
     "vehicles": [
       "https://jbb.ghsq.de/gtfs/elron/VehiclePositions"
     ],
-    "vehicleCount": 133
+    "vehicleCount": 151
   },
   {
     "id": "gtfs-es-arroyo-de-la-encomienda-la-regional-vallisoletana-s-a",
@@ -1350,7 +1389,7 @@
     "vehicles": [
       "https://ctb-gtfs-rt.s3.eu-south-2.amazonaws.com/metro-bilbao-vehicle-positions.pb"
     ],
-    "vehicleCount": 13
+    "vehicleCount": 20
   },
   {
     "id": "gtfs-es-cordova-aucorsa-autobuses-de-cordoba-s-a",
@@ -1371,7 +1410,7 @@
     "vehicles": [
       "https://api.aucorsa.es/GTFSRTapi/api/vehicleposition"
     ],
-    "vehicleCount": 70
+    "vehicleCount": 83
   },
   {
     "id": "gtfs-es-fuenlabrada-emt-fuenlabrada",
@@ -1392,7 +1431,7 @@
     "vehicles": [
       "https://api.control.optibus.co/opendata/v1/gtfs-rt/vehicle-positions?uid=c-5cfcd2d1"
     ],
-    "vehicleCount": 165
+    "vehicleCount": 190
   },
   {
     "id": "gtfs-es-irun-syndicat-des-mobilites-pays-basque-adour",
@@ -1447,11 +1486,13 @@
     "homepage": "https://www.emtmalaga.es",
     "lat": 36.723,
     "lon": -4.4417,
-    "alerts": [],
+    "alerts": [
+      "https://gtfs.emtmalaga.es/GTFSRTapi/api/alert"
+    ],
     "vehicles": [
       "https://gtfs.emtmalaga.es/GTFSRTapi/api/vehicleposition"
     ],
-    "vehicleCount": 156
+    "vehicleCount": 159
   },
   {
     "id": "gtfs-es-portbou-region-provence-alpes-cote-d-azur",
@@ -1594,7 +1635,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/7dab24f0-3114-49b9-827d-376d10a4b193"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 7
   },
   {
     "id": "gtfs-fr-agen-tempo-bus",
@@ -1614,7 +1655,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/37b144db-2013-49ff-9a24-b8396f19655d"
     ],
-    "vehicleCount": 33
+    "vehicleCount": 21
   },
   {
     "id": "gtfs-fr-agnin-region-auvergne-rhone-alpes",
@@ -1833,7 +1874,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/alterneo-civis-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 56
+    "vehicleCount": 44
   },
   {
     "id": "gtfs-fr-ambiegna-regie-de-transport-communaute-de-communes-spelunca-liamone",
@@ -1873,7 +1914,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/52f94449-5af7-4553-bcc6-44fc417ebdd2"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 1
   },
   {
     "id": "gtfs-fr-amiens-ametis",
@@ -1893,7 +1934,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/ametis-amiens-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 616
+    "vehicleCount": 67
   },
   {
     "id": "gtfs-fr-andelarre-reseau-moova-communaute-d-agglomeration-de-vesoul",
@@ -1913,7 +1954,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/moova-vesoul-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 8
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-fr-angers-irigo",
@@ -1927,7 +1968,7 @@
       "tram"
     ],
     "homepage": "https://www.irigo.fr",
-    "lat": 47.474,
+    "lat": 47.4737,
     "lon": -0.5413,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "alerts": [
@@ -1936,7 +1977,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/83582223-990a-452d-ba3d-49f2977d0292"
     ],
-    "vehicleCount": 1585
+    "vehicleCount": 1705
   },
   {
     "id": "gtfs-fr-angicourt-oise-mobilite-syndicat-mixte-des-transports-collectifs-de-l-oise",
@@ -1956,7 +1997,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/87ccbc7d-8793-4c56-8352-822bc40c9dcb"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-fr-annecy-j-ybus",
@@ -2196,7 +2237,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/af576ebf-d3a4-4a0f-b692-8ee580cb1877"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 4
   },
   {
     "id": "gtfs-fr-aubigny-les-clouzeaux-la-roche-sur-yon-agglomeration",
@@ -2236,7 +2277,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/6974ab10-1b0f-4c59-aec0-9924bccb8dbc"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-fr-aulnat-keolis-riom",
@@ -2256,7 +2297,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/riom-rlv-mobilites-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 8
+    "vehicleCount": 4
   },
   {
     "id": "gtfs-fr-auray-auray-quiberon-terre-atlantique",
@@ -2276,7 +2317,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/db7ab07b-daf3-4423-9884-d8d5c659dd13"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 3
   },
   {
     "id": "gtfs-fr-auzebosc-syndicat-mixte-atoumod",
@@ -2298,7 +2339,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/vikibus-yvetot-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 3
   },
   {
     "id": "gtfs-fr-avignon-orizo",
@@ -2311,7 +2352,7 @@
       "bus"
     ],
     "homepage": "https://www.orizo.fr",
-    "lat": 43.9526,
+    "lat": 43.9525,
     "lon": 4.8278,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
@@ -2461,7 +2502,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/8e45727d-487f-4a14-823b-d906d6ebaa43"
     ],
-    "vehicleCount": 18
+    "vehicleCount": 21
   },
   {
     "id": "gtfs-fr-beauvais-oise-mobilite",
@@ -2479,13 +2520,13 @@
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
-      "https://www.data.gouv.fr/api/1/datasets/r/973e9d73-3ab8-4e47-9516-cb06b25737d8",
       "https://www.data.gouv.fr/api/1/datasets/r/5b42006f-d97b-4f58-9edd-82fd9022efff",
-      "https://www.data.gouv.fr/api/1/datasets/r/052ae731-ee66-45c0-97f4-bdd29f93cead",
+      "https://www.data.gouv.fr/api/1/datasets/r/973e9d73-3ab8-4e47-9516-cb06b25737d8",
       "https://www.data.gouv.fr/api/1/datasets/r/8c90057e-c516-494b-9e08-67c6841876fe",
+      "https://www.data.gouv.fr/api/1/datasets/r/052ae731-ee66-45c0-97f4-bdd29f93cead",
       "https://www.data.gouv.fr/api/1/datasets/r/e6917aac-3de0-456f-8296-385ab4954c9b"
     ],
-    "vehicleCount": 492
+    "vehicleCount": 549
   },
   {
     "id": "gtfs-fr-begrolles-en-mauges-transports-publics-du-choletais",
@@ -2587,7 +2628,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/ed8b8b27-96bd-4e46-b6c7-56b27fd0eb14"
     ],
-    "vehicleCount": 220
+    "vehicleCount": 244
   },
   {
     "id": "gtfs-fr-bistroff-transavold",
@@ -2606,7 +2647,7 @@
     "vehicles": [
       "https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=transavold-stavold"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 4
   },
   {
     "id": "gtfs-fr-boisseron-communaute-d-agglomeration-lunel-agglo",
@@ -2626,7 +2667,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/5511d6c1-1454-4045-a2f5-1223f22d7530"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-fr-bonson-loire-forez-agglomeration",
@@ -2661,7 +2702,7 @@
       "ferry"
     ],
     "homepage": "https://www.infotbm.com",
-    "lat": 44.8513,
+    "lat": 44.8504,
     "lon": -0.5989,
     "license": "https://transport.data.gouv.fr/datasets/offres-de-services-bus-tram-et-scolaire-au-format-gtfs-gtfs-rt-siri-lite-1",
     "alerts": [
@@ -2672,7 +2713,7 @@
       "https://bdx.mecatran.com/utw/ws/gtfsfeed/vehicles/bordeaux?apiKey=opendata-bordeaux-metropole-flux-gtfs-rt",
       "https://www.data.gouv.fr/api/1/datasets/r/df0af5aa-7f1d-43b3-aa90-39469f8cc65e"
     ],
-    "vehicleCount": 4566
+    "vehicleCount": 4958
   },
   {
     "id": "gtfs-fr-bordeaux-zenbus",
@@ -2712,7 +2753,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/rubis-bourg-en-bresse-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 220
+    "vehicleCount": 240
   },
   {
     "id": "gtfs-fr-bourgoin-jallieu-ruban",
@@ -2726,13 +2767,13 @@
     ],
     "homepage": "https://www.data.gouv.fr",
     "lat": 45.603,
-    "lon": 5.252,
+    "lon": 5.2517,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "alerts": [],
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/120182b0-e338-4917-b2bb-ee37b60de1ba"
     ],
-    "vehicleCount": 116
+    "vehicleCount": 138
   },
   {
     "id": "gtfs-fr-branderion-lorient-agglomeration",
@@ -2816,7 +2857,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/64511de6-ed7b-4494-b049-49bf83772f1f"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 3
   },
   {
     "id": "gtfs-fr-bry-sur-marne-marne-bois-bateau-bus",
@@ -2855,7 +2896,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/palmbus-cannes-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 564
+    "vehicleCount": 79
   },
   {
     "id": "gtfs-fr-cannes-region-provence-alpes-cote-d-azur",
@@ -2895,7 +2936,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/rtca-carcassonne-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 134
+    "vehicleCount": 147
   },
   {
     "id": "gtfs-fr-cauffry-oise-mobilite-syndicat-mixte-des-transports-collectifs-de-l-oise",
@@ -2935,7 +2976,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/cc043d19-1258-433c-9d55-5c62fef2d038"
     ],
-    "vehicleCount": 6
+    "vehicleCount": 7
   },
   {
     "id": "gtfs-fr-cayenne-cacl",
@@ -2955,7 +2996,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/16f3e3ea-8527-4a6a-a37e-2b7eb312da51"
     ],
-    "vehicleCount": 425
+    "vehicleCount": 457
   },
   {
     "id": "gtfs-fr-chambaron-sur-morge-rlv-mobilites",
@@ -2974,7 +3015,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/riom-rlv-mobilites-gtfs-rt-vehicle-position"
     ],
-    "vehicleCount": 8
+    "vehicleCount": 4
   },
   {
     "id": "gtfs-fr-chamonix-transdev",
@@ -2987,8 +3028,8 @@
       "bus"
     ],
     "homepage": "https://www.chamonix.com",
-    "lat": 45.9197,
-    "lon": 6.8592,
+    "lat": 45.9208,
+    "lon": 6.8628,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
@@ -3034,7 +3075,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/34d40ea1-4514-4280-9d9b-ad94e9991a3d"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 1
   },
   {
     "id": "gtfs-fr-chartres-filibus",
@@ -3054,7 +3095,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/7e4b9d82-0863-4eaa-8051-a1dcf5e086f5"
     ],
-    "vehicleCount": 334
+    "vehicleCount": 374
   },
   {
     "id": "gtfs-fr-chateauvieux-communaute-d-agglomeration-gap-tallard-durance",
@@ -3094,7 +3135,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/tgl-longwy-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 9
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-fr-cherbourg-agglo-le-cotentin",
@@ -3134,7 +3175,7 @@
     "vehicles": [
       "https://pysae.com/api/v2/groups/transdev-cotentin/gtfs-rt"
     ],
-    "vehicleCount": 355
+    "vehicleCount": 401
   },
   {
     "id": "gtfs-fr-chinon-chinon-vienne-et-loire",
@@ -3154,7 +3195,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/8d37ead3-7887-438b-9b0b-e2675d0e3f2c"
     ],
-    "vehicleCount": 47
+    "vehicleCount": 54
   },
   {
     "id": "gtfs-fr-communaute-d-agglomeration-le-cotentin",
@@ -3292,7 +3333,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/sngo-vernon-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 6
+    "vehicleCount": 1
   },
   {
     "id": "gtfs-fr-dunkerque-dk-bus",
@@ -3332,7 +3373,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/b2bccdd8-ac63-4092-bed5-9431fb38bb5b"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-fr-fecamp-syndicat-mixte-atoumod",
@@ -3413,7 +3454,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/6cfa1c1c-43ef-4b55-9cae-b106180eefdb"
     ],
-    "vehicleCount": 29
+    "vehicleCount": 6
   },
   {
     "id": "gtfs-fr-fougeres-surf",
@@ -3433,7 +3474,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/surf-fougeres-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 42
+    "vehicleCount": 43
   },
   {
     "id": "gtfs-fr-freissinieres-communaute-de-communes-du-pays-des-ecrins",
@@ -3473,7 +3514,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/24e2ecf9-82a3-4bfc-bf86-db6ec81c480f"
     ],
-    "vehicleCount": 159
+    "vehicleCount": 186
   },
   {
     "id": "gtfs-fr-gonfaron-transdev-var",
@@ -3513,7 +3554,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/axeo-guingamp-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-fr-haguenau-zenbus",
@@ -3533,7 +3574,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/ae8b5fd2-283a-462c-aa34-27e02f6fc4a5"
     ],
-    "vehicleCount": 20
+    "vehicleCount": 12
   },
   {
     "id": "gtfs-fr-honfleur-syndicat-mixte-atoumod",
@@ -3586,8 +3627,8 @@
       "bus"
     ],
     "homepage": "https://lila.paysdelaloire.fr",
-    "lat": 47.3555,
-    "lon": -2.3718,
+    "lat": 47.3544,
+    "lon": -2.3692,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "alerts": [],
     "vehicles": [
@@ -3661,7 +3702,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/setram-lemans-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 97
+    "vehicleCount": 74
   },
   {
     "id": "gtfs-fr-le-sourn-transdev-bretagne",
@@ -3681,7 +3722,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/365ca136-0b94-4c28-9931-a812e792e108"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-fr-lens-tadao",
@@ -3701,7 +3742,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/c4563dcc-f547-489a-b63a-efb4dbb37262"
     ],
-    "vehicleCount": 279
+    "vehicleCount": 450
   },
   {
     "id": "gtfs-fr-martinique-transport",
@@ -3762,7 +3803,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/9b9013ec-4cbb-4f18-b44a-1e94088320a8"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-fr-menton-zest",
@@ -3782,7 +3823,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/zest-menton-riviera-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 113
+    "vehicleCount": 133
   },
   {
     "id": "gtfs-fr-metz-le-met",
@@ -3795,8 +3836,8 @@
       "bus"
     ],
     "homepage": "https://lemet.fr",
-    "lat": 49.1108,
-    "lon": 6.1691,
+    "lat": 49.1109,
+    "lon": 6.1693,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
@@ -3822,7 +3863,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/montelibus-montelimar-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 68
+    "vehicleCount": 74
   },
   {
     "id": "gtfs-fr-montlucon-maelis",
@@ -3842,7 +3883,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/maelis-montlucon-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 102
+    "vehicleCount": 108
   },
   {
     "id": "gtfs-fr-montpellier-tam",
@@ -3856,8 +3897,8 @@
       "tram"
     ],
     "homepage": "https://www.tam-voyages.com",
-    "lat": 43.6184,
-    "lon": 3.8692,
+    "lat": 43.6188,
+    "lon": 3.8685,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "alerts": [
       "https://www.data.gouv.fr/api/1/datasets/r/0a5b437c-3692-4c08-9269-abc62bc6f99e"
@@ -3905,7 +3946,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/7c1a4aee-6445-4a2e-90aa-250ade5b9e80"
     ],
-    "vehicleCount": 79
+    "vehicleCount": 87
   },
   {
     "id": "gtfs-fr-nantes-aleop-pays-de-la-loire",
@@ -3928,7 +3969,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/aleop-pdl-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 847
+    "vehicleCount": 881
   },
   {
     "id": "gtfs-fr-nantes-nantes-metropole",
@@ -3970,7 +4011,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/1fc16ad0-4aef-402d-9faa-da04ddd61fd2"
     ],
-    "vehicleCount": 235
+    "vehicleCount": 257
   },
   {
     "id": "gtfs-fr-nice-lignes-d-azur",
@@ -3984,8 +4025,8 @@
       "tram"
     ],
     "homepage": "https://www.lignesdazur.com",
-    "lat": 43.7242,
-    "lon": 7.2271,
+    "lat": 43.7238,
+    "lon": 7.2284,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
@@ -4004,8 +4045,8 @@
       "bus"
     ],
     "homepage": "https://www.tangobus.fr",
-    "lat": 43.8357,
-    "lon": 4.3568,
+    "lat": 43.8358,
+    "lon": 4.3574,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
@@ -4053,7 +4094,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/189e343b-e3e4-4098-9652-49ef01612924"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-fr-orleans-jvmalin",
@@ -4066,7 +4107,7 @@
       "bus"
     ],
     "homepage": "https://www.jvmalin.fr",
-    "lat": 47.7096,
+    "lat": 47.715,
     "lon": 1.3731,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "alerts": [
@@ -4150,8 +4191,8 @@
       "bus"
     ],
     "homepage": "https://www.qub.fr",
-    "lat": 48.0058,
-    "lon": -4.0943,
+    "lat": 48.0072,
+    "lon": -4.0918,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "alerts": [
       "https://www.data.gouv.fr/api/1/datasets/r/c7d65730-5726-4003-af58-9080017287dc"
@@ -4201,7 +4242,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/star-rennes-integration-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 288
+    "vehicleCount": 159
   },
   {
     "id": "gtfs-fr-reseau-carsud",
@@ -4234,8 +4275,8 @@
       "tram"
     ],
     "homepage": "https://www.reseau-astuce.fr",
-    "lat": 49.4414,
-    "lon": 1.0743,
+    "lat": 49.4252,
+    "lon": 1.0616,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [
       "https://www.data.gouv.fr/api/1/datasets/r/4e1dd875-8a01-4636-9f32-7f7f60a79d1f"
@@ -4257,8 +4298,8 @@
       "bus"
     ],
     "homepage": "https://www.atoumod.fr",
-    "lat": 49.3144,
-    "lon": 0.4961,
+    "lat": 49.3079,
+    "lon": 0.4568,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [
       "https://proxy.transport.data.gouv.fr/resource/transurbain-evreux-gtfs-rt-service-alert?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
@@ -4268,7 +4309,7 @@
       "https://proxy.transport.data.gouv.fr/resource/transurbain-evreux-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U",
       "https://proxy.transport.data.gouv.fr/resource/deepmob-dieppe-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 2184
+    "vehicleCount": 2458
   },
   {
     "id": "gtfs-fr-sable-sur-sarthe-transdev-pays-de-la-loire",
@@ -4288,7 +4329,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/0fbf9dc8-d2db-405d-ade4-fdd04a6f8272"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-fr-saint-brevin-les-pins-transdev-pays-de-la-loire",
@@ -4328,7 +4369,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/c0a17be1-e89a-48a3-aca1-d8eb8e89a55e"
     ],
-    "vehicleCount": 393
+    "vehicleCount": 462
   },
   {
     "id": "gtfs-fr-saint-maixent-l-ecole-communaute-de-communes-haut-val-de-sevre",
@@ -4362,7 +4403,7 @@
     ],
     "homepage": "https://www.reseau-mat.fr",
     "lat": 48.6343,
-    "lon": -1.9724,
+    "lon": -1.9723,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
@@ -4408,7 +4449,7 @@
     "vehicles": [
       "https://proxy.transport.data.gouv.fr/resource/mouveo-saint-omer-gtfs-rt-vehicle-position?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U"
     ],
-    "vehicleCount": 128
+    "vehicleCount": 140
   },
   {
     "id": "gtfs-fr-saint-pierre-car-jaune",
@@ -4428,7 +4469,7 @@
     "vehicles": [
       "https://pysae.com/api/v2/groups/car-jaune/gtfs-rt"
     ],
-    "vehicleCount": 469
+    "vehicleCount": 538
   },
   {
     "id": "gtfs-fr-saint-sulpice-la-pointe-spl-d-un-point-a-l-autre",
@@ -4468,7 +4509,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/47aa1c93-4868-47da-ae43-e2fcbce3575f"
     ],
-    "vehicleCount": 76
+    "vehicleCount": 85
   },
   {
     "id": "gtfs-fr-sete-sam",
@@ -4481,7 +4522,7 @@
       "bus"
     ],
     "homepage": "https://www.agglopole.fr",
-    "lat": 43.4285,
+    "lat": 43.4283,
     "lon": 3.6909,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
@@ -4562,14 +4603,14 @@
       "bus"
     ],
     "homepage": "https://www.tlp-mobilites.com",
-    "lat": 43.228,
-    "lon": 0.0645,
+    "lat": 43.2283,
+    "lon": 0.0649,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/38611abb-fb76-4072-8be9-514fdbc4b13a"
     ],
-    "vehicleCount": 24
+    "vehicleCount": 17
   },
   {
     "id": "gtfs-fr-tignes-communaute-de-communes-haute-tarentaise",
@@ -4589,7 +4630,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/a93d2e49-c4c3-4f8c-8e03-ce346c2d53b2"
     ],
-    "vehicleCount": 6
+    "vehicleCount": 7
   },
   {
     "id": "gtfs-fr-toulon-reseau-mistral",
@@ -4626,8 +4667,8 @@
       "rail"
     ],
     "homepage": "https://lio.laregion.fr",
-    "lat": 43.6111,
-    "lon": 2.4803,
+    "lat": 43.6042,
+    "lon": 2.4638,
     "license": "https://opendatacommons.org/licenses/odbl/1.0/",
     "alerts": [],
     "vehicles": [
@@ -4696,7 +4737,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/28c1bf4a-90d8-4360-baf3-ceaea2a1941f"
     ],
-    "vehicleCount": 8
+    "vehicleCount": 10
   },
   {
     "id": "gtfs-fr-valence-citea",
@@ -4737,7 +4778,7 @@
     "vehicles": [
       "https://www.data.gouv.fr/api/1/datasets/r/74975bc9-525c-4ecd-b6cb-d1ca08863ba8"
     ],
-    "vehicleCount": 608
+    "vehicleCount": 679
   },
   {
     "id": "gtfs-fr-vannes-kiceo",
@@ -4773,8 +4814,8 @@
       "bus"
     ],
     "homepage": "https://www.mobivie.fr",
-    "lat": 46.5379,
-    "lon": 3.3604,
+    "lat": 46.1276,
+    "lon": 3.4245,
     "license": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
     "alerts": [],
     "vehicles": [
@@ -4845,7 +4886,86 @@
     "vehicles": [
       "https://gtfs.gpspositions.net/storage/realtime/OROSH_V_ONK/vehicle_positions.pb"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 8
+  },
+  {
+    "id": "gtfs-it-aosta-sit-vallee-busone",
+    "name": "SIT Vallée - BusOne",
+    "operator": "SIT Vallée - BusOne",
+    "country": "it",
+    "city": "Aosta",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 45.7503,
+    "lon": 7.4123,
+    "license": "https://proxy.busone.app/aosta/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/aosta/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 35
+  },
+  {
+    "id": "gtfs-it-asti-piemonte-tpl-bip-busone",
+    "name": "Piemonte TPL BIP - BusOne",
+    "operator": "Piemonte TPL BIP - BusOne",
+    "country": "it",
+    "city": "Asti",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 45.1245,
+    "lon": 7.9396,
+    "license": "https://proxy.busone.app/piemonte/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/piemonte/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 145
+  },
+  {
+    "id": "gtfs-it-autoguidovie-busone",
+    "name": "Autoguidovie - BusOne",
+    "operator": "Autoguidovie - BusOne",
+    "country": "it",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 45.2216,
+    "lon": 9.2637,
+    "license": "https://proxy.busone.app/autoguidovie/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/autoguidovie/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 129
+  },
+  {
+    "id": "gtfs-it-bologna-tper-busone",
+    "name": "TPER - BusOne",
+    "operator": "TPER - BusOne",
+    "country": "it",
+    "city": "Bologna",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 44.5765,
+    "lon": 11.5724,
+    "license": "https://proxy.busone.app/tper/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/tper/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 241
   },
   {
     "id": "gtfs-it-bolzano-sta",
@@ -4859,14 +4979,54 @@
       "rail"
     ],
     "homepage": "https://www.sta.bz.it",
-    "lat": 46.6443,
-    "lon": 11.4492,
+    "lat": 46.6403,
+    "lon": 11.427,
     "license": "https://proxy.busone.app/sta/readme",
     "alerts": [],
     "vehicles": [
       "https://proxy.busone.app/sta/gtfs-rt/vehicle-positions.pb"
     ],
     "vehicleCount": 611
+  },
+  {
+    "id": "gtfs-it-brescia-brescia-trasporti-busone",
+    "name": "Brescia Trasporti - BusOne",
+    "operator": "Brescia Trasporti - BusOne",
+    "country": "it",
+    "city": "Brescia",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 45.5589,
+    "lon": 10.3727,
+    "license": "https://proxy.busone.app/brescia/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/brescia/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 10
+  },
+  {
+    "id": "gtfs-it-catania-co-s-mo-sicilia-busone",
+    "name": "CO.S.MO. Sicilia - BusOne",
+    "operator": "CO.S.MO. Sicilia - BusOne",
+    "country": "it",
+    "city": "Catania",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 37.4334,
+    "lon": 14.4617,
+    "license": "https://proxy.busone.app/cosmo/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/cosmo/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 15
   },
   {
     "id": "gtfs-it-cerignola-stc-societa-trasporti-cerignola",
@@ -4889,6 +5049,46 @@
     "vehicleCount": 1
   },
   {
+    "id": "gtfs-it-como-asf-autolinee-busone",
+    "name": "ASF Autolinee - BusOne",
+    "operator": "ASF Autolinee - BusOne",
+    "country": "it",
+    "city": "Como",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 45.9492,
+    "lon": 9.394,
+    "license": "https://proxy.busone.app/asf/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/asf/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 76
+  },
+  {
+    "id": "gtfs-it-cremona-arriva-italia-busone",
+    "name": "Arriva Italia - BusOne",
+    "operator": "Arriva Italia - BusOne",
+    "country": "it",
+    "city": "Cremona",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 45.408,
+    "lon": 10.2042,
+    "license": "https://proxy.busone.app/arriva/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/arriva/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 73
+  },
+  {
     "id": "gtfs-it-firenze-autolinee-toscane",
     "name": "Autolinee Toscane",
     "operator": "Autolinee Toscane",
@@ -4899,14 +5099,74 @@
       "bus"
     ],
     "homepage": "https://www.at-bus.it",
-    "lat": 43.6781,
-    "lon": 11.0583,
+    "lat": 43.696,
+    "lon": 11.0321,
     "license": "https://proxy.busone.app/toscana/readme",
     "alerts": [],
     "vehicles": [
       "https://proxy.busone.app/toscana/gtfs-rt/vehicle-positions.pb"
     ],
     "vehicleCount": 2232
+  },
+  {
+    "id": "gtfs-it-foggia-ataf-foggia-busone",
+    "name": "ATAF Foggia - BusOne",
+    "operator": "ATAF Foggia - BusOne",
+    "country": "it",
+    "city": "Foggia",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 41.4973,
+    "lon": 15.5693,
+    "license": "https://proxy.busone.app/foggia/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/foggia/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 31
+  },
+  {
+    "id": "gtfs-it-macerata-contram-mobilita-busone",
+    "name": "Contram Mobilità - BusOne",
+    "operator": "Contram Mobilità - BusOne",
+    "country": "it",
+    "city": "Macerata",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 43.0941,
+    "lon": 13.0629,
+    "license": "https://proxy.busone.app/contram/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/contram/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 26
+  },
+  {
+    "id": "gtfs-it-messina-atm-messina-busone",
+    "name": "ATM Messina - BusOne",
+    "operator": "ATM Messina - BusOne",
+    "country": "it",
+    "city": "Messina",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 38.1805,
+    "lon": 15.5413,
+    "license": "https://proxy.busone.app/messina/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/messina/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 68
   },
   {
     "id": "gtfs-it-modena-seta",
@@ -4919,14 +5179,34 @@
       "bus"
     ],
     "homepage": "https://www.setaweb.it",
-    "lat": 44.549,
-    "lon": 10.8892,
+    "lat": 44.5501,
+    "lon": 10.8899,
     "license": "https://proxy.busone.app/seta-mo/readme",
     "alerts": [],
     "vehicles": [
       "https://proxy.busone.app/seta-mo/gtfs-rt/vehicle-positions.pb"
     ],
-    "vehicleCount": 211
+    "vehicleCount": 244
+  },
+  {
+    "id": "gtfs-it-naples-anm-busone",
+    "name": "ANM - BusOne",
+    "operator": "ANM - BusOne",
+    "country": "it",
+    "city": "Naples",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 40.8562,
+    "lon": 14.277,
+    "license": "https://proxy.busone.app/anm/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/anm/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 144
   },
   {
     "id": "gtfs-it-padova-busitalia-veneto",
@@ -4940,7 +5220,7 @@
       "tram"
     ],
     "homepage": "https://www.busitalia.it",
-    "lat": 45.3933,
+    "lat": 45.3938,
     "lon": 11.8689,
     "license": "https://proxy.busone.app/biv/readme",
     "alerts": [],
@@ -4961,7 +5241,7 @@
     ],
     "homepage": "https://www.tep.pr.it",
     "lat": 44.7521,
-    "lon": 10.228,
+    "lon": 10.2304,
     "license": "https://proxy.busone.app/tep/readme",
     "alerts": [],
     "vehicles": [
@@ -4980,8 +5260,8 @@
       "bus"
     ],
     "homepage": "https://www.setaweb.it",
-    "lat": 44.9997,
-    "lon": 9.6881,
+    "lat": 44.9982,
+    "lon": 9.6888,
     "license": "https://proxy.busone.app/seta-pc/readme",
     "alerts": [],
     "vehicles": [
@@ -5000,8 +5280,8 @@
       "bus"
     ],
     "homepage": "https://www.startromagna.it",
-    "lat": 44.1415,
-    "lon": 12.2591,
+    "lat": 44.1419,
+    "lon": 12.2488,
     "license": "https://proxy.busone.app/start/readme",
     "alerts": [],
     "vehicles": [
@@ -5020,14 +5300,34 @@
       "bus"
     ],
     "homepage": "https://www.setaweb.it",
-    "lat": 44.668,
-    "lon": 10.5917,
+    "lat": 44.6704,
+    "lon": 10.5938,
     "license": "https://proxy.busone.app/seta-re/readme",
     "alerts": [],
     "vehicles": [
       "https://proxy.busone.app/seta-re/gtfs-rt/vehicle-positions.pb"
     ],
-    "vehicleCount": 501
+    "vehicleCount": 569
+  },
+  {
+    "id": "gtfs-it-rende-tpl-calabria-busone",
+    "name": "TPL Calabria - BusOne",
+    "operator": "TPL Calabria - BusOne",
+    "country": "it",
+    "city": "Rende",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 39.0659,
+    "lon": 16.3823,
+    "license": "https://proxy.busone.app/calabria/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/calabria/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 29
   },
   {
     "id": "gtfs-it-roma-cotral",
@@ -5040,8 +5340,8 @@
       "bus"
     ],
     "homepage": "https://cotralspa.it",
-    "lat": 41.8353,
-    "lon": 12.8434,
+    "lat": 41.8357,
+    "lon": 12.8477,
     "license": "https://proxy.busone.app/cotral/readme",
     "alerts": [],
     "vehicles": [
@@ -5063,7 +5363,7 @@
     ],
     "homepage": "https://www.gtt.to.it",
     "lat": 45.0761,
-    "lon": 7.6861,
+    "lon": 7.6902,
     "license": "https://proxy.busone.app/gtt/readme",
     "alerts": [],
     "vehicles": [
@@ -5092,7 +5392,7 @@
     "vehicles": [
       "https://percorsieorari.gtt.to.it/das_gtfsrt/vehicle_position.aspx"
     ],
-    "vehicleCount": 2763
+    "vehicleCount": 3201
   },
   {
     "id": "gtfs-it-udine-tpl-fvg",
@@ -5105,8 +5405,8 @@
       "bus"
     ],
     "homepage": "https://www.tplfvg.it",
-    "lat": 45.9923,
-    "lon": 13.2175,
+    "lat": 46.0006,
+    "lon": 13.217,
     "license": "https://proxy.busone.app/TPLFVG/readme",
     "alerts": [],
     "vehicles": [
@@ -5125,8 +5425,8 @@
       "bus"
     ],
     "homepage": "https://actv.avmspa.it/it",
-    "lat": 45.4835,
-    "lon": 12.1868,
+    "lat": 45.4795,
+    "lon": 12.1907,
     "license": "https://proxy.busone.app/actv-aut/readme",
     "alerts": [],
     "vehicles": [
@@ -5157,23 +5457,43 @@
   {
     "id": "gtfs-it-venezia-actv-navigazione",
     "name": "ACTV Navigazione",
-    "operator": "ACTV",
+    "operator": "ACTV (AVM Spa)",
     "country": "it",
     "city": "Venezia",
     "region": "europe",
     "modes": [
       "ferry"
     ],
-    "homepage": "https://actv.avmspa.it",
+    "homepage": "https://actv.avmspa.it/it",
     "lat": 45.4384,
     "lon": 12.3409,
-    "license": "https://proxy.busone.app/actv-nav/readme",
+    "license": "https://actv.avmspa.it/it/content/catalogo-dei-dati-metadati-e-banche-dati-actv",
     "alerts": [],
     "vehicles": [
-      "https://proxy.busone.app/actv-nav/gtfs-rt/vehicle-positions.pb",
-      "https://tpl.actv.it/nav/GTFSRT/vehiclePositions"
+      "https://tpl.actv.it/nav/GTFSRT/vehiclePositions",
+      "https://proxy.busone.app/actv-nav/gtfs-rt/vehicle-positions.pb"
     ],
-    "vehicleCount": 654
+    "vehicleCount": 708
+  },
+  {
+    "id": "gtfs-it-verona-atv-verona-busone",
+    "name": "ATV Verona - BusOne",
+    "operator": "ATV Verona - BusOne",
+    "country": "it",
+    "city": "Verona",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://proxy.busone.app",
+    "lat": 45.4546,
+    "lon": 11.0767,
+    "license": "https://proxy.busone.app/atv/readme",
+    "alerts": [],
+    "vehicles": [
+      "https://proxy.busone.app/atv/gtfs-rt/vehicle-positions.pb"
+    ],
+    "vehicleCount": 102
   },
   {
     "id": "gtfs-jp-agui-jbda-chitacity-chita-aiaibus",
@@ -5195,7 +5515,7 @@
     "vehicles": [
       "https://realtime.gtfs.info/chita/vehicle.pb"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 1
   },
   {
     "id": "gtfs-jp-annaka-odpt-gunmabus-alllines",
@@ -5217,7 +5537,7 @@
     "vehicles": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_GunmaBus_AllLines_vehicle"
     ],
-    "vehicleCount": 23
+    "vehicleCount": 17
   },
   {
     "id": "gtfs-jp-aomori-odpt-aomoricity-alllines",
@@ -5259,7 +5579,7 @@
     "vehicles": [
       "https://km.bus-vision.jp/realtime/sankobus_vpos_update.bin"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 172
   },
   {
     "id": "gtfs-jp-chita-jbda-tokonamecity-gruun",
@@ -5342,9 +5662,10 @@
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_KeiseiTransitBus_AllLines_alert"
     ],
     "vehicles": [
-      "https://s3-ajt-mobusta-gtfs.s3.ap-northeast-1.amazonaws.com/realtime/35/vehicle_position.bin"
+      "https://s3-ajt-mobusta-gtfs.s3.ap-northeast-1.amazonaws.com/realtime/35/vehicle_position.bin",
+      "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_KeiseiTransitBus_AllLines_vehicle"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 36
   },
   {
     "id": "gtfs-jp-higashiagatsuma-odpt-kan-etsutransportation-alllines",
@@ -5404,7 +5725,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/imizu-city/VehiclePositions.pb"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 3
   },
   {
     "id": "gtfs-jp-imizu-jbda-manyosen-manyosen",
@@ -5424,7 +5745,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/manyo_line/VehiclePositions.pb"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 6
   },
   {
     "id": "gtfs-jp-inabe-jbda-komonotown-communitybus",
@@ -5446,7 +5767,7 @@
     "vehicles": [
       "https://bus-vision.jp/realtime/komono_vpos_update_v2.bin"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-jp-ino-odpt-kenkohokubukotsu-localbus",
@@ -5487,8 +5808,10 @@
     "alerts": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_TosaCity_AllLines_alert"
     ],
-    "vehicles": [],
-    "vehicleCount": 0
+    "vehicles": [
+      "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_TosaCity_AllLines_vehicle"
+    ],
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-jp-ino-odpt-tosadentraffic-regularbus",
@@ -5510,7 +5833,7 @@
     "vehicles": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_TosadenTraffic_Regularbus_vehicle"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 24
   },
   {
     "id": "gtfs-jp-ise-jbda-isecity-communitybus",
@@ -5532,7 +5855,7 @@
     "vehicles": [
       "https://bus-vision.jp/realtime/iseshi_vpos_update_v2.bin"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-jp-ise-jbda-mie-kotsu-sancoise",
@@ -5550,10 +5873,9 @@
     "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
     "alerts": [],
     "vehicles": [
-      "https://bus-vision.jp/realtime/ise_vpos_update_v2.bin",
-      "https://bus-vision.jp/realtime/shima_vpos_update_v2.bin"
+      "https://bus-vision.jp/realtime/ise_vpos_update_v2.bin"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 14
   },
   {
     "id": "gtfs-jp-isesaki-odpt-gunmachuobus-alllines",
@@ -5573,7 +5895,7 @@
     "vehicles": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_GunmachuoBus_AllLines_vehicle"
     ],
-    "vehicleCount": 8
+    "vehicleCount": 9
   },
   {
     "id": "gtfs-jp-itoigawa-jbda-toyama-asahitown-asahimachibus",
@@ -5593,7 +5915,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/asahimachi/VehiclePositions.pb"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 3
   },
   {
     "id": "gtfs-jp-jbda-mie-kotsu-sancoinanki",
@@ -5697,7 +6019,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/kaetsuno/VehiclePositions.pb"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 15
   },
   {
     "id": "gtfs-jp-kanie-jbda-mie-kotsu-sancokuwana",
@@ -5717,7 +6039,7 @@
     "vehicles": [
       "https://bus-vision.jp/realtime/kuwana_vpos_update_v2.bin"
     ],
-    "vehicleCount": 24
+    "vehicleCount": 48
   },
   {
     "id": "gtfs-jp-kashima-jbda-kuma-bus-kuma-bus",
@@ -5739,7 +6061,7 @@
     "vehicles": [
       "https://km.bus-vision.jp/realtime/kumabus_vpos_update.bin"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 26
   },
   {
     "id": "gtfs-jp-kawasaki-jbda-takeyakoutu-takeyakotsu",
@@ -5761,7 +6083,7 @@
     "vehicles": [
       "https://realtime.gtfs.info/takeyakotsu/vehicle.pb"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-jp-kikuchi-jbda-kumamotodentetsu-kumamotodentetsu-bus",
@@ -5783,7 +6105,7 @@
     "vehicles": [
       "https://km.bus-vision.jp/realtime/dentetsu_vpos_update.bin"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 35
   },
   {
     "id": "gtfs-jp-kikuyou-jbda-kumamoto-toshibus-kumamoto-toshibus",
@@ -5805,7 +6127,7 @@
     "vehicles": [
       "https://km.bus-vision.jp/realtime/toshibus_vpos_update.bin"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 73
   },
   {
     "id": "gtfs-jp-kochi-odpt-kochitabi-myyubus",
@@ -5847,7 +6169,7 @@
     "vehicles": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_TosadenTraffic_Airportbus_vehicle"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-jp-kurobe-jbda-kurobecity-ishida-aimoto",
@@ -5867,7 +6189,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/kurobe_city_bus/VehiclePositions.pb"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-jp-kurobe-jbda-nyuzentown-noranmaicar",
@@ -5930,7 +6252,7 @@
       "https://nagai.nolbe.net/buslocation/VehiclePosition.pb",
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_NagaiTransportation_AllLines_vehicle"
     ],
-    "vehicleCount": 46
+    "vehicleCount": 68
   },
   {
     "id": "gtfs-jp-maebashi-odpt-joshinkankobus-alllines",
@@ -5950,7 +6272,7 @@
     "vehicles": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_JoshinKankoBus_AllLines_vehicle"
     ],
-    "vehicleCount": 9
+    "vehicleCount": 6
   },
   {
     "id": "gtfs-jp-matsusaka-jbda-mie-kotsu-sancomatsusaka",
@@ -5970,7 +6292,7 @@
     "vehicles": [
       "https://bus-vision.jp/realtime/matsusaka_vpos_update_v2.bin"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 11
   },
   {
     "id": "gtfs-jp-nagakute-jbda-owariasahicity-communitybus",
@@ -5992,7 +6314,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/owariasahi-city/asapygo/VehiclePositions.pb"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 4
   },
   {
     "id": "gtfs-jp-nagoya-jbda-mie-kotsu-sancoiga",
@@ -6013,7 +6335,7 @@
       "https://bus-vision.jp/realtime/iga_vpos_update_v2.bin",
       "https://bus-vision.jp/realtime/yokkaichi_vpos_update_v2.bin"
     ],
-    "vehicleCount": 20
+    "vehicleCount": 57
   },
   {
     "id": "gtfs-jp-nagoya-odpt-keifukubus-keifuku-rosen",
@@ -6052,8 +6374,10 @@
     "alerts": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_NagoyaHousingCityPlanningBureau_NagoyaSRT_AllLines_alert"
     ],
-    "vehicles": [],
-    "vehicleCount": 0
+    "vehicles": [
+      "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_NagoyaHousingCityPlanningBureau_NagoyaSRT_AllLines_vehicle"
+    ],
+    "vehicleCount": 1
   },
   {
     "id": "gtfs-jp-nagoya-odpt-nipponchuobus-maebashi-area",
@@ -6115,7 +6439,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/namerikawa-city/VehiclePositions.pb"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-jp-nanto-jbda-nantocity-nanbus",
@@ -6135,7 +6459,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/nanto-city/VehiclePositions.pb"
     ],
-    "vehicleCount": 1
+    "vehicleCount": 6
   },
   {
     "id": "gtfs-jp-odpt-urbandevelopment-aomoricity-alllines",
@@ -6176,7 +6500,7 @@
     "vehicles": [
       "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_SendaiMunicipal_bus_realtime_information_vehicle"
     ],
-    "vehicleCount": 0
+    "vehicleCount": 256
   },
   {
     "id": "gtfs-jp-shirakawa-jbda-kaetsunou-kaetsunousekaiisan",
@@ -6298,9 +6622,11 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/toyama-city-fuchu/VehiclePositions.pb",
       "https://gtfs-rt-files.buscatch.jp/toyama/toyama-city-kureha/VehiclePositions.pb",
-      "https://gtfs-rt-files.buscatch.jp/toyama/toyama-city-maidohaya/VehiclePositions.pb"
+      "https://gtfs-rt-files.buscatch.jp/toyama/toyama-city-maidohaya/VehiclePositions.pb",
+      "https://gtfs-rt-files.buscatch.jp/toyama/toyama-city-yamada/VehiclePositions.pb",
+      "https://gtfs-rt-files.buscatch.jp/toyama/toyama-city-yatsuo/VehiclePositions.pb"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 10
   },
   {
     "id": "gtfs-jp-tsuchiura-jbda-tsuchiuracity-tsuchimarubus",
@@ -6340,7 +6666,7 @@
     "vehicles": [
       "https://gtfs-rt-files.buscatch.jp/toyama/uozu_shimin/VehiclePositions.pb"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 8
   },
   {
     "id": "gtfs-lk-colombo-lanka-metro-transit",
@@ -6394,8 +6720,8 @@
       "bus"
     ],
     "homepage": "https://www.vilniustransport.lt",
-    "lat": 54.6967,
-    "lon": 25.2731,
+    "lat": 54.6956,
+    "lon": 25.2732,
     "alerts": [
       "https://www.stops.lt/vilnius/service_alerts.pb"
     ],
@@ -6423,7 +6749,7 @@
     "vehicles": [
       "https://chisinau-rt-feed.gtfs.ro/vehiclePositions"
     ],
-    "vehicleCount": 2025
+    "vehicleCount": 2273
   },
   {
     "id": "gtfs-mk-skopje-jsp",
@@ -6461,7 +6787,7 @@
     "vehicles": [
       "https://mkuran.pl/gtfs/elk.pb"
     ],
-    "vehicleCount": 92
+    "vehicleCount": 104
   },
   {
     "id": "gtfs-pl-grojec-county-zarzad-transportu-miejskiego-w-warszawie",
@@ -6494,8 +6820,8 @@
       "tram"
     ],
     "homepage": "https://www.ztp.krakow.pl",
-    "lat": 50.0644,
-    "lon": 19.9532,
+    "lat": 50.0642,
+    "lon": 19.951,
     "alerts": [
       "https://gtfs.ztp.krakow.pl/ServiceAlerts_T.pb",
       "https://gtfs.ztp.krakow.pl/ServiceAlerts.pb"
@@ -6518,8 +6844,8 @@
       "tram"
     ],
     "homepage": "https://www.ztm.poznan.pl",
-    "lat": 52.4008,
-    "lon": 16.9141,
+    "lat": 52.3999,
+    "lon": 16.9144,
     "license": "https://www.ztm.poznan.pl/otwarte-dane/dla-deweloperow/",
     "alerts": [],
     "vehicles": [
@@ -6545,7 +6871,7 @@
     "vehicles": [
       "https://www.mpkrzeszow.pl/gtfs/rt/gtfsrt.pb"
     ],
-    "vehicleCount": 886
+    "vehicleCount": 1009
   },
   {
     "id": "gtfs-pl-rzeszow-pks",
@@ -6558,7 +6884,7 @@
       "bus"
     ],
     "homepage": "https://pks.rzeszow.pl",
-    "lat": 50.0781,
+    "lat": 50.0777,
     "lon": 22.047,
     "license": "https://www.mpkrzeszow.pl/otwartedane/",
     "alerts": [],
@@ -6603,14 +6929,14 @@
       "cable"
     ],
     "homepage": "https://www.carris.pt",
-    "lat": 38.7363,
-    "lon": -9.1539,
+    "lat": 38.7351,
+    "lon": -9.1533,
     "alerts": [],
     "vehicles": [
       "https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS/realtime/vehiclepositions",
       "https://gateway.carris.pt/gateway/gtfs/api/v2.11/GTFS/realtime/vehiclepositions"
     ],
-    "vehicleCount": 4720
+    "vehicleCount": 5176
   },
   {
     "id": "gtfs-pt-lisboa-carris-metropolitana",
@@ -6693,7 +7019,7 @@
     "vehicles": [
       "https://cluj-rt-feed.gtfs.ro/vehiclePositions"
     ],
-    "vehicleCount": 1120
+    "vehicleCount": 1280
   },
   {
     "id": "gtfs-ro-iasi-ctp-iasi",
@@ -6713,7 +7039,7 @@
     "vehicles": [
       "https://iasi-rt-feed.gtfs.ro/vehiclePositions"
     ],
-    "vehicleCount": 669
+    "vehicleCount": 763
   },
   {
     "id": "gtfs-ua-kyiv-public-transport",
@@ -6728,8 +7054,8 @@
       "tram"
     ],
     "homepage": "http://193.23.225.214:732",
-    "lat": 50.4467,
-    "lon": 30.5046,
+    "lat": 50.4445,
+    "lon": 30.5067,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "alerts": [],
     "vehicles": [
@@ -6755,7 +7081,7 @@
     "vehicles": [
       "https://track.ua-gis.com/gtfs/lviv/vehicle_position"
     ],
-    "vehicleCount": 4160
+    "vehicleCount": 4747
   },
   {
     "id": "gtfs-us-adair-village-benton-area-transportation",
@@ -6767,11 +7093,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://gtfs-realtime.trilliumtransit.com",
+    "homepage": "https://gtfs-realtime.trilliumtransit.com",
     "lat": 44.6087,
     "lon": -123.56,
     "alerts": [
-      "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/benton-or-us/service_alerts.proto"
+      "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/benton-or-us/service_alerts.proto"
     ],
     "vehicles": [],
     "vehicleCount": 0
@@ -6806,8 +7132,8 @@
       "bus"
     ],
     "homepage": "https://www.akronmetro.org",
-    "lat": 41.0832,
-    "lon": -81.5103,
+    "lat": 41.0842,
+    "lon": -81.5106,
     "alerts": [
       "https://realtimemetro.availtec.com/infopoint/GTFS-Realtime.ashx?&Type=Alert"
     ],
@@ -6835,7 +7161,7 @@
     "vehicles": [
       "https://gotriangle.tripsparkhost.com/gtfs/Realtime/GTFS_VehiclePositions.pb"
     ],
-    "vehicleCount": 36
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-albany-cdta",
@@ -6856,7 +7182,7 @@
     "vehicles": [
       "http://gtfs.cdta.org:8080/gtfsrealtime/VehiclePositions"
     ],
-    "vehicleCount": 813
+    "vehicleCount": 817
   },
   {
     "id": "gtfs-us-alhambra-spirit-bus",
@@ -6877,7 +7203,7 @@
     "vehicles": [
       "https://passio3.com/montereyp/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-allegheny-county-butler-transit-authority",
@@ -6898,7 +7224,7 @@
     "vehicles": [
       "https://butlerivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-allegheny-county-mid-mon-valley-transit-authority",
@@ -6932,19 +7258,19 @@
       "rail",
       "bus"
     ],
-    "homepage": "http://truetime.portauthority.org",
+    "homepage": "https://truetime.portauthority.org",
     "lat": 40.4703,
     "lon": -79.9773,
     "license": "https://www.portauthority.org/business-center/developer-resources/developer-license-agreement/",
     "alerts": [
-      "http://truetime.portauthority.org/gtfsrt-train/alerts",
+      "https://truetime.portauthority.org/gtfsrt-train/alerts",
       "https://truetime.portauthority.org/gtfsrt-bus/alerts"
     ],
     "vehicles": [
-      "http://truetime.portauthority.org/gtfsrt-train/vehicles",
+      "https://truetime.portauthority.org/gtfsrt-train/vehicles",
       "https://truetime.portauthority.org/gtfsrt-bus/vehicles"
     ],
-    "vehicleCount": 332
+    "vehicleCount": 156
   },
   {
     "id": "gtfs-us-allentown-lanta",
@@ -6965,7 +7291,7 @@
     "vehicles": [
       "https://realtimelanta.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 304
+    "vehicleCount": 307
   },
   {
     "id": "gtfs-us-altamonte-springs-central-florida-regional-transit-authority-lynx",
@@ -7010,6 +7336,28 @@
     "vehicleCount": 52
   },
   {
+    "id": "gtfs-us-anaheim-orange-county-transportation-authority-octa",
+    "name": "Orange County Transportation Authority (OCTA)",
+    "operator": "Orange County Transportation Authority (OCTA)",
+    "country": "us",
+    "city": "Anaheim",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://api.octa.net",
+    "lat": 33.6679,
+    "lon": -117.8484,
+    "license": "http://www.octa.net/News-and-Resources/Open-Data/Overview/",
+    "alerts": [
+      "https://api.octa.net/GTFSRealTime/protoBuf/servicealerts.aspx"
+    ],
+    "vehicles": [
+      "https://api.octa.net/GTFSRealTime/protoBuf/VehiclePositions.aspx"
+    ],
+    "vehicleCount": 10
+  },
+  {
     "id": "gtfs-us-arcadia-foothill-transit",
     "name": "Foothill Transit",
     "operator": "Foothill Transit",
@@ -7039,11 +7387,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://gtfs-realtime.trilliumtransit.com",
+    "homepage": "https://gtfs-realtime.trilliumtransit.com",
     "lat": 40.1074,
     "lon": -123.7111,
     "alerts": [
-      "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/humboldtcounty-ca-us/service_alerts.proto"
+      "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/humboldtcounty-ca-us/service_alerts.proto"
     ],
     "vehicles": [],
     "vehicleCount": 0
@@ -7065,7 +7413,7 @@
     "vehicles": [
       "https://realtime.arlingtontransit.com/gtfsrt/vehicles"
     ],
-    "vehicleCount": 46
+    "vehicleCount": 48
   },
   {
     "id": "gtfs-us-ashland-lower-anthracite-transit-system",
@@ -7086,7 +7434,7 @@
     "vehicles": [
       "https://lats.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-athens-athens-transit",
@@ -7168,7 +7516,7 @@
     "vehicles": [
       "https://passio3.com/towson/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-banks-township-hazleton-public-transit",
@@ -7252,7 +7600,7 @@
     "vehicles": [
       "https://citycommbus.com/gtfs-rt/vehiclepositions"
     ],
-    "vehicleCount": 11
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-bellingham-wta",
@@ -7273,7 +7621,7 @@
     "vehicles": [
       "https://bustracker.ridewta.com/gtfsrt/vehicles"
     ],
-    "vehicleCount": 223
+    "vehicleCount": 228
   },
   {
     "id": "gtfs-us-bend-cascades-east-transit",
@@ -7346,11 +7694,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://gtfs-realtime.trilliumtransit.com",
+    "homepage": "https://gtfs-realtime.trilliumtransit.com",
     "lat": 33.0753,
     "lon": -80.019,
     "alerts": [
-      "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/carta-sc-us/service_alerts.proto"
+      "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/carta-sc-us/service_alerts.proto"
     ],
     "vehicles": [],
     "vehicleCount": 0
@@ -7372,7 +7720,7 @@
     "vehicles": [
       "https://myride.shoretransit.org/gtfs/GTFS_VehiclePositions.pb"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 3
   },
   {
     "id": "gtfs-us-bethel-park-freedom-transit",
@@ -7393,7 +7741,7 @@
     "vehicles": [
       "https://freedom.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-billings-met-transit",
@@ -7435,7 +7783,7 @@
     "vehicles": [
       "https://indigobus.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 6
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-bloomington-bloomington-transit",
@@ -7477,7 +7825,7 @@
     "vehicles": [
       "http://gtfsr.tri-rail.com/download.aspx?file=position_updates.pb"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 6
   },
   {
     "id": "gtfs-us-boise-valley-regional-transit",
@@ -7499,7 +7847,7 @@
     "vehicles": [
       "https://s3.amazonaws.com/etatransit.gtfs/valleyregionaltransit.etaspot.net/position_updates.pb"
     ],
-    "vehicleCount": 85
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-boulder-via-mobility",
@@ -7521,6 +7869,25 @@
       "https://passio3.com/viaboulder/passioTransit/gtfs/realtime/vehiclePositions"
     ],
     "vehicleCount": 7
+  },
+  {
+    "id": "gtfs-us-bozeman-streamline",
+    "name": "Streamline",
+    "operator": "Streamline",
+    "country": "us",
+    "city": "Bozeman",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://ridestreamline.com",
+    "lat": 45.7245,
+    "lon": -111.0973,
+    "alerts": [
+      "https://ridestreamline.com/gtfs-rt/alerts"
+    ],
+    "vehicles": [],
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-bradenton-mcat",
@@ -7584,7 +7951,7 @@
     "vehicles": [
       "https://fact.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-burleigh-county-bis-man-transit",
@@ -7605,7 +7972,7 @@
     "vehicles": [
       "https://passio3.com/bisman/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-butte-county-butte-regional-transit-b-line",
@@ -7626,7 +7993,7 @@
     "vehicles": [
       "https://planmyride.blinetransit.com/gtfsrealtime/GTFS_VehiclePositions.pb"
     ],
-    "vehicleCount": 13
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-cabarrus-county-concord-kannapolis-area-transit",
@@ -7770,7 +8137,7 @@
     "vehicles": [
       "https://passio3.com/clackamas/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-clackamas-county-sandy-area-metro",
@@ -7791,7 +8158,7 @@
     "vehicles": [
       "https://passio3.com/sandyor/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-clovis-transit",
@@ -7853,7 +8220,7 @@
     "vehicles": [
       "https://ponytracker.availtec.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-cranberry-township-crawford-area-transportation-authority",
@@ -7874,7 +8241,7 @@
     "vehicles": [
       "https://catabus.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-culver-city-citybus",
@@ -7895,7 +8262,7 @@
     "vehicles": [
       "https://nextccbus.org/gtfsrt/vehicles"
     ],
-    "vehicleCount": 146
+    "vehicleCount": 148
   },
   {
     "id": "gtfs-us-danbury-hart",
@@ -7937,7 +8304,7 @@
     "vehicles": [
       "https://realtime.lebanontransit.org/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-daytona-beach-votran",
@@ -8000,7 +8367,7 @@
     "vehicles": [
       "https://part.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-duluth-duluth-transit",
@@ -8035,8 +8402,8 @@
       "bus"
     ],
     "homepage": "https://godurhamtransit.org",
-    "lat": 35.9919,
-    "lon": -78.9014,
+    "lat": 35.994,
+    "lon": -78.9029,
     "alerts": [
       "https://godurham.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
     ],
@@ -8108,7 +8475,7 @@
     "vehicles": [
       "https://emerygoround.tripshot.com/v1/gtfs/realtime/feed/egr?types=VehiclePosition"
     ],
-    "vehicleCount": 95
+    "vehicleCount": 107
   },
   {
     "id": "gtfs-us-espanola-ncrtd",
@@ -8122,7 +8489,7 @@
     ],
     "homepage": "https://www.ncrtd.org",
     "lat": 36.0456,
-    "lon": -105.9805,
+    "lon": -105.9869,
     "alerts": [
       "https://bluebustracker.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
     ],
@@ -8173,7 +8540,7 @@
     "vehicles": [
       "https://everett.mapstrat.com/current/gtfrealtime_VehiclePositions.bin"
     ],
-    "vehicleCount": 147
+    "vehicleCount": 148
   },
   {
     "id": "gtfs-us-fairfax-connector",
@@ -8194,7 +8561,7 @@
     "vehicles": [
       "https://www.fairfaxcounty.gov/gtfsrt/vehicles"
     ],
-    "vehicleCount": 962
+    "vehicleCount": 978
   },
   {
     "id": "gtfs-us-farrell-shenango-valley-shuttle-service",
@@ -8215,7 +8582,7 @@
     "vehicles": [
       "https://svss.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 3
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-flagstaff-mountain-line",
@@ -8257,7 +8624,7 @@
     "vehicles": [
       "https://ycta.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-fort-lauderdale-broward-county-transit",
@@ -8299,7 +8666,7 @@
     "vehicles": [
       "https://gtfsr.tri-rail.com/download.aspx?file=position_updates.pb"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 6
   },
   {
     "id": "gtfs-us-frederick-transit",
@@ -8312,8 +8679,8 @@
       "bus"
     ],
     "homepage": "https://www.frederickcountymd.gov/transit",
-    "lat": 39.4189,
-    "lon": -77.4159,
+    "lat": 39.4193,
+    "lon": -77.4158,
     "alerts": [],
     "vehicles": [
       "https://passio3.com/frederick/passioTransit/gtfs/realtime/vehiclePositions"
@@ -8400,7 +8767,7 @@
     "vehicles": [
       "https://passio3.com/cecil/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 2
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-grand-rapids-the-rapid",
@@ -8544,7 +8911,7 @@
     "vehicles": [
       "https://cttprdtmgtfs.ctttrpcloud.com/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb"
     ],
-    "vehicleCount": 2005
+    "vehicleCount": 2030
   },
   {
     "id": "gtfs-us-howard-county-city-line-trolley-city-of-kokomo",
@@ -8584,7 +8951,7 @@
     "vehicles": [
       "https://passio3.com/irvine/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 6
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-ithaca-tcat",
@@ -8626,7 +8993,7 @@
     "vehicles": [
       "https://passio3.com/jacksonville/passioTransit/gtfs/realtime/vehiclePositions"
     ],
-    "vehicleCount": 5
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-johnsonburg-area-transit-authority",
@@ -8726,7 +9093,7 @@
     "vehicles": [
       "https://knoxville.syncromatics.com/gtfs-rt/vehiclepositions"
     ],
-    "vehicleCount": 195
+    "vehicleCount": 196
   },
   {
     "id": "gtfs-us-lafayette-citybus",
@@ -8854,6 +9221,25 @@
     "vehicleCount": 167
   },
   {
+    "id": "gtfs-us-leon-county-starmetro",
+    "name": "StarMetro",
+    "operator": "StarMetro",
+    "country": "us",
+    "city": "Leon County",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://167.75.254.5",
+    "lat": 30.4597,
+    "lon": -84.2834,
+    "alerts": [
+      "http://167.75.254.5/TMGTFSRealTimeWebService/Alert/Alerts.pb"
+    ],
+    "vehicles": [],
+    "vehicleCount": 0
+  },
+  {
     "id": "gtfs-us-lexington-lextran",
     "name": "Lextran",
     "operator": "Lexington Transit Authority",
@@ -8916,6 +9302,26 @@
     "vehicleCount": 0
   },
   {
+    "id": "gtfs-us-los-angeles-county-big-blue-bus",
+    "name": "Big Blue Bus",
+    "operator": "Big Blue Bus",
+    "country": "us",
+    "city": "Los Angeles County",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://gtfs.bigbluebus.com",
+    "lat": 34.0136,
+    "lon": -118.3932,
+    "license": "http://gtfs.bigbluebus.com/",
+    "alerts": [
+      "https://gtfs.bigbluebus.com/alerts.bin"
+    ],
+    "vehicles": [],
+    "vehicleCount": 0
+  },
+  {
     "id": "gtfs-us-los-angeles-county-metrolink",
     "name": "MetroLink",
     "operator": "MetroLink",
@@ -8972,7 +9378,7 @@
     "vehicles": [
       "https://tarc.rideralerts.com/InfoPoint/GTFS-realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 434
+    "vehicleCount": 435
   },
   {
     "id": "gtfs-us-madera-county-madera-county-connection",
@@ -8984,11 +9390,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://gtfs-realtime.trilliumtransit.com",
+    "homepage": "https://gtfs-realtime.trilliumtransit.com",
     "lat": 37.0949,
     "lon": -119.8867,
     "alerts": [
-      "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/maderactc-ca-us/service_alerts.proto"
+      "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/maderactc-ca-us/service_alerts.proto"
     ],
     "vehicles": [],
     "vehicleCount": 0
@@ -9027,7 +9433,7 @@
     ],
     "homepage": "https://www.rvtd.org",
     "lat": 42.3237,
-    "lon": -122.8562,
+    "lon": -122.8607,
     "alerts": [
       "https://gtfsrt.rvtd.cadavl.com/ProfilGtfsRt2_0RSProducer-RVTD/Alert.pb"
     ],
@@ -9096,7 +9502,7 @@
     "vehicles": [
       "https://realtime.ridemcts.com/gtfsrt/vehicles"
     ],
-    "vehicleCount": 193
+    "vehicleCount": 1
   },
   {
     "id": "gtfs-us-minneapolis-umn-transit",
@@ -9109,8 +9515,8 @@
       "bus"
     ],
     "homepage": "https://pts.umn.edu",
-    "lat": 44.9761,
-    "lon": -93.2671,
+    "lat": 44.9728,
+    "lon": -93.2682,
     "alerts": [
       "https://data.peaktransit.com/gtfsrt/88/ServiceAlert.pb"
     ],
@@ -9138,7 +9544,7 @@
     "vehicles": [
       "https://bt.mountainline.com/gtfsrt/vehicles"
     ],
-    "vehicleCount": 23
+    "vehicleCount": 5
   },
   {
     "id": "gtfs-us-mobile-wave-transit",
@@ -9270,11 +9676,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://gtfs-realtime.trilliumtransit.com",
+    "homepage": "https://gtfs-realtime.trilliumtransit.com",
     "lat": 45.5169,
     "lon": -122.7088,
     "alerts": [
-      "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/washingtonparkshuttle-or-us/service_alerts.proto"
+      "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/washingtonparkshuttle-or-us/service_alerts.proto"
     ],
     "vehicles": [],
     "vehicleCount": 0
@@ -9298,7 +9704,7 @@
     "vehicles": [
       "https://muskegon.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
     ],
-    "vehicleCount": 8
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-new-castle-ncata",
@@ -9319,7 +9725,7 @@
     "vehicles": [
       "https://ncata.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 69
+    "vehicleCount": 70
   },
   {
     "id": "gtfs-us-new-castle-township-schuylkill-transportation-system",
@@ -9340,7 +9746,7 @@
     "vehicles": [
       "https://sts.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 7
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-norwalk-ca-nts",
@@ -9403,7 +9809,7 @@
     "vehicles": [
       "https://its.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
     ],
-    "vehicleCount": 62
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-pasadena-transit",
@@ -9419,6 +9825,7 @@
     "lat": 34.154,
     "lon": -118.1371,
     "alerts": [
+      "https://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/alert",
       "http://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/alert"
     ],
     "vehicles": [
@@ -9468,7 +9875,7 @@
     "vehicles": [
       "https://app.mecatran.com/utw/ws/gtfsfeed/vehicles/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f"
     ],
-    "vehicleCount": 3694
+    "vehicleCount": 3845
   },
   {
     "id": "gtfs-us-portland-greater-portland-metro",
@@ -9591,7 +9998,7 @@
     "vehicles": [
       "https://redondobeachbct.com/gtfs-rt/vehiclepositions"
     ],
-    "vehicleCount": 6
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-us-richland-ben-franklin-transit",
@@ -9605,7 +10012,7 @@
     ],
     "homepage": "https://www.bft.org",
     "lat": 46.2345,
-    "lon": -119.1877,
+    "lon": -119.1879,
     "alerts": [
       "https://myride.bft.org/Realtime/GTFS_ServiceAlerts.pb"
     ],
@@ -9633,7 +10040,7 @@
     "vehicles": [
       "https://rtabus.com/gtfsrt/vehicles"
     ],
-    "vehicleCount": 762
+    "vehicleCount": 813
   },
   {
     "id": "gtfs-us-sacramento-sacrt",
@@ -9655,7 +10062,7 @@
     "vehicles": [
       "https://bustime.sacrt.com/gtfsrt/vehicles"
     ],
-    "vehicleCount": 676
+    "vehicleCount": 850
   },
   {
     "id": "gtfs-us-salisbury-shore-transit",
@@ -9687,8 +10094,8 @@
       "bus"
     ],
     "homepage": "https://www.viainfo.net",
-    "lat": 29.4496,
-    "lon": -98.5163,
+    "lat": 29.4497,
+    "lon": -98.5167,
     "alerts": [
       "http://gtfs.viainfo.net/alert/alerts.pb"
     ],
@@ -9728,17 +10135,17 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://ride.smtd.org",
+    "homepage": "https://ride.smtd.org",
     "lat": 39.7833,
     "lon": -89.6735,
     "license": "https://www.smtd.org/gtfs-information/",
     "alerts": [
-      "http://ride.smtd.org/gtfsrt/alerts"
+      "https://ride.smtd.org/gtfsrt/alerts"
     ],
     "vehicles": [
-      "http://ride.smtd.org/gtfsrt/vehicles"
+      "https://ride.smtd.org/gtfsrt/vehicles"
     ],
-    "vehicleCount": 35
+    "vehicleCount": 1
   },
   {
     "id": "gtfs-us-santa-barbara-mtd",
@@ -9759,7 +10166,7 @@
     "vehicles": [
       "https://bustracker.sbmtd.gov/gtfsrt/vehicles"
     ],
-    "vehicleCount": 204
+    "vehicleCount": 206
   },
   {
     "id": "gtfs-us-santa-clara-county-mountain-view-transportation-management-association-mvgo",
@@ -9845,7 +10252,7 @@
     "vehicles": [
       "https://breezerider.tripsparkhost.com/gtfs/Realtime/GTFS_VehiclePositions.pb"
     ],
-    "vehicleCount": 35
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-scranton-colts",
@@ -9888,7 +10295,7 @@
     "vehicles": [
       "https://feeds.soundtransit.org/vehicle_positions.pb"
     ],
-    "vehicleCount": 42
+    "vehicleCount": 11
   },
   {
     "id": "gtfs-us-south-bend-transpo",
@@ -9965,8 +10372,8 @@
       "bus"
     ],
     "homepage": "https://www.metrostlouis.org",
-    "lat": 38.6375,
-    "lon": -90.2513,
+    "lat": 38.6376,
+    "lon": -90.2509,
     "license": "https://www.metrostlouis.org/developer-resources/",
     "alerts": [
       "https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb"
@@ -10025,11 +10432,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://gtfs-realtime.trilliumtransit.com",
+    "homepage": "https://gtfs-realtime.trilliumtransit.com",
     "lat": 34.1534,
     "lon": -119.0413,
     "alerts": [
-      "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/thousandoaks-ca-us/service_alerts.proto"
+      "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/thousandoaks-ca-us/service_alerts.proto"
     ],
     "vehicles": [],
     "vehicleCount": 0
@@ -10066,8 +10473,8 @@
       "bus"
     ],
     "homepage": "https://www.metrotulsa.org",
-    "lat": 36.1407,
-    "lon": -95.9403,
+    "lat": 36.1395,
+    "lon": -95.94,
     "alerts": [
       "https://tulsa.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
     ],
@@ -10095,7 +10502,7 @@
     "vehicles": [
       "https://www.goraleighlive.org/gtfsrt/vehicles"
     ],
-    "vehicleCount": 77
+    "vehicleCount": 2
   },
   {
     "id": "gtfs-us-walla-walla-valley-transit",
@@ -10116,7 +10523,7 @@
     "vehicles": [
       "https://itransitnw.com/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
     ],
-    "vehicleCount": 10
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-washington-virginia-railway-express",
@@ -10196,7 +10603,7 @@
     "vehicles": [
       "https://cityofwesthollywood.tripshot.com/v2/gtfs/realtime/vehiclePosition/CA558DDC-D7F2-4B48-9CAC-DEEA1134F820"
     ],
-    "vehicleCount": 4
+    "vehicleCount": 0
   },
   {
     "id": "gtfs-us-wichita-wichita-transit",

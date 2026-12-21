@@ -29,8 +29,8 @@
       "rail"
     ],
     "homepage": "https://www.bdz.bg/",
-    "lat": 42.7317,
-    "lon": 24.7769,
+    "lat": 42.7099,
+    "lon": 24.3444,
     "static": [
       "https://jbb.ghsq.de/gtfs/bg-bdz.gtfs.zip"
     ],
@@ -66,8 +66,8 @@
       "bus"
     ],
     "homepage": "https://sts.saguenay.ca/",
-    "lat": 48.4126,
-    "lon": -71.0783,
+    "lat": 48.4118,
+    "lon": -71.0799,
     "static": [
       "https://saguenay.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/"
     ],
@@ -89,6 +89,24 @@
       "https://clt.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
     "origin": "transitland:f-coldlake~ab~ca"
+  },
+  {
+    "id": "sched-ca-hinton-hinton-transit",
+    "name": "Hinton Transit",
+    "operator": "Hinton Transit",
+    "country": "ca",
+    "city": "Hinton",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.hinton.ca/259/Transportation-Transit",
+    "lat": 53.3989,
+    "lon": -117.5737,
+    "static": [
+      "http://www.hinton.ca/DocumentCenter/View/4738"
+    ],
+    "origin": "transitland:f-hinton~ca"
   },
   {
     "id": "sched-ca-london-middlesex-county-connect",
@@ -126,6 +144,24 @@
       "https://www.donneesquebec.ca/recherche/dataset/2c84537c-0a2f-4e6f-aae8-1664bd92d90b/resource/0e4c9cb4-7ab3-40d2-a3d8-a0ecf5d3165c/download/gtfs.zip"
     ],
     "origin": "transitland:f-societe~de~transport~de~salaberry~de~valleyfield"
+  },
+  {
+    "id": "sched-ca-nelson-mountain-man-mike-s-bus",
+    "name": "Mountain Man Mike's Bus",
+    "operator": "Mountain Man Mike's Bus",
+    "country": "ca",
+    "city": "Nelson",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://mountainmanmikes.ca/",
+    "lat": 49.2997,
+    "lon": -117.6561,
+    "static": [
+      "https://github.com/colinjstepney/Stepney-Transit-Consulting/raw/refs/heads/main/MMM_feed/feed-MMM.zip"
+    ],
+    "origin": "transitland:f-mountain~man~mikes~bc~ca"
   },
   {
     "id": "sched-ca-orangeville-guelph-owen-sound-transportation",
@@ -233,8 +269,8 @@
       "https://data.jr.ggu.cz/results/latest/CZPTT_GTFS.zip"
     ],
     "origin": "transitland:f-czptt~cz",
-    "lat": 49.9292,
-    "lon": 14.9866
+    "lat": 49.9095,
+    "lon": 15.0486
   },
   {
     "id": "sched-fr-ajaccio-u-vagabondu",
@@ -380,8 +416,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr/",
-    "lat": 50.0998,
-    "lon": 3.424,
+    "lat": 50.4157,
+    "lon": 2.4687,
     "license": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-gtfs-du-reseau-routier-regional-de-transport-interurbain-62-pas-de-calais-1",
     "static": [
       "https://geocatalogue.hautsdefrance.fr/gtfs/RHDF_GTFS_COM_62.zip"
@@ -485,6 +521,25 @@
     "origin": "transitland:f-stcl~limoges~fr"
   },
   {
+    "id": "sched-fr-lorient-tbk",
+    "name": "TBK",
+    "operator": "TBK",
+    "country": "fr",
+    "city": "Lorient",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.giro.ca/",
+    "lat": 47.872,
+    "lon": -3.5823,
+    "license": "https://transport.data.gouv.fr/datasets/tbk-offre-theorique-et-temps-reel-du-reseau-de-transports-du-pays-de-quimperle",
+    "static": [
+      "https://s3.eu-west-1.amazonaws.com/files.orchestra.ratpdev.com/networks/tbk/exports/export-pan.zip"
+    ],
+    "origin": "transitland:f-tbk~quimperle~fr"
+  },
+  {
     "id": "sched-fr-meribus",
     "name": "MERIBUS",
     "operator": "MERIBUS",
@@ -518,8 +573,8 @@
       "https://drive.google.com/uc?export=download&id=1PUISUlg0tpVFTdr7NOzJ2w9KthNXpQNn"
     ],
     "origin": "transitland:f-sete~agglopole~mobilite~fr",
-    "lat": 43.4283,
-    "lon": 3.6887
+    "lat": 43.4285,
+    "lon": 3.6909
   },
   {
     "id": "sched-fr-nantes-yole",
@@ -572,13 +627,32 @@
       "tram"
     ],
     "homepage": "http://www.sncf.com/",
-    "lat": 47.1822,
-    "lon": 3.6282,
+    "lat": 47.3619,
+    "lon": 3.9054,
     "license": "https://transport.data.gouv.fr/datasets/horaires-sncf",
     "static": [
       "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
     ],
     "origin": "transitland:f-sncf~fr"
+  },
+  {
+    "id": "sched-fr-nice-agglobus-cavem",
+    "name": "Agglobus Cavem",
+    "operator": "Agglobus Cavem",
+    "country": "fr",
+    "city": "Nice",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.esterelcotedazur-lebus.fr/",
+    "lat": 43.4344,
+    "lon": 6.7541,
+    "license": "https://transport.data.gouv.fr/datasets/reseau-transport-urbain-le-bus",
+    "static": [
+      "https://www.esterelcotedazur-lebus.fr/uploads/gtfs/"
+    ],
+    "origin": "transitland:f-agglobus~cavem~fr"
   },
   {
     "id": "sched-fr-nimes-terre-de-provence-agglomeration",
@@ -610,8 +684,8 @@
       "bus"
     ],
     "homepage": "https://www.remi-centrevaldeloire.fr/infos-reseau-car-remi-41/",
-    "lat": 47.6651,
-    "lon": 1.5092,
+    "lat": 47.658,
+    "lon": 1.5129,
     "license": "https://transport.data.gouv.fr/datasets/remi-offre-theorique-mobilite-reseau-interurbain-regional",
     "static": [
       "https://data.centrevaldeloire.fr/api/explore/v2.1/catalog/datasets/offre-theorique-mobilite-remi/files/eeb5dcb26f8ef4bc4aedcae5193a9e8d"
@@ -630,13 +704,51 @@
       "tram"
     ],
     "homepage": "https://www.tao-mobilites.fr/",
-    "lat": 47.9065,
-    "lon": 1.9102,
+    "lat": 47.9063,
+    "lon": 1.9096,
     "license": "https://transport.data.gouv.fr/datasets/gtfs-netex-et-gtfs-rt-reseau-tao-orleans-metropole",
     "static": [
       "https://chouette.enroute.mobi/api/v1/datas/keolis_orleans.gtfs.zip"
     ],
     "origin": "transitland:f-keolis~orleans~fr"
+  },
+  {
+    "id": "sched-fr-paris-pass-thelle-bus",
+    "name": "Pass'Thelle Bus",
+    "operator": "Pass'Thelle Bus",
+    "country": "fr",
+    "city": "Paris",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.oise-mobilite.fr/pass-thelle-bus",
+    "lat": 49.17,
+    "lon": 2.2551,
+    "license": "https://transport.data.gouv.fr/datasets/donnees-theoriques-et-temps-reel-du-reseau-pass-thelle-bus-communaute-de-communes-thelloise",
+    "static": [
+      "https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=PASSTHELLE&dataFormat=GTFS&dataProfil=OPENDATA"
+    ],
+    "origin": "transitland:f-pass~thelle~bus~fr"
+  },
+  {
+    "id": "sched-fr-paris-sablons-bus",
+    "name": "Sablons Bus",
+    "operator": "Sablons Bus",
+    "country": "fr",
+    "city": "Paris",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.oise-mobilite.fr/",
+    "lat": 49.2327,
+    "lon": 2.1301,
+    "license": "https://transport.data.gouv.fr/datasets/donnees-theoriques-et-temps-reel-du-reseau-sablons-bus-communaute-de-communes-des-sablons",
+    "static": [
+      "https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=SABLONS&dataFormat=GTFS&dataProfil=OPENDATA"
+    ],
+    "origin": "transitland:f-sablons~bus~fr"
   },
   {
     "id": "sched-fr-saarbrucken-forbus",
@@ -1270,7 +1382,7 @@
       "bus"
     ],
     "homepage": "http://www.hirobus.co.jp/route-bus/index.html",
-    "lat": 34.3903,
+    "lat": 34.3902,
     "lon": 132.4624,
     "static": [
       "https://ajt-mobusta-gtfs.mcapps.jp/static/9/current_data.zip"
@@ -1706,8 +1818,8 @@
       "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/dbadfccc-670e-49b9-be77-c3f346ee3160/download/hokkaido_chuo.zip"
     ],
     "origin": "transitland:f-hokkaido~chuo~jp",
-    "lat": 43.1055,
-    "lon": 141.4087
+    "lat": 43.1078,
+    "lon": 141.4079
   },
   {
     "id": "sched-jp-sapporo-2",
@@ -1807,18 +1919,18 @@
     "city": "Luxembourg",
     "region": "europe",
     "modes": [
-      "tram",
+      "rail",
       "bus",
-      "rail"
+      "tram"
     ],
     "homepage": "https://www.luxtram.lu/",
     "license": "https://data.public.lu/en/datasets/horaires-et-arrets-des-transport-publics-gtfs/",
     "static": [
-      "https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261203-062736/gtfs-20261202-20270702.zip"
+      "https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261210-082335/gtfs-20261209-20270702.zip"
     ],
     "origin": "transitland:f-u0-openov~lu",
-    "lat": 49.6342,
-    "lon": 6.0918
+    "lat": 49.6306,
+    "lon": 6.0876
   },
   {
     "id": "sched-lv-riga-vivi",
@@ -2154,7 +2266,7 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://vegaaltatransportation.multiscreensite.com/",
+    "homepage": "https://www.vegaalta.pr.gov/",
     "lat": 18.4193,
     "lon": -66.3328,
     "static": [
@@ -2523,8 +2635,8 @@
       "https://dujpp.si/gtfs/dujpp-ijpp.zip"
     ],
     "origin": "transitland:f-ijpp~si",
-    "lat": 46.1595,
-    "lon": 15.0531
+    "lat": 46.1437,
+    "lon": 15.0758
   },
   {
     "id": "sched-us-abilene-abilene-citylink",
@@ -2735,8 +2847,8 @@
       "bus"
     ],
     "homepage": "https://www.mustbus.org/",
-    "lat": 38.6582,
-    "lon": -76.0662,
+    "lat": 38.6864,
+    "lon": -76.0717,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13663/dcsdct_gtfs.zip"
     ],
@@ -4285,8 +4397,8 @@
       "bus"
     ],
     "homepage": "https://parking.duke.edu/",
-    "lat": 36.0045,
-    "lon": -78.9407,
+    "lat": 36.0029,
+    "lon": -78.936,
     "static": [
       "https://duke.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
@@ -4465,8 +4577,8 @@
       "bus"
     ],
     "homepage": "https://www.fpst.org/177/Transit-Bus-Program",
-    "lat": 39.4866,
-    "lon": -118.7565,
+    "lat": 39.482,
+    "lon": -118.771,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13347/fpt_nv_gtfs.zip"
     ],
@@ -5002,8 +5114,8 @@
       "bus"
     ],
     "homepage": "http://opportunitylinkmt.org/north-central-montana-transit/",
-    "lat": 48.4816,
-    "lon": -109.7365,
+    "lat": 48.4832,
+    "lon": -109.6849,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13032/gtfs.zip"
     ],
@@ -5143,8 +5255,8 @@
       "bus"
     ],
     "homepage": "https://www.ashlandky.gov/residents/ashland_bus_system/index.php",
-    "lat": 38.4628,
-    "lon": -82.6466,
+    "lat": 38.4656,
+    "lon": -82.6438,
     "static": [
       "https://passio3.com/ashlandky/passioTransit/gtfs/google_transit.zip"
     ],
@@ -6493,7 +6605,7 @@
       "bus"
     ],
     "homepage": "https://www.valleymetro.net/",
-    "lat": 26.2041,
+    "lat": 26.2131,
     "lon": -98.1543,
     "static": [
       "https://gtfs.remix.com/lrgvdc___valley_metro_weslaco_tx_us.zip"
@@ -7299,8 +7411,8 @@
       "bus"
     ],
     "homepage": "https://goecat.com/",
-    "lat": 30.4467,
-    "lon": -87.2417,
+    "lat": 30.4468,
+    "lon": -87.2423,
     "static": [
       "https://passio3.com/ecat/passioTransit/gtfs/google_transit.zip"
     ],
@@ -8271,7 +8383,7 @@
     ],
     "origin": "transitland:f-9zep-siouxareametro~sd~us",
     "lat": 43.5437,
-    "lon": -96.7284
+    "lon": -96.7292
   },
   {
     "id": "sched-us-spartanburg-city-of-spartanburg",
@@ -9054,8 +9166,8 @@
       "bus"
     ],
     "homepage": "https://wacotransit.transloc.com/",
-    "lat": 31.5451,
-    "lon": -97.1346,
+    "lat": 31.5461,
+    "lon": -97.1329,
     "static": [
       "https://wacotransit.transloc.com/secure/admin/Reports/GTFSDownload.aspx"
     ],
@@ -9271,8 +9383,8 @@
       "bus"
     ],
     "homepage": "https://wcupa.transloc.com/",
-    "lat": 39.955,
-    "lon": -75.6019,
+    "lat": 39.9379,
+    "lon": -75.6046,
     "static": [
       "https://wcupa.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
