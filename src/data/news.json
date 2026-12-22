@@ -1,5 +1,75 @@
 [
   {
+    "id": "mbta-january-construction-2026-12-16",
+    "date": "2026-12-16",
+    "title": "MBTA reminds riders of January construction on Green and Red lines",
+    "summary": "Green Line service is suspended between North Station and Babcock Street (B), Kenmore (C and D) and Heath Street (E) on 9-10 and 16-24 January, with free shuttle buses. Red Line tunnel inspections on 30-31 January replace trains between Alewife and Kendall/MIT with free shuttle buses.",
+    "url": "https://www.mbta.com/news/2026-12-16/reminder-upcoming-january-mbta-construction-work-improve-service-and-reliability",
+    "sourceIds": ["us-boston-mbta"],
+    "country": "us",
+    "kind": "closure"
+  },
+  {
+    "id": "bart-holiday-schedule-2026-12-17",
+    "date": "2026-12-17",
+    "title": "BART runs Sunday service on Christmas and New Year's, with extended late-night service on New Year's Eve",
+    "summary": "Trains follow a Sunday schedule (8am to midnight) on Christmas and New Year's Day, with extended late-night service on New Year's Eve.",
+    "url": "https://www.bart.gov/news/articles/2026/news20261217",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "timetable_change"
+  },
+  {
+    "id": "cta-state-lake-weekend-reroutes-2026-12-17",
+    "date": "2026-12-17",
+    "title": "CTA Loop Elevated reroutes and station closures on December 19-20 for State/Lake reconstruction",
+    "summary": "Adams/Wabash, Washington/Wabash and Clark/Lake Loop Elevated stations close from about 2 a.m. Saturday 19 December to 8 a.m. Sunday 20 December. Orange, Brown, Green and Pink trains are rerouted.",
+    "url": "https://www.transitchicago.com/weekend-loop-elevated-reroutes-and-station-closures-due-to-the-statelake-station-reconstruction/",
+    "sourceIds": ["us-chicago-cta"],
+    "country": "us",
+    "kind": "closure"
+  },
+  {
+    "id": "irish-rail-dart-kilcock-railway-order-2026-12-15",
+    "date": "2026-12-15",
+    "title": "Railway Order lodged to extend DART+ to Kilcock and build a new DART depot",
+    "summary": "Iarnród Éireann applied to An Coimisiún Pleanála for the DART+ West extension to Kilcock, a second Maynooth-Kilcock track and a depot for up to 750 carriages. Completion is targeted for 2032, subject to approval and funding.",
+    "url": "https://www.irishrail.ie/en-ie/news/dart-depot-railway-order",
+    "sourceIds": ["ie-irish-rail"],
+    "country": "ie",
+    "kind": "network_change"
+  },
+  {
+    "id": "irish-rail-new-timetable-2026-12-11",
+    "date": "2026-12-11",
+    "title": "Iarnród Éireann new timetable starts Sunday 13 December",
+    "summary": "The autumn timetable ends, with an additional three trains daily stopping at Portlaoise and two at Thurles. Alterations for Maynooth line services at Drumcondra remain in place because of a bridge defect.",
+    "url": "https://www.irishrail.ie/en-ie/news/reminded-new-timetable-from-13th-december",
+    "sourceIds": ["ie-irish-rail"],
+    "country": "ie",
+    "kind": "timetable_change"
+  },
+  {
+    "id": "cta-tower-17-track-replacement-2026-12-11",
+    "date": "2026-12-11",
+    "title": "CTA replaces track at Tower 17 south of the Loop, suspending Orange and Green Line service December 12-14",
+    "summary": "From 4 a.m. Saturday 12 December to 2 a.m. Monday 14 December, Green Line rail is suspended between the Loop and 35th-Bronzeville-IIT and Orange Line rail between the Loop and Halsted. Shuttle buses run.",
+    "url": "https://www.transitchicago.com/cta-to-improve-orange-and-green-line-service-by-replacing-track-south-of-the-loop/",
+    "sourceIds": ["us-chicago-cta"],
+    "country": "us",
+    "kind": "closure"
+  },
+  {
+    "id": "bart-yellow-line-single-tracking-2026-12-11",
+    "date": "2026-12-11",
+    "title": "BART late-night Yellow Line single tracking continues January 6-8",
+    "summary": "Late-night work in Contra Costa County for the Digital Railway reduces service to one track, with the next work dates 6 to 8 January 2027.",
+    "url": "https://www.bart.gov/news/articles/2026/news20260902",
+    "sourceIds": ["us-sf-bart"],
+    "country": "us",
+    "kind": "timetable_change"
+  },
+  {
     "id": "cta-logan-square-canopy-2026-12-10",
     "date": "2026-12-10",
     "title": "CTA breaks ground on new Blue Line Logan Square station canopy",
@@ -398,25 +468,5 @@
     "sourceIds": ["us-sf-bart"],
     "country": "us",
     "kind": "timetable_change"
-  },
-  {
-    "id": "mbta-orange-line-55mph-2026-10-18",
-    "date": "2026-10-18",
-    "title": "Orange Line speeds increased to 55 MPH between Assembly and North Station",
-    "summary": "Trains can now run at up to 55 MPH in both directions between Assembly and North Station.",
-    "url": "https://www.mbta.com/news/2026-10-18/mbta-orange-line-speeds-increased-55-mph-between-assembly-station-and-north-station",
-    "sourceIds": ["us-boston-mbta"],
-    "country": "us",
-    "kind": "network_change"
-  },
-  {
-    "id": "mbta-november-construction-2026-10-16",
-    "date": "2026-10-16",
-    "title": "MBTA outlines November construction: Green Line signals, accessibility, Red Line prep",
-    "summary": "November work includes Green Line tunnel signal upgrades, accessibility improvements, switch work near Wonderland, Red Line signal prep and Commuter Rail improvements.",
-    "url": "https://www.mbta.com/news/2026-10-16/mbta-continues-modernizing-and-investing-improve-reliability-accessibility-and-more",
-    "sourceIds": ["us-boston-mbta"],
-    "country": "us",
-    "kind": "network_change"
   }
 ]
