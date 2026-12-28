@@ -29,8 +29,8 @@
       "rail"
     ],
     "homepage": "https://www.bdz.bg/",
-    "lat": 42.7099,
-    "lon": 24.3444,
+    "lat": 42.7122,
+    "lon": 24.331,
     "static": [
       "https://jbb.ghsq.de/gtfs/bg-bdz.gtfs.zip"
     ],
@@ -54,6 +54,24 @@
       "https://dados.mobilidade.rio/gtfs/schedule"
     ],
     "origin": "transitland:f-rioonibus~br"
+  },
+  {
+    "id": "sched-br-fortaleza-empresa-de-transporte-urbano-de-fortaleza",
+    "name": "Empresa de Transporte Urbano de Fortaleza",
+    "operator": "Empresa de Transporte Urbano de Fortaleza",
+    "country": "br",
+    "city": "Fortaleza",
+    "region": "latam",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.etufor.ce.gov.br/",
+    "static": [
+      "https://dados.fortaleza.ce.gov.br/dataset/d6f1e64c-aca3-4867-8f39-53b7c9c2d211/resource/7058bfbe-5ba2-45f4-9a91-af1508a7c05b/download"
+    ],
+    "origin": "transitland:f-etufor~ce~br",
+    "lat": -3.7805,
+    "lon": -38.5465
   },
   {
     "id": "sched-ca-chicoutimi-societe-de-transport-du-saguenay",
@@ -83,12 +101,30 @@
       "bus"
     ],
     "homepage": "https://coldlake.com/en/live/transit.aspx",
-    "lat": 54.4279,
+    "lat": 54.4185,
     "lon": -110.2051,
     "static": [
       "https://clt.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
     "origin": "transitland:f-coldlake~ab~ca"
+  },
+  {
+    "id": "sched-ca-hamilton-brantford-transit",
+    "name": "Brantford Transit",
+    "operator": "Brantford Transit",
+    "country": "ca",
+    "city": "Hamilton",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.brantford.ca/en/transportation/brantford-transit.aspx",
+    "lat": 43.1508,
+    "lon": -80.2644,
+    "static": [
+      "https://bt.mapstrat.com/current/google_transit.zip"
+    ],
+    "origin": "transitland:f-brantford~on~ca"
   },
   {
     "id": "sched-ca-hinton-hinton-transit",
@@ -101,12 +137,30 @@
       "bus"
     ],
     "homepage": "http://www.hinton.ca/259/Transportation-Transit",
-    "lat": 53.3989,
-    "lon": -117.5737,
+    "lat": 53.4027,
+    "lon": -117.5718,
     "static": [
       "http://www.hinton.ca/DocumentCenter/View/4738"
     ],
     "origin": "transitland:f-hinton~ca"
+  },
+  {
+    "id": "sched-ca-jasper-jasper-transit",
+    "name": "Jasper Transit",
+    "operator": "Jasper Transit",
+    "country": "ca",
+    "city": "Jasper",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.jasper-alberta.ca/p/transit",
+    "lat": 52.8793,
+    "lon": -118.0828,
+    "static": [
+      "https://passio3.com/jaspercan/passioTransit/gtfs/google_transit.zip"
+    ],
+    "origin": "transitland:f-jasper~ab~ca"
   },
   {
     "id": "sched-ca-london-middlesex-county-connect",
@@ -219,6 +273,25 @@
     "lon": -79.0222
   },
   {
+    "id": "sched-ca-trois-rivieres-societe-de-transport-de-trois-rivieres",
+    "name": "Société de transport de Trois-Rivières",
+    "operator": "Société de transport de Trois-Rivières",
+    "country": "ca",
+    "city": "Trois-Rivières",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://sttr.qc.ca/",
+    "lat": 46.3576,
+    "lon": -72.5737,
+    "license": "https://www.donneesquebec.ca/recherche/dataset/transport-sts/resource/b7f43b2a-2557-4e3b-ba12-5a5c6d4de5b1",
+    "static": [
+      "https://www.donneesquebec.ca/recherche/dataset/a2d3c9de-4045-41e3-b2ea-5bb64bd8c50f/resource/71d94f75-5a36-4789-b581-a21d49dcd5f5/download"
+    ],
+    "origin": "transitland:f-societe~de~transport~de~trois~rivieres"
+  },
+  {
     "id": "sched-ca-windsor-kings-transit-authority",
     "name": "Kings Transit Authority",
     "operator": "Kings Transit Authority",
@@ -254,6 +327,46 @@
     "origin": "transitland:f-whitemountainapachetribe~az~us"
   },
   {
+    "id": "sched-cz-pardubice-dopravni-podnik-mest-liberce-a-jablonce-nad-nisou-a-s",
+    "name": "Dopravní podnik měst Liberce a Jablonce nad Nisou, a.s.",
+    "operator": "Dopravní podnik měst Liberce a Jablonce nad Nisou, a.s.",
+    "country": "cz",
+    "city": "Pardubice",
+    "region": "europe",
+    "modes": [
+      "bus",
+      "tram"
+    ],
+    "homepage": "https://dpmlj.cz/",
+    "license": "https://motis.obehy.cz/get-feeds/",
+    "static": [
+      "https://motis.obehy.cz/get-feeds/cz-jdf-filtered-gtfs.zip"
+    ],
+    "origin": "transitland:f-jdf~cz",
+    "lat": 49.8514,
+    "lon": 15.3396
+  },
+  {
+    "id": "sched-cz-pardubice-regiojet-a-s",
+    "name": "RegioJet a.s.",
+    "operator": "RegioJet a.s.",
+    "country": "cz",
+    "city": "Pardubice",
+    "region": "europe",
+    "modes": [
+      "rail",
+      "bus"
+    ],
+    "homepage": "https://regiojet.cz/",
+    "license": "https://motis.obehy.cz/get-feeds/",
+    "static": [
+      "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs.zip"
+    ],
+    "origin": "transitland:f-czptt~cz",
+    "lat": 49.9077,
+    "lon": 15.0786
+  },
+  {
     "id": "sched-cz-prague-regiojet-a-s",
     "name": "RegioJet a.s.",
     "operator": "RegioJet a.s.",
@@ -269,8 +382,8 @@
       "https://data.jr.ggu.cz/results/latest/CZPTT_GTFS.zip"
     ],
     "origin": "transitland:f-czptt~cz",
-    "lat": 49.9095,
-    "lon": 15.0486
+    "lat": 49.9297,
+    "lon": 15.025
   },
   {
     "id": "sched-fr-ajaccio-u-vagabondu",
@@ -302,8 +415,8 @@
       "bus"
     ],
     "homepage": "https://www.corolis.fr/",
-    "lat": 49.4324,
-    "lon": 2.0893,
+    "lat": 49.4327,
+    "lon": 2.089,
     "license": "https://transport.data.gouv.fr/datasets/donnees-theoriques-et-temps-reel-du-reseau-corolis-urbain-communaute-dagglomeration-du-beauvaisis",
     "static": [
       "https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=COROLIS_URB&dataFormat=GTFS&dataProfil=OPENDATA"
@@ -322,7 +435,7 @@
     ],
     "homepage": "https://www.oise-mobilite.fr/",
     "lat": 49.4268,
-    "lon": 2.0846,
+    "lon": 2.0845,
     "license": "https://transport.data.gouv.fr/datasets/donnees-theoriques-et-temps-reel-du-reseau-corolis-interurbain-communaute-dagglomeration-du-beauvaisis",
     "static": [
       "https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=COROLIS_INT&dataFormat=GTFS&dataProfil=OPENDATA"
@@ -416,8 +529,8 @@
       "bus"
     ],
     "homepage": "https://transports.hautsdefrance.fr/",
-    "lat": 50.4157,
-    "lon": 2.4687,
+    "lat": 50.4087,
+    "lon": 2.4809,
     "license": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-gtfs-du-reseau-routier-regional-de-transport-interurbain-62-pas-de-calais-1",
     "static": [
       "https://geocatalogue.hautsdefrance.fr/gtfs/RHDF_GTFS_COM_62.zip"
@@ -454,7 +567,7 @@
     "modes": [
       "bus"
     ],
-    "homepage": "http://www.resalp.fr/",
+    "homepage": "http://www.autocars-resalp.com/lignes-horaires/navettes-station-2-alpes",
     "lat": 45.01,
     "lon": 6.1231,
     "license": "https://transport.data.gouv.fr/datasets/gtfs-les-2alpes-saison-hiver-2025-2026",
@@ -531,7 +644,7 @@
       "bus"
     ],
     "homepage": "http://www.giro.ca/",
-    "lat": 47.872,
+    "lat": 47.8732,
     "lon": -3.5823,
     "license": "https://transport.data.gouv.fr/datasets/tbk-offre-theorique-et-temps-reel-du-reseau-de-transports-du-pays-de-quimperle",
     "static": [
@@ -627,8 +740,8 @@
       "tram"
     ],
     "homepage": "http://www.sncf.com/",
-    "lat": 47.3619,
-    "lon": 3.9054,
+    "lat": 47.3145,
+    "lon": 3.9793,
     "license": "https://transport.data.gouv.fr/datasets/horaires-sncf",
     "static": [
       "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
@@ -646,13 +759,51 @@
       "bus"
     ],
     "homepage": "https://www.esterelcotedazur-lebus.fr/",
-    "lat": 43.4344,
-    "lon": 6.7541,
+    "lat": 43.4347,
+    "lon": 6.7494,
     "license": "https://transport.data.gouv.fr/datasets/reseau-transport-urbain-le-bus",
     "static": [
       "https://www.esterelcotedazur-lebus.fr/uploads/gtfs/"
     ],
     "origin": "transitland:f-agglobus~cavem~fr"
+  },
+  {
+    "id": "sched-fr-nimes-mont-en-bus",
+    "name": "MONT'EN BUS",
+    "operator": "MONT'EN BUS",
+    "country": "fr",
+    "city": "Nîmes",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.voyages-arnaud.com/reseaux/montenbus/lignes-regulieres",
+    "lat": 44.0324,
+    "lon": 4.9897,
+    "license": "https://transport.data.gouv.fr/datasets/reseau-de-transport-monten-bus",
+    "static": [
+      "https://www.datasud.fr/fr/dataset/datasets/4680/resource/6527/download/"
+    ],
+    "origin": "transitland:f-monten~bus~fr"
+  },
+  {
+    "id": "sched-fr-nimes-sorg-en-bus",
+    "name": "SORG'EN BUS",
+    "operator": "SORG'EN BUS",
+    "country": "fr",
+    "city": "Nîmes",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.voyages-arnaud.com/reseaux/sorgenbus/lignes-regulieres",
+    "lat": 44.0046,
+    "lon": 4.8745,
+    "license": "https://transport.data.gouv.fr/datasets/reseau-de-transport-sorgen-bus",
+    "static": [
+      "https://www.datasud.fr/fr/dataset/datasets/4681/resource/6528/download/"
+    ],
+    "origin": "transitland:f-sorgen~bus~fr"
   },
   {
     "id": "sched-fr-nimes-terre-de-provence-agglomeration",
@@ -683,8 +834,8 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.remi-centrevaldeloire.fr/infos-reseau-car-remi-41/",
-    "lat": 47.658,
+    "homepage": "https://berry_ldt.maxtrip.fr/",
+    "lat": 47.6587,
     "lon": 1.5129,
     "license": "https://transport.data.gouv.fr/datasets/remi-offre-theorique-mobilite-reseau-interurbain-regional",
     "static": [
@@ -724,7 +875,7 @@
     ],
     "homepage": "https://www.oise-mobilite.fr/pass-thelle-bus",
     "lat": 49.17,
-    "lon": 2.2551,
+    "lon": 2.2543,
     "license": "https://transport.data.gouv.fr/datasets/donnees-theoriques-et-temps-reel-du-reseau-pass-thelle-bus-communaute-de-communes-thelloise",
     "static": [
       "https://api.oisemob.cityway.fr/dataflow/offre-tc/download?provider=PASSTHELLE&dataFormat=GTFS&dataProfil=OPENDATA"
@@ -742,7 +893,7 @@
       "bus"
     ],
     "homepage": "https://www.oise-mobilite.fr/",
-    "lat": 49.2327,
+    "lat": 49.2323,
     "lon": 2.1301,
     "license": "https://transport.data.gouv.fr/datasets/donnees-theoriques-et-temps-reel-du-reseau-sablons-bus-communaute-de-communes-des-sablons",
     "static": [
@@ -788,6 +939,25 @@
     "origin": "transitland:f-tedbus~draguignan~fr"
   },
   {
+    "id": "sched-fr-toulon-oz-car",
+    "name": "Oz'car",
+    "operator": "Oz'car",
+    "country": "fr",
+    "city": "Toulon",
+    "region": "europe",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.groupe-beltrame.com/",
+    "license": "https://transport.data.gouv.fr/datasets/ozcar-navette-intercommunale",
+    "static": [
+      "https://api.pysae.com/api/v4/groups/lr-coeurduvar/gtfs/pub"
+    ],
+    "origin": "transitland:f-ozcar~fr",
+    "lat": 43.3764,
+    "lon": 6.2423
+  },
+  {
     "id": "sched-fr-tours-azalys-blois",
     "name": "Azalys (Blois)",
     "operator": "Azalys (Blois)",
@@ -823,8 +993,8 @@
       "https://data.tours-metropole.fr/api/v2/catalog/datasets/horaires-temps-reel-gtfsrt-reseau-filbleu-tmvl/alternative_exports/filbleu_gtfszip"
     ],
     "origin": "transitland:f-filbleu~tours~fr",
-    "lat": 47.3894,
-    "lon": 0.6894
+    "lat": 47.3892,
+    "lon": 0.6897
   },
   {
     "id": "sched-fr-transdev",
@@ -889,14 +1059,14 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.ccserreponcon.com/infos-pratiques/transports-collectifs",
+    "homepage": "https://www.vai-serreponcon.fr/",
     "lat": 44.517,
     "lon": 6.5528,
-    "license": "https://transport.data.gouv.fr/datasets/navettes-stations-hiver-2024-2025-reseau-vai",
+    "license": "https://transport.data.gouv.fr/datasets/navettes-stations-hiver-2025-2026-reseau-vai",
     "static": [
-      "https://www.data.gouv.fr/api/1/datasets/r/4d976a6e-2dcf-40e5-9bdb-5bc3c52325aa"
+      "https://www.data.gouv.fr/api/1/datasets/r/1a2f2d8d-23c5-4158-a927-adac9e8c576e"
     ],
-    "origin": "transitland:f-va~navettes~hivernales~fr"
+    "origin": "transitland:f-vai~stations~hiver~fr"
   },
   {
     "id": "sched-gr-thessaloniki-thessaloniki-transport-authority",
@@ -1919,14 +2089,14 @@
     "city": "Luxembourg",
     "region": "europe",
     "modes": [
-      "rail",
       "bus",
+      "rail",
       "tram"
     ],
     "homepage": "https://www.luxtram.lu/",
     "license": "https://data.public.lu/en/datasets/horaires-et-arrets-des-transport-publics-gtfs/",
     "static": [
-      "https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261210-082335/gtfs-20261209-20270702.zip"
+      "https://download.data.public.lu/resources/horaires-et-arrets-des-transport-publics-gtfs/20261224-060736/gtfs-20261223-20270702.zip"
     ],
     "origin": "transitland:f-u0-openov~lu",
     "lat": 49.6306,
@@ -2069,13 +2239,13 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://aguada.gov.pr/",
-    "static": [
-      "https://aguada.gov.pr/wp-content/uploads/2026/01/Aguada_pr_gtfs.zip"
-    ],
-    "origin": "transitland:f-municipality~of~aguada~pr~us",
+    "homepage": "https://www.pr.gov/directorio-municipos/aguada",
     "lat": 18.3805,
-    "lon": -67.1879
+    "lon": -67.1879,
+    "static": [
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11791/Aguada_GTFS_2026-03-30.zip"
+    ],
+    "origin": "transitland:f-municipality~of~aguada~pr~us"
   },
   {
     "id": "sched-pr-mayaguez-municipality-of-anasco",
@@ -2145,7 +2315,7 @@
     "lat": 18.2025,
     "lon": -67.1233,
     "static": [
-      "https://irp.cdn-website.com/9a5ad2c1/files/uploaded/Nov25_Feed.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/MAYAGUEZ.zip"
     ],
     "origin": "transitland:f-municipalityofmayaguez~pr~us"
   },
@@ -2239,6 +2409,24 @@
     "origin": "transitland:f-municipalityoforocovis~pr~us"
   },
   {
+    "id": "sched-pr-ponce-municipality-of-villalba",
+    "name": "Municipality of Villalba",
+    "operator": "Municipality of Villalba",
+    "country": "pr",
+    "city": "Ponce",
+    "region": "latam",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.facebook.com/munvillalbapr",
+    "lat": 18.1216,
+    "lon": -66.4924,
+    "static": [
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/VillalbaGTFS2026.zip"
+    ],
+    "origin": "transitland:f-municipalityofvillalba~pr~us"
+  },
+  {
     "id": "sched-pr-ponce-municipality-of-yauco",
     "name": "Municipality of Yauco",
     "operator": "Municipality of Yauco",
@@ -2252,7 +2440,7 @@
     "lat": 18.0437,
     "lon": -66.8594,
     "static": [
-      "https://irp.cdn-website.com/e5e76d6f/files/uploaded/routes_1.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/YAUCOGTFS2026.zip"
     ],
     "origin": "transitland:f-municipalityofyauco~pr~us"
   },
@@ -2288,7 +2476,7 @@
     "lat": 18.4164,
     "lon": -66.0599,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/SANJUANGTFS.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/SanJuanGTFS2026.zip"
     ],
     "origin": "transitland:f-cityofsanjuan~pr~us"
   },
@@ -2306,7 +2494,7 @@
     "lat": 18.2291,
     "lon": -66.0387,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13083/False.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/CAGUASGTFS2026.zip"
     ],
     "origin": "transitland:f-municipalityofcaguas~pr~us"
   },
@@ -2360,7 +2548,7 @@
     "lat": 18.4369,
     "lon": -66.1381,
     "static": [
-      "https://irp.cdn-website.com/9d80bc33/files/uploaded/CAT_GTFS_JAN26-c26dcabb.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/16014/CAT.zip"
     ],
     "origin": "transitland:f-municipalityofcatano~pr~us"
   },
@@ -2414,7 +2602,7 @@
     "lat": 18.3402,
     "lon": -66.3071,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/COROZALGTFS.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/CorozalGTFS2026.zip"
     ],
     "origin": "transitland:f-municipalityofcorozal~pr~us"
   },
@@ -2432,7 +2620,7 @@
     "lat": 18.4586,
     "lon": -66.2712,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/DoradoGTFS.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/DORADOGTFS2026.zip"
     ],
     "origin": "transitland:f-municipalityofdorado~pr~us"
   },
@@ -2572,11 +2760,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.toabaja.com/",
+    "homepage": "https://toabaja.com/transporte-colectivo-de-toa-baja/",
     "lat": 18.4336,
     "lon": -66.202,
     "static": [
-      "https://www.toabaja.com/wp-content/uploads/2024/08/GTFS-Files.zip"
+      "https://toabaja.com/wp-content/uploads/2026/10/gtfs-toa-baja-2026-2027.zip"
     ],
     "origin": "transitland:f-municipio~de~toa~baja~pr~us"
   },
@@ -2635,8 +2823,8 @@
       "https://dujpp.si/gtfs/dujpp-ijpp.zip"
     ],
     "origin": "transitland:f-ijpp~si",
-    "lat": 46.1437,
-    "lon": 15.0758
+    "lat": 46.1716,
+    "lon": 14.9901
   },
   {
     "id": "sched-us-abilene-abilene-citylink",
@@ -3092,11 +3280,11 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://jhm.transloc.com/",
+    "homepage": "https://jhfre.jhu.edu/ts/transportation/shuttle-services/",
     "lat": 39.3002,
     "lon": -76.5978,
     "static": [
-      "https://jhm.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
+      "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs.zip"
     ],
     "origin": "transitland:f-jhm~md~us"
   },
@@ -3189,6 +3377,24 @@
       "https://rapid.nationalrtap.org//GTFSFileManagement/UserUploadFiles/13158/Bata.zip"
     ],
     "origin": "transitland:f-branchareatransitauthority~mi~us"
+  },
+  {
+    "id": "sched-us-baytown-harris-county-transit",
+    "name": "Harris County Transit",
+    "operator": "Harris County Transit",
+    "country": "us",
+    "city": "Baytown",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://transit.harriscountytx.gov/",
+    "lat": 29.7829,
+    "lon": -95.0475,
+    "static": [
+      "https://passio3.com/harrisco/passioTransit/gtfs/google_transit.zip"
+    ],
+    "origin": "transitland:f-harriscountytransit~tx~us"
   },
   {
     "id": "sched-us-beaumont-city-of-beaumont",
@@ -3327,8 +3533,8 @@
       "bus"
     ],
     "homepage": "http://www.estransit.com/",
-    "lat": 37.641,
-    "lon": -118.9845,
+    "lat": 37.6419,
+    "lon": -118.9748,
     "static": [
       "https://data.trilliumtransit.com/gtfs/easternsierra-ca-us/easternsierra-ca-us.zip"
     ],
@@ -3381,7 +3587,7 @@
     ],
     "homepage": "https://www.boisestate.edu/publicsafety-transportation",
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13745/boisestate_gtfs.zip"
+      "https://s3.amazonaws.com/etatransit.gtfs/boisestate.etaspot.net/gtfs.zip"
     ],
     "origin": "transitland:f-boisestateuniversity~id~us",
     "lat": 43.6039,
@@ -3404,6 +3610,24 @@
       "https://bc.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
     "origin": "transitland:f-bc~ma~us"
+  },
+  {
+    "id": "sched-us-boston-lexpress",
+    "name": "Lexpress",
+    "operator": "Lexpress",
+    "country": "us",
+    "city": "Boston",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.lexingtonma.gov/365/Lexpress",
+    "lat": 42.4451,
+    "lon": -71.2167,
+    "static": [
+      "https://passio3.com/lexpress/passioTransit/gtfs/google_transit.zip"
+    ],
+    "origin": "transitland:f-lexpress~lexington~ma"
   },
   {
     "id": "sched-us-boulder-home-james-transportation",
@@ -3435,7 +3659,7 @@
     ],
     "homepage": "https://www.theliftwp.com/",
     "lat": 39.9294,
-    "lon": -105.7943,
+    "lon": -105.7937,
     "static": [
       "https://theliftwp.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
@@ -3511,7 +3735,7 @@
     ],
     "origin": "transitland:f-c815-streamlinetransit~mt~us",
     "lat": 45.6861,
-    "lon": -111.0667
+    "lon": -111.0661
   },
   {
     "id": "sched-us-brazos-transit-district",
@@ -3651,7 +3875,7 @@
     "lat": 45.9982,
     "lon": -112.5211,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11487/butte_mt_gtfs.zip"
+      "https://feeds.gtfsx.com/butte-silver-bow/gtfs.zip"
     ],
     "origin": "transitland:f-silverbowcounty~mt~us"
   },
@@ -3817,6 +4041,24 @@
     "origin": "transitland:f-oglalasiouxtribe~sd~us"
   },
   {
+    "id": "sched-us-charleston-tri-river-transit",
+    "name": "Tri River Transit",
+    "operator": "Tri River Transit",
+    "country": "us",
+    "city": "Charleston",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://tririver.org/",
+    "lat": 38.2246,
+    "lon": -82.0186,
+    "static": [
+      "https://passio3.com/tririver/passioTransit/gtfs/google_transit.zip"
+    ],
+    "origin": "transitland:f-tririver~wv~us"
+  },
+  {
     "id": "sched-us-cherokee-county-transit",
     "name": "Cherokee County Transit",
     "operator": "Cherokee County Transit",
@@ -3948,13 +4190,66 @@
     "modes": [
       "bus"
     ],
-    "homepage": "https://www.cityofliberal.org/",
+    "homepage": "https://www.cityofliberal.org/208/City-Bus",
     "lat": 37.0461,
     "lon": -100.924,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11606/google_transit(2).zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11606/google_transit.zip"
     ],
     "origin": "transitland:f-cityofliberal~ks~us"
+  },
+  {
+    "id": "sched-us-city-of-west-plains-transit",
+    "name": "City of West Plains Transit",
+    "operator": "City of West Plains Transit",
+    "country": "us",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://westplains.gov/departments/transportation/transit/",
+    "lat": 36.7304,
+    "lon": -91.8654,
+    "static": [
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13638/wpts_mo_gtfs.zip"
+    ],
+    "origin": "transitland:f-westplains~mo~us"
+  },
+  {
+    "id": "sched-us-clarksburg-central-west-virginia-transit-authority",
+    "name": "Central West Virginia Transit Authority",
+    "operator": "Central West Virginia Transit Authority",
+    "country": "us",
+    "city": "Clarksburg",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.centrabus.com/",
+    "lat": 39.282,
+    "lon": -80.3325,
+    "static": [
+      "https://centrabus.com/centra_google_transit.zip"
+    ],
+    "origin": "transitland:f-centra~wv~us"
+  },
+  {
+    "id": "sched-us-clarksburg-here-and-there-transit",
+    "name": "Here & There Transit",
+    "operator": "Here & There Transit",
+    "country": "us",
+    "city": "Clarksburg",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://hereandtheretransit.com/",
+    "lat": 39.153,
+    "lon": -80.0384,
+    "static": [
+      "https://hereandtheretransit.com/GTFS/HereThereGTFS.zip"
+    ],
+    "origin": "transitland:f-hereandtheretransit~wv~us"
   },
   {
     "id": "sched-us-clarksville-clarksville-transit-system",
@@ -4058,9 +4353,27 @@
     "lat": 45.6966,
     "lon": -121.5338,
     "static": [
-      "https://oregon-gtfs.trilliumtransit.com/gtfs_data/hoodriver-or-us/hoodriver-or-us--flex-v2.zip"
+      "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs.zip"
     ],
-    "origin": "transitland:f-hoodriver~or~us~flex"
+    "origin": "transitland:f-c21-hoodriver~or~us"
+  },
+  {
+    "id": "sched-us-columbia-fairfield-county-transit-system",
+    "name": "Fairfield County Transit System",
+    "operator": "Fairfield County Transit System",
+    "country": "us",
+    "city": "Columbia",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.fairfieldsc.com/departments/transit-system",
+    "lat": 34.3716,
+    "lon": -81.0866,
+    "static": [
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/12074/FCTS_GTFS.zip"
+    ],
+    "origin": "transitland:f-fairfieldcounty~sc~us"
   },
   {
     "id": "sched-us-columbus-lee-russell-council-of-governments",
@@ -4328,7 +4641,7 @@
     "lat": 37.7582,
     "lon": -100.0191,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13106/DodgeCity_GTFS(1).zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11859/DodgeCity_GTFS.zip"
     ],
     "origin": "transitland:f-cityofdodgecity~ks~us"
   },
@@ -4496,6 +4809,24 @@
     "origin": "transitland:f-kabs~in~us"
   },
   {
+    "id": "sched-us-evanston-northwestern-university",
+    "name": "Northwestern University",
+    "operator": "Northwestern University",
+    "country": "us",
+    "city": "Evanston",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://www.northwestern.edu/transportation-parking/shuttles/",
+    "lat": 42.0536,
+    "lon": -87.6776,
+    "static": [
+      "https://northwestern.tripshot.com/v1/gtfs.zip"
+    ],
+    "origin": "transitland:f-northwestern~university~il~us"
+  },
+  {
     "id": "sched-us-evanston-village-of-norridge",
     "name": "Village of Norridge",
     "operator": "Village of Norridge",
@@ -4601,6 +4932,24 @@
     "origin": "transitland:f-land~to~air~mn~us",
     "lat": 44.1621,
     "lon": -93.3419
+  },
+  {
+    "id": "sched-us-fayetteville-eureka-springs-transit",
+    "name": "Eureka Springs Transit",
+    "operator": "Eureka Springs Transit",
+    "country": "us",
+    "city": "Fayetteville",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "http://www.eurekatrolley.org/",
+    "lat": 36.3984,
+    "lon": -93.7365,
+    "static": [
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/16019/EurekaSprings_AR_GTFS.zip"
+    ],
+    "origin": "transitland:f-eureka~springs~ak~us"
   },
   {
     "id": "sched-us-fayetteville-university-of-arkansas",
@@ -4848,7 +5197,7 @@
     "lat": 38.1997,
     "lon": -84.8618,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/7604/GTFS_FrankfortTransit_2024.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/7604/frankfort_ky_gtfs(1).zip"
     ],
     "origin": "transitland:f-cityoffrankfort~ky~us"
   },
@@ -5960,7 +6309,7 @@
     "lat": 34.609,
     "lon": -98.4134,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11612/google_transit.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11612/google_transitlats.zip"
     ],
     "origin": "transitland:f-cityoflawton~ok~us"
   },
@@ -6246,8 +6595,8 @@
       "bus"
     ],
     "homepage": "https://www.cityofcalabasas.com/government/public-works/transportation-transit/public-transit-services",
-    "lat": 34.1451,
-    "lon": -118.6473,
+    "lat": 34.1453,
+    "lon": -118.648,
     "static": [
       "https://calabasas.tripshot.com/v1/gtfs.zip"
     ],
@@ -6396,6 +6745,24 @@
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/12040/OPB_KY_GTFS.zip"
     ],
     "origin": "transitland:f-cityoflagrange~ky~us"
+  },
+  {
+    "id": "sched-us-louisville-transit-authority-of-central-kentucky",
+    "name": "Transit Authority of Central Kentucky",
+    "operator": "Transit Authority of Central Kentucky",
+    "country": "us",
+    "city": "Louisville",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://tacktransit.org/",
+    "static": [
+      "https://tacktransit.org/zips/TACK_Gold_Route_GTFS.zip"
+    ],
+    "origin": "transitland:f-tack~ky~us",
+    "lat": 37.892,
+    "lon": -85.9592
   },
   {
     "id": "sched-us-lubbock-spartan-public-transportation",
@@ -6606,7 +6973,7 @@
     ],
     "homepage": "https://www.valleymetro.net/",
     "lat": 26.2131,
-    "lon": -98.1543,
+    "lon": -98.1566,
     "static": [
       "https://gtfs.remix.com/lrgvdc___valley_metro_weslaco_tx_us.zip"
     ],
@@ -6712,12 +7079,12 @@
       "bus"
     ],
     "homepage": "https://www.moabcity.gov/615/Moab-Area-Transit",
-    "static": [
-      "https://downtowner-gtfs.s3.us-east-1.amazonaws.com/moab/gtfs.zip"
-    ],
-    "origin": "transitland:f-moab~area~transit~ut~us",
     "lat": 38.5749,
-    "lon": -109.5509
+    "lon": -109.5509,
+    "static": [
+      "https://gtfs.remix.com/moab-area-transit-downtown-route.zip"
+    ],
+    "origin": "transitland:f-moab~area~transit~ut~us"
   },
   {
     "id": "sched-us-modesto-city-of-escalon-etrans",
@@ -7660,8 +8027,8 @@
       "bus"
     ],
     "homepage": "https://www.quincyil.gov/Community/Quincy-Transportation/Quincy-Transit",
-    "lat": 39.9332,
-    "lon": -91.3907,
+    "lat": 39.9331,
+    "lon": -91.391,
     "static": [
       "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13050/qtl_il_gtf.zip"
     ],
@@ -7683,8 +8050,8 @@
       "https://kenoshatransit.com/gtfs"
     ],
     "origin": "transitland:f-kenosha~wi~us",
-    "lat": 42.5809,
-    "lon": -87.8404
+    "lat": 42.581,
+    "lon": -87.8403
   },
   {
     "id": "sched-us-rapid-city-rapid-transit-system",
@@ -7839,8 +8206,8 @@
       "bus"
     ],
     "homepage": "https://mayo.transloc.com/",
-    "lat": 44.0215,
-    "lon": -92.4814,
+    "lat": 44.0217,
+    "lon": -92.481,
     "static": [
       "https://mayo.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
     ],
@@ -8399,7 +8766,7 @@
     "lat": 34.9538,
     "lon": -81.9428,
     "static": [
-      "https://cityofspartanburg.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
+      "https://www.dropbox.com/scl/fi/tdz7t9ywd7qyt3286vz1t/Sparta-GTFS-Feed-2026.01.zip?rlkey=uapqrq2xekdntbcjfa8o0j64f&dl=1"
     ],
     "origin": "transitland:f-spartanburg~sc~us"
   },
@@ -8508,7 +8875,7 @@
     "lat": 29.8679,
     "lon": -81.3276,
     "static": [
-      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11581/sunshinebus.zip"
+      "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11581/sunshinebus_gtfs.zip"
     ],
     "origin": "transitland:f-djq-sunshinebuscompany~fl~us"
   },
@@ -8846,7 +9213,7 @@
     ],
     "homepage": "https://www.cityofbenson.com/index.asp?SEC=768D52EE-579F-4A59-8C5A-808204B1B244&Type=B_BASIC",
     "static": [
-      "https://data.trilliumtransit.com/gtfs/benson-az-us/benson-az-us.zip"
+      "https://seago-gtfs-builder.base44.app/functions/publicFeed?slug=benson-area-transit-a2we22"
     ],
     "origin": "transitland:f-benson~az~us",
     "lat": 31.9664,
@@ -8920,6 +9287,24 @@
       "https://gtfs.remix.com/tuolumne_ca_us.zip"
     ],
     "origin": "transitland:f-tuolumnecountytransit~ca~us"
+  },
+  {
+    "id": "sched-us-ukiah-lake-transit",
+    "name": "Lake Transit",
+    "operator": "Lake Transit",
+    "country": "us",
+    "city": "Ukiah",
+    "region": "north-america",
+    "modes": [
+      "bus"
+    ],
+    "homepage": "https://laketransit.org/",
+    "lat": 38.9763,
+    "lon": -122.7245,
+    "static": [
+      "https://gtfs.remix.com/lake_transit_authority_ca.zip"
+    ],
+    "origin": "transitland:f-9qb-laketransit~ca~us"
   },
   {
     "id": "sched-us-upper-cumberland-human-resource-agency",
