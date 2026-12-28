@@ -3442,24 +3442,6 @@
     "origin": "mobilitydatabase:mdb-1924"
   },
   {
-    "id": "sched-cn-yupiao-info",
-    "name": "yupiao.info China Railway passenger trains (unofficial, nationwide)",
-    "operator": "yupiao.info",
-    "country": "cn",
-    "region": "asia",
-    "modes": [
-      "rail"
-    ],
-    "homepage": "https://www.12306.cn",
-    "lat": 33.9975,
-    "lon": 113.7153,
-    "license": "https://github.com/scatwang/china-railway-gtfs/blob/main/LICENSE",
-    "static": [
-      "https://files.mobilitydatabase.org/mdb-3796/latest.zip"
-    ],
-    "origin": "mobilitydatabase:mdb-3796"
-  },
-  {
     "id": "sched-co-vereda-la-cueva-transporte-publico-urbano-de-ibague",
     "name": "Transporte Público Urbano de Ibagué",
     "operator": "Transporte Público Urbano de Ibagué",

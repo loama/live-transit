@@ -471,23 +471,5 @@
       "https://gitlab.com/digitaltransport/data/africa/kampala/-/raw/master/GTFS/GTFS.zip"
     ],
     "origin": "discovery"
-  },
-  {
-    "id": "do-santiago-de-los-caballeros-digital-transport-for-africa-discovery",
-    "name": "Santiago de los Caballeros",
-    "operator": "Digital Transport for Africa",
-    "country": "do",
-    "city": "Santiago de los Caballeros",
-    "region": "latam",
-    "modes": [
-      "bus"
-    ],
-    "homepage": "https://gitlab.com/digitaltransport/data/latin-america/santiago-de-los-caballeros",
-    "lat": 19.46182987,
-    "lon": -70.70606127,
-    "static": [
-      "https://gitlab.com/digitaltransport/data/latin-america/santiago-de-los-caballeros/-/raw/master/RD_Santiago_GTFS.zip"
-    ],
-    "origin": "discovery"
   }
 ]
